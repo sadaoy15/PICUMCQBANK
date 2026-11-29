@@ -24,7 +24,19 @@ const overrides = new Map([
  [195,{choicePatches:{C:'Pericardial effusion'}}],
  [62,{choicePatches:{E:'CBC'}}],
  [71,{choicePatches:{A:'Magnesium sulfate'}}],
+ [182,{choicePatches:{C:'C'}}],
  [139,{scenario:'Which of the following immunosuppressants is matched correctly with its mechanism of action and adverse events?'}],
+]);
+// Reviewed against clipped source pages, with each matching question recorded in the audit.
+const recoveredChoices = new Map([
+ [71,{source:'PCCKMP 2019', questionId:16112, choices:{E:'Lidocaine'}}],
+ [146,{source:'PCCKMP 2020', questionId:15099, choices:{E:'Junctional rhythm'}}],
+ [151,{source:'PCCKMP 2019', questionId:16378, choices:{D:'Excessive pulmonary blood flow', E:'Residual aortic arch obstruction'}}],
+ [163,{source:'PCCKMP 2020', questionId:15136, choices:{E:'Aspirin overdose'}}],
+ [182,{source:'Self Assessment 2024', questionId:14021, choices:{E:'E'}}],
+]);
+const choiceNotes = new Map([
+ [199,'The scan ends after choice C. Additional choices could not be verified.'],
 ]);
 const pages = JSON.parse(await fs.readFile(path.join(TMP, 'tesseract.json'), 'utf8'));
 function tsvLines(page, width, height) {
@@ -223,8 +235,24 @@ for (const page of pages) {
   }
  }
  Object.assign(choices,fix.choicePatches??{});
+ const recovery = recoveredChoices.get(n);
+ if (recovery) {
+  if (Object.keys(recovery.choices).some(key => Object.hasOwn(choices, key))) {
+   throw new Error(`Recovered choices overlap the source for question ${n}`);
+  }
+  Object.assign(choices, recovery.choices);
+ }
+
  const question={id:7000+n,title:`PMCCKAP 2022 Question ${n}`,scenario:fix.scenario??scenario,choices:fix.choices??choices,correctAnswer,correctAnswerText:correctAnswer?(fix.choices??choices)[correctAnswer]:null,explanation:null,source:SOURCE,category:'PMCCKAP 2022'};
  if(refs.length)question.references=refs.map(clean);
+ if (recovery) {
+  const labels = Object.keys(recovery.choices);
+  question.sourceNotes = [
+   `${labels.length === 1 ? 'Choice' : 'Choices'} ${labels.join(' and ')} ${labels.length === 1 ? 'was' : 'were'} recovered from the matching item in ${recovery.source} (bank question ${recovery.questionId}). The marked answer is from the PMCCKAP 2022 scan.`,
+  ];
+ }
+ if (choiceNotes.has(n)) question.sourceNotes = [choiceNotes.get(n)];
+
  if(figurePages.has(pdfPage)){
   const top=Math.max(...stemLines.filter(l=>l.top<optionLabels[0].top).map(l=>l.bottom))+.008;
   const bottom=optionLabels[0].top-.015;
@@ -240,11 +268,11 @@ for (const page of pages) {
   question.visuals={question:[{src:`/PICUMCQBANK/images/mcckap-2022/${filename}`,label:`Question ${n} source figure or table`,caption:`Figure or table supplied with PMCCKAP 2022 question ${n}.`}]};
  }
  questions.push(question);
- audit.push({pdfPage,questionNumber:n,status:correctAnswer?'ready':'missing-answer',choices:Object.keys(question.choices).length,answer:correctAnswer,answerScores,references:refs.length,explanation:false,figure:figurePages.has(pdfPage),lowConfidence:lines.filter(l=>l.confidence<.7).map(l=>l.text)});
+ audit.push({pdfPage,questionNumber:n,status:correctAnswer?'ready':'missing-answer',choices:Object.keys(question.choices).length,answer:correctAnswer,answerScores,...(recovery ? {recoveredChoices:recovery} : {}),...(choiceNotes.has(n) ? {choiceNote:choiceNotes.get(n)} : {}),references:refs.length,explanation:false,figure:figurePages.has(pdfPage),lowConfidence:lines.filter(l=>l.confidence<.7).map(l=>l.text)});
 }
 const present=new Set(audit.map(a=>a.questionNumber));
 if(questions.length!==189 || questions.some(q=>!q.scenario || !q.correctAnswer || Object.values(q.choices).some(c=>!c)))throw new Error('Incomplete import: review the source before publishing.');
-const summary={sourceSha256:'073e55c204e3fda1f0449099ea6a86f5f24815349079f2a9bd6a6f08dd68db2c',sourceFile:'PMCCKAP 2022.pdf',source:SOURCE,pdfPages:pages.length,questions:questions.length,missingQuestionNumbers:Array.from({length:200},(_,i)=>i+1).filter(n=>!present.has(n)),blankPages:audit.filter(a=>a.status==='blank-page').map(a=>a.pdfPage),missingAnswers:questions.filter(q=>!q.correctAnswer).map(q=>q.id-7000),withReferences:questions.filter(q=>q.references?.length).length,withExplanations:0,questionVisuals:questions.filter(q=>q.visuals).length,notes:'The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. Missing source questions are not reconstructed.',items:audit};
+const summary={sourceSha256:'073e55c204e3fda1f0449099ea6a86f5f24815349079f2a9bd6a6f08dd68db2c',sourceFile:'PMCCKAP 2022.pdf',source:SOURCE,pdfPages:pages.length,questions:questions.length,missingQuestionNumbers:Array.from({length:200},(_,i)=>i+1).filter(n=>!present.has(n)),blankPages:audit.filter(a=>a.status==='blank-page').map(a=>a.pdfPage),missingAnswers:questions.filter(q=>!q.correctAnswer).map(q=>q.id-7000),withReferences:questions.filter(q=>q.references?.length).length,withExplanations:0,questionVisuals:questions.filter(q=>q.visuals).length,notes:'The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. The PDF has 189 question pages and one blank page. The listed missing question numbers have no corresponding pages. Five items have choices recovered from reviewed matching bank questions.',items:audit};
 await fs.writeFile(path.join(ROOT,'data/mcckap-2022-questions.ts'),`// Generated by scripts/import-mcckap-2022.mjs from the supplied PMCCKAP 2022 scan.\nimport type { Question } from '@/types/question';\n\nexport const mcckap2022Questions: Question[] = ${JSON.stringify(questions,null,2)};\n`);
 await fs.writeFile(path.join(ROOT,'data/mcckap-2022-audit.json'),JSON.stringify(summary,null,2)+'\n');
 console.log(JSON.stringify({...summary,items:undefined},null,2));

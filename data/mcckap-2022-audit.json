@@ -24,7 +24,7 @@
   "withReferences": 165,
   "withExplanations": 0,
   "questionVisuals": 25,
-  "notes": "The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. Missing source questions are not reconstructed.",
+  "notes": "The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. The PDF has 189 question pages and one blank page. The listed missing question numbers have no corresponding pages. Five items have choices recovered from reviewed matching bank questions.",
   "items": [
     {
       "pdfPage": 1,
@@ -2657,7 +2657,7 @@
       "pdfPage": 69,
       "questionNumber": 71,
       "status": "ready",
-      "choices": 4,
+      "choices": 5,
       "answer": "A",
       "answerScores": [
         {
@@ -2677,6 +2677,13 @@
           "green": 0
         }
       ],
+      "recoveredChoices": {
+        "source": "PCCKMP 2019",
+        "questionId": 16112,
+        "choices": {
+          "E": "Lidocaine"
+        }
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -5439,7 +5446,7 @@
       "pdfPage": 141,
       "questionNumber": 146,
       "status": "ready",
-      "choices": 4,
+      "choices": 5,
       "answer": "A",
       "answerScores": [
         {
@@ -5459,6 +5466,13 @@
           "green": 0
         }
       ],
+      "recoveredChoices": {
+        "source": "PCCKMP 2020",
+        "questionId": 15099,
+        "choices": {
+          "E": "Junctional rhythm"
+        }
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -5552,7 +5566,7 @@
       "pdfPage": 144,
       "questionNumber": 151,
       "status": "ready",
-      "choices": 3,
+      "choices": 5,
       "answer": "B",
       "answerScores": [
         {
@@ -5568,6 +5582,14 @@
           "green": 0
         }
       ],
+      "recoveredChoices": {
+        "source": "PCCKMP 2019",
+        "questionId": 16378,
+        "choices": {
+          "D": "Excessive pulmonary blood flow",
+          "E": "Residual aortic arch obstruction"
+        }
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -5987,7 +6009,7 @@
       "pdfPage": 156,
       "questionNumber": 163,
       "status": "ready",
-      "choices": 4,
+      "choices": 5,
       "answer": "B",
       "answerScores": [
         {
@@ -6003,6 +6025,13 @@
           "green": 0
         }
       ],
+      "recoveredChoices": {
+        "source": "PCCKMP 2020",
+        "questionId": 15136,
+        "choices": {
+          "E": "Aspirin overdose"
+        }
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -6631,7 +6660,7 @@
       "pdfPage": 173,
       "questionNumber": 182,
       "status": "ready",
-      "choices": 4,
+      "choices": 5,
       "answer": "D",
       "answerScores": [
         {
@@ -6651,6 +6680,13 @@
           "green": 77119
         }
       ],
+      "recoveredChoices": {
+        "source": "Self Assessment 2024",
+        "questionId": 14021,
+        "choices": {
+          "E": "E"
+        }
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -7274,6 +7310,7 @@
           "green": 0
         }
       ],
+      "choiceNote": "The scan ends after choice C. Additional choices could not be verified.",
       "references": 0,
       "explanation": false,
       "figure": false,

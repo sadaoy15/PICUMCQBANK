@@ -1424,13 +1424,17 @@ export const mcckap2022Questions: Question[] = [
       "A": "Magnesium sulfate",
       "B": "Amiodarone",
       "C": "Procainamide",
-      "D": "Propranalol"
+      "D": "Propranalol",
+      "E": "Lidocaine"
     },
     "correctAnswer": "A",
     "correctAnswerText": "Magnesium sulfate",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "Choice E was recovered from the matching item in PCCKMP 2019 (bank question 16112). The marked answer is from the PMCCKAP 2022 scan."
+    ],
     "visuals": {
       "question": [
         {
@@ -2976,13 +2980,17 @@ export const mcckap2022Questions: Question[] = [
       "A": "Wolff-Parkinson-White syndrome",
       "B": "Third-degree heart block",
       "C": "Sick sinus rhythm",
-      "D": "Second-degree heart block"
+      "D": "Second-degree heart block",
+      "E": "Junctional rhythm"
     },
     "correctAnswer": "A",
     "correctAnswerText": "Wolff-Parkinson-White syndrome",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "Choice E was recovered from the matching item in PCCKMP 2020 (bank question 15099). The marked answer is from the PMCCKAP 2022 scan."
+    ],
     "visuals": {
       "question": [
         {
@@ -3039,13 +3047,18 @@ export const mcckap2022Questions: Question[] = [
     "choices": {
       "A": "Acute shunt thrombosis",
       "B": "Atrioventricular valve regurgitation",
-      "C": "Diminished coronary blood flow"
+      "C": "Diminished coronary blood flow",
+      "D": "Excessive pulmonary blood flow",
+      "E": "Residual aortic arch obstruction"
     },
     "correctAnswer": "B",
     "correctAnswerText": "Atrioventricular valve regurgitation",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "Choices D and E were recovered from the matching item in PCCKMP 2019 (bank question 16378). The marked answer is from the PMCCKAP 2022 scan."
+    ],
     "visuals": {
       "question": [
         {
@@ -3293,13 +3306,17 @@ export const mcckap2022Questions: Question[] = [
       "A": "Phenobarbital overdose",
       "B": "Ethylene glycol ingestion",
       "C": "Acetaminophen overdose",
-      "D": "Carbon monoxide inhalation"
+      "D": "Carbon monoxide inhalation",
+      "E": "Aspirin overdose"
     },
     "correctAnswer": "B",
     "correctAnswerText": "Ethylene glycol ingestion",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "Choice E was recovered from the matching item in PCCKMP 2020 (bank question 15136). The marked answer is from the PMCCKAP 2022 scan."
+    ],
     "visuals": {
       "question": [
         {
@@ -3660,14 +3677,18 @@ export const mcckap2022Questions: Question[] = [
     "choices": {
       "A": "A",
       "B": "B",
-      "C": "Cc",
-      "D": "D"
+      "C": "C",
+      "D": "D",
+      "E": "E"
     },
     "correctAnswer": "D",
     "correctAnswerText": "D",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "Choice E was recovered from the matching item in Self Assessment 2024 (bank question 14021). The marked answer is from the PMCCKAP 2022 scan."
+    ],
     "visuals": {
       "question": [
         {
@@ -4013,7 +4034,10 @@ export const mcckap2022Questions: Question[] = [
     "correctAnswerText": "Norepinephrine",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
-    "category": "PMCCKAP 2022"
+    "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "The scan ends after choice C. Additional choices could not be verified."
+    ]
   },
   {
     "id": 7200,

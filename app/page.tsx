@@ -109,7 +109,7 @@ const pcckmpArchiveGroups: ExamGroup[] = [
 ];
 
 const mcckapExamGroups: ExamGroup[] = [
-  { id: "mcckap-2022", label: "PMCCKAP 2022", description: "Source questions with keyed answers, references, figures and tables", accent: "emerald", match: (q) => q.source === "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022" },
+  { id: "mcckap-2022", label: "PMCCKAP 2022", description: "All available questions from the scan with marked answers. The scan skips 11 question numbers.", accent: "emerald", match: (q) => q.source === "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022" },
   { id: "mcckap-2023", label: "MCCKAP 2023", description: "All 200 source questions, including 9 restored items; 195 keyed and 5 unscored, with available explanations and figures", accent: "emerald", match: (q) => q.source === "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023" },
 ];
 
@@ -938,6 +938,7 @@ export default function QuizPage() {
     : Object.keys(q.choices).sort();
   const clinicalPresentation = inlineClinicalData(q);
   const questionText = clinicalPresentation.text;
+  const sourceNumber = selectedExam.id === "mcckap-2022" ? q.title.match(/^PMCCKAP 2022 Question (\d+)$/)?.[1] : undefined;
   const questionCategoryLabel = selectedExam.subCategoryPrefix
     ? q.category.replace(selectedExam.subCategoryPrefix + " - ", "")
     : q.category;
@@ -965,7 +966,7 @@ export default function QuizPage() {
               <p className="db-question-position">Question <strong>{current + 1}</strong> of {totalCount}</p>
             </div>
           </div>
-          <span className={`${s.questionBadge} db-question-badge`}>Q{current + 1}</span>
+          <span className={`${s.questionBadge} db-question-badge`}>{sourceNumber ? `Source Q${sourceNumber}` : `Q${current + 1}`}</span>
         </div>
         <div className="db-progress-copy">
           <span>Session progress</span>
