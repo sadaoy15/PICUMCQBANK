@@ -2165,9 +2165,14 @@ export const mcckap2023Questions: Question[] = [
     "visuals": {
       "question": [
         {
-          "src": "/PICUMCQBANK/images/mcckap-2023/q110-question.jpg",
-          "label": "Question 110 source figure",
-          "caption": "Figure or table provided with MCCKAP 2023 question 110."
+          "src": "/PICUMCQBANK/images/mcckap-2023-reviewed/q110-figure-a-ecg.png",
+          "label": "Figure A — ECG",
+          "caption": "Original ECG provided with question 110."
+        },
+        {
+          "src": "/PICUMCQBANK/images/mcckap-2023-reviewed/q110-figure-b-cvp.png",
+          "label": "Figure B — central venous pressure waveform",
+          "caption": "Original central venous pressure waveform provided with question 110."
         }
       ]
     }
@@ -3706,7 +3711,16 @@ export const mcckap2023Questions: Question[] = [
     "correctAnswerText": "Increase in core temperature from 36 to 39 °C (96.8 to 102.2 °F)",
     "explanation": "Oxygen consumption (V0,) may be increased by hyperthermia, agitation, sepsis, or other causes of hypermetabolism; this shifts the curve up and increases the dysoxia threshold (represented by the inflection point in the graph above). Sedation would decrease oxygen consumption. A bolus of fluid or RBCs would perhaps improve cardiac output and thus oxygen delivery but would not increase VO2. A 25% increase in carbon dioxide concentration may increase respiratory drive but should not shift the curve up without a corresponding systemic increase in metabolic demand such as those listed above.",
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023",
-    "category": "MCCKAP 2023"
+    "category": "MCCKAP 2023",
+    "visuals": {
+      "question": [
+        {
+          "src": "/PICUMCQBANK/images/mcckap-2023-reviewed/q184-vo2-do2.png",
+          "label": "VO2–DO2 relationship",
+          "caption": "Original source graph showing Curves 1 and 2."
+        }
+      ]
+    }
   },
   {
     "id": 6185,

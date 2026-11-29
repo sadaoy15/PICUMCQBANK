@@ -46,6 +46,16 @@
       162
     ]
   },
+  "figureReview": {
+    "manifest": "data/mcckap-2023-figure-review.json",
+    "sourcePages": 229,
+    "sourcePanels": 25,
+    "assetOccurrences": 23,
+    "correctedQuestions": [
+      110,
+      184
+    ]
+  },
   "assets": [
     {
       "src": "/PICUMCQBANK/images/mcckap-2023/q005-question.jpg",
@@ -100,8 +110,12 @@
       "sha256": "054533e7600e79c02f831abd0f219da2bc75177bcb250774bff48f823e7c21a7"
     },
     {
-      "src": "/PICUMCQBANK/images/mcckap-2023/q110-question.jpg",
-      "sha256": "4b1714e29e1f927707f0428e47b4594f2483b8c645e91a564bf898f0c5fa6a59"
+      "src": "/PICUMCQBANK/images/mcckap-2023-reviewed/q110-figure-a-ecg.png",
+      "sha256": "1ef949be245736dbf68acc549ebe47fc2977afc1d0f51b3c5d9d46bcf9e5c302"
+    },
+    {
+      "src": "/PICUMCQBANK/images/mcckap-2023-reviewed/q110-figure-b-cvp.png",
+      "sha256": "b095fc13c2ef5bce58063d0e9f4809d20b44bbf19b64203833267e73969d40f1"
     },
     {
       "src": "/PICUMCQBANK/images/mcckap-2023/q113-question.jpg",
@@ -122,6 +136,10 @@
     {
       "src": "/PICUMCQBANK/images/mcckap-2023/q176-explanation.jpg",
       "sha256": "3c523e945e7ad3846463a354420b2628895795240c1afdd0a1832ea9239dde73"
+    },
+    {
+      "src": "/PICUMCQBANK/images/mcckap-2023-reviewed/q184-vo2-do2.png",
+      "sha256": "538c966bc1872275f160745ac40a879be2c4e51126a73c934cb6dcaad04367bf"
     },
     {
       "src": "/PICUMCQBANK/images/mcckap-2023/q187-explanation.jpg",

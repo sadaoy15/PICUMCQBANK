@@ -10,6 +10,7 @@ import ts from "typescript";
 const root = path.resolve(import.meta.dirname, "..");
 const reviewed = JSON.parse(fs.readFileSync(path.join(root, "data/mcckap-2024-reviewed.json"), "utf8"));
 const choiceReview = JSON.parse(fs.readFileSync(path.join(root, "data/mcckap-2023-choice-review.json"), "utf8"));
+const figureReview = JSON.parse(fs.readFileSync(path.join(root, "data/mcckap-2023-figure-review.json"), "utf8"));
 const output = path.join(root, "data/mcckap-2023-questions.ts");
 const sha = value => createHash("sha256").update(value).digest("hex");
 const cache = new Map();
@@ -85,6 +86,35 @@ for (const correction of choiceReview.corrections) {
   question.correctAnswer = correction.correctAnswer;
   question.correctAnswerText = question.choices[question.correctAnswer];
 }
+// Explicit source crops preserve figures missed or clipped by OCR-based detection.
+const figureDirectory = path.join(root, "public/images/mcckap-2023-reviewed");
+fs.mkdirSync(figureDirectory, { recursive: true });
+const sourcePdf = process.argv[2] ?? "/Users/farahs/Downloads/MCCKAP 2024.pdf";
+const reviewedFigures = figureReview.corrections.flatMap(correction => correction.figures);
+if (fs.existsSync(sourcePdf)) {
+  if (sha(fs.readFileSync(sourcePdf)) !== figureReview.sourceSha256) throw new Error("Figure source PDF changed; re-review it before importing");
+  execFileSync("python3", ["-c", `import fitz,sys,json,pathlib
+d=fitz.open(sys.argv[1]);out=pathlib.Path(sys.argv[2])
+for f in json.loads(sys.argv[3]):
+ p=d[f['page']-1];r=fitz.Rect(f['displayCropPoints'])
+ assert p.rect.contains(r), f
+ p.get_pixmap(matrix=fitz.Matrix(3,3),clip=r).save(out/f['filename'])`, sourcePdf, figureDirectory, JSON.stringify(reviewedFigures)]);
+}
+for (const correction of figureReview.corrections) {
+  const question = questions.find(q => q.id === 6000 + correction.questionNumber);
+  question.visuals = { ...question.visuals };
+  for (const role of new Set(correction.figures.map(figure => figure.role))) {
+    question.visuals[role] = correction.figures.filter(figure => figure.role === role).map(figure => {
+      if (!fs.existsSync(path.join(figureDirectory, figure.filename))) throw new Error(`Missing reviewed figure: ${figure.filename}`);
+      return { src: `/PICUMCQBANK/images/mcckap-2023-reviewed/${figure.filename}`, label: figure.label, caption: figure.caption };
+    });
+  }
+}
+for (const expected of figureReview.inventory) {
+  const question = questions.find(q => q.id === 6000 + expected.questionNumber);
+  const actual = (question.visuals?.[expected.role] ?? []).map(figure => figure.src);
+  if (JSON.stringify(actual) !== JSON.stringify(expected.assets)) throw new Error(`Source figures missing or changed: question ${expected.questionNumber}`);
+}
 if (questions.length !== 200 || questions.some((q, i) => q.id !== 6001 + i)) throw new Error("Source numbering is incomplete");
 for (const q of questions) {
   if (!q.scenario || Object.keys(q.choices).length < 3 || (q.correctAnswer && q.correctAnswerText !== q.choices[q.correctAnswer])) throw new Error(`Invalid question ${q.id}`);
@@ -104,6 +134,7 @@ const audit = {
   scored: questions.filter(q => q.correctAnswer).length,
   explanations: questions.filter(q => q.explanation).length,
   choiceReview: { manifest: "data/mcckap-2023-choice-review.json", totalChoices: choiceReview.totalChoices, correctedQuestions: choiceReview.corrections.map(q => q.questionNumber) },
+  figureReview: { manifest: "data/mcckap-2023-figure-review.json", sourcePages: figureReview.reviewedPages.length, sourcePanels: figureReview.sourceRasterPanels, assetOccurrences: figureReview.expectedAssetOccurrences, correctedQuestions: figureReview.corrections.map(q => q.questionNumber) },
   assets,
   questions: questions.map(q => {
     const number = q.id - 6000;
