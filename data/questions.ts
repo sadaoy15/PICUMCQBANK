@@ -3,6 +3,7 @@ import { Question } from "@/types/question";
 import { questionEnrichments } from "./question-enrichments";
 import { mcckap2023Questions } from "./mcckap-2023-questions";
 import { mcckap2022Questions } from "./mcckap-2022-questions";
+import { pcckmpArchiveQuestions } from "./pcckmp-archive-questions";
 import { passMachineQuestions } from "./pass-machine-questions";
 import { prep2026Questions } from "./prep-2026-questions";
 import { criticalThinkingQuestions } from "./critical-thinking-questions";
@@ -28074,6 +28075,7 @@ export const importedQuestions: Question[] = [
   ...passMachineQuestions,
   ...mcckap2023Questions,
   ...mcckap2022Questions,
+  ...pcckmpArchiveQuestions,
   ...prep2026Questions,
   ...criticalThinkingQuestions,
   ...selfAssessment2024Questions,
@@ -28142,7 +28144,9 @@ const normalizedQuestions = importedQuestions.map((question) => {
 const seenQuestionFingerprints = new Set<string>();
 
 const deduplicatedQuestions = normalizedQuestions.filter((question) => {
-  const sourceScope = question.source === "PICU Critical Thinking Quiz"
+  const sourceScope = question.source?.startsWith("PCCKMP ")
+    ? `${question.source}|${question.id}|`
+    : question.source === "PICU Critical Thinking Quiz"
     ? `${question.source}|${question.category}|`
     : /^Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 202[23]$/.test(question.source ?? "") || question.source === "American Physician Institute 2012-2020" || question.category.startsWith("PREP 2026") || question.source === "Advanced Knowledge Assessment in Pediatric Critical Care 2024"
     ? `${question.source}|`

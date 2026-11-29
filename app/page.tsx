@@ -102,6 +102,12 @@ const passMachineExamGroups: ExamGroup[] = [
   { id: "passmachine-pediatrics", label: "American Physician Institute 2012-2020", description: "283 source items across 31 chapters, with explanations and 73 figures", accent: "blue", match: (q) => q.category.startsWith("American Physician Institute 2012-2020"), subCategoryPrefix: "American Physician Institute 2012-2020" },
 ];
 
+const pcckmpArchiveGroups: ExamGroup[] = [
+  { id: "pcckmp-2020", label: "PCCKMP 2020", description: "Complete exam with 200 keyed questions, source explanations, and available figures", accent: "emerald", match: (q) => q.source === "PCCKMP 2020" },
+  { id: "pcckmp-2019", label: "PCCKMP 2019", description: "Archived exam with available figures and answers matched from the bank", accent: "emerald", match: (q) => q.source === "PCCKMP 2019" },
+  { id: "pcckmp-2017", label: "PCCKMP 2017", description: "Archived exam with available figures and answers matched from the bank", accent: "emerald", match: (q) => q.source === "PCCKMP 2017" },
+];
+
 const mcckapExamGroups: ExamGroup[] = [
   { id: "mcckap-2022", label: "PMCCKAP 2022", description: "Source questions with keyed answers, references, figures and tables", accent: "emerald", match: (q) => q.source === "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022" },
   { id: "mcckap-2023", label: "MCCKAP 2023", description: "All 200 source questions, including 9 restored items; 195 keyed and 5 unscored, with available explanations and figures", accent: "emerald", match: (q) => q.source === "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2023" },
@@ -112,7 +118,7 @@ const specialExamGroups: ExamGroup[] = [
   { id: "study-all",  label: "Study Everything", description: "All questions from all sources combined", accent: "slate",  match: () => true },
 ];
 
-const examGroups: ExamGroup[] = [...prepExamGroups, ...mcckapExamGroups, ...sccmExamGroups, ...zimmermanExamGroups, ...studyGuideExamGroups, ...picumcqExamGroups, ...criticalThinkingExamGroups, ...passMachineExamGroups, ...specialExamGroups];
+const examGroups: ExamGroup[] = [...prepExamGroups, ...mcckapExamGroups, ...pcckmpArchiveGroups, ...sccmExamGroups, ...zimmermanExamGroups, ...studyGuideExamGroups, ...picumcqExamGroups, ...criticalThinkingExamGroups, ...passMachineExamGroups, ...specialExamGroups];
 
 const accentClasses: Record<string, { card: string; badge: string; btn: string }> = {
   blue:    { card: "border-slate-200 hover:border-teal-300 hover:bg-teal-50/60",       badge: "bg-teal-50 text-teal-700 border border-teal-100",       btn: "bg-teal-700 hover:bg-teal-800" },
@@ -862,7 +868,7 @@ export default function QuizPage() {
             </section>
             <section className="db-exam-section">
               <h2 className={s.sectionHeading}>Knowledge Assessment</h2>
-              <div className={`grid ${s.examGridCols} gap-3`}>{mcckapExamGroups.map((exam) => <ExamCard key={exam.id} exam={exam} />)}</div>
+              <div className={`grid ${s.examGridCols} gap-3`}>{[...mcckapExamGroups, ...pcckmpArchiveGroups].map((exam) => <ExamCard key={exam.id} exam={exam} />)}</div>
             </section>
             <section className="db-exam-section">
               <h2 className={s.sectionHeading}>Self-Assessment Books</h2>

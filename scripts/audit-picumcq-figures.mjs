@@ -25,6 +25,7 @@ const picuMcqVisuals = loadModule("data/picumcq-figures.ts");
 const enrichments = loadModule("data/question-enrichments.ts");
 const mcckap2023 = loadModule("data/mcckap-2023-questions.ts");
 const mcckap2022 = loadModule("data/mcckap-2022-questions.ts");
+const pcckmpArchive = loadModule("data/pcckmp-archive-questions.ts");
 const prep2026 = loadModule("data/prep-2026-questions.ts");
 const criticalThinking = loadModule("data/critical-thinking-questions.ts");
 const selfAssessment2024 = loadModule("data/self-assessment-2024-questions.ts");
@@ -43,6 +44,7 @@ const questionContext = {
     if (moduleName === "./question-enrichments") return enrichments;
     if (moduleName === "./mcckap-2023-questions") return mcckap2023;
     if (moduleName === "./mcckap-2022-questions") return mcckap2022;
+    if (moduleName === "./pcckmp-archive-questions") return pcckmpArchive;
     if (moduleName === "./prep-2026-questions") return prep2026;
     if (moduleName === "./critical-thinking-questions") return criticalThinking;
     if (moduleName === "./self-assessment-2024-questions") return selfAssessment2024;

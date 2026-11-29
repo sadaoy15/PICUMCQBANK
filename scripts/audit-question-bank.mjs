@@ -74,6 +74,12 @@ function loadQuestions() {
   const enrichmentContext = { exports: {}, require };
   vm.runInNewContext(enrichmentJavaScript, enrichmentContext, { filename: "question-enrichments.ts" });
 
+  const archiveContext = { exports: {}, require };
+  const archiveFile = "data/pcckmp-archive-questions.ts";
+  vm.runInNewContext(ts.transpileModule(readFileSync(resolve(projectRoot, archiveFile), "utf8"), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+  }).outputText, archiveContext, { filename: archiveFile });
+
   const questionSource = readFileSync(resolve(projectRoot, "data/questions.ts"), "utf8");
   const questionJavaScript = ts.transpileModule(questionSource, {
     compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
@@ -84,6 +90,7 @@ function loadQuestions() {
       if (module === "./question-enrichments") return enrichmentContext.exports;
       if (module === "./mcckap-2023-questions") return mcckap2023Context.exports;
       if (module === "./mcckap-2022-questions") return mcckap2022Context.exports;
+      if (module === "./pcckmp-archive-questions") return archiveContext.exports;
       if (module === "./prep-2026-questions") return prep2026Context.exports;
       if (module === "./critical-thinking-questions") return criticalThinkingContext.exports;
       if (module === "./self-assessment-2024-questions") return selfAssessment2024Context.exports;
