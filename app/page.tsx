@@ -744,6 +744,10 @@ export default function QuizPage() {
             <p className="db-eyebrow">Your board review, in motion</p>
             <h1 className="db-title">Know what<br />comes next.</h1>
             <p className="db-hero-copy">Practice high-stakes pediatric critical care questions with clear explanations and focused review.</p>
+            <aside className="db-prayer-card" aria-labelledby="prayer-card-title">
+              <h2 id="prayer-card-title">Pray for me</h2>
+              <p>May Allah grant us beneficial knowledge and bless our efforts.</p>
+            </aside>
             <div className="db-resume-row">
               {latestSession ? (
                 <>
@@ -757,6 +761,9 @@ export default function QuizPage() {
                 </>
               )}
             </div>
+            <p className="db-hero-feedback">
+              Suggestions or notes? <a href="mailto:sajjad.alkadhem@gmail.com">sajjad.alkadhem@gmail.com</a>
+            </p>
           </div>
 
           <aside className="db-progress-card" aria-label="Question bank overview">
