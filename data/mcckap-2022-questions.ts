@@ -8,7 +8,7 @@ export const mcckap2022Questions: Question[] = [
     "scenario": "A 12-year-old girl who had influenza A 10 days ago is now having difficulty opening her eyes and an unsteady gait. Her vital signs are: temperature, 37 °C (98.6 °F); heart rate, 110 beats/min; respiratory rate, 30 breaths/min; blood pressure, 130/70 mm Hg; and oxygen saturation, 95% on room air. On examination, bilateral ptosis and impaired extraocular movements are noted. Her pupils are equal, round, and reactive to light. Her cough and gag reflexes are intact. Her breath sounds are clear, but she is tachypneic and has mild nasal flaring. She is areflexic, with no movement in her legs, but is able to lift her arms off the bed. Which of the following findings is most consistent with this patient's condition?",
     "choices": {
       "A": "Normal contrast-enhanced MRI scan of brain, orbits and spine after 1-2 weeks of illness",
-      "B": "Vital capacity breath of 30 mL/kg and negative inspiratory force of -80 cm H2O",
+      "B": "Vital capacity breath of 30 mL/kg and negative inspiratory force of -80 cm H₂O",
       "C": "Cerebrospinal fluid analysis demonstrating a WBC count of 4 cells/mm^3, protein of 120 mg/dL, and glucose of 60 mg/dL",
       "D": "Normal electrophysiologic studies",
       "E": "Absence of serum antibodies to GQ1b"
@@ -28,7 +28,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7002,
     "title": "PMCCKAP 2022 Question 2",
-    "scenario": "A 12-year-old girl with a history of high-risk acute lymphoblastic leukemia is admitted to the pediatric ICU with acute hypoxemic and hypercarbic respiratory failure. She is on day 25 after a matched, unrelated donor hematopoetic stem cell transplant and standard myeloablative conditioning. Before ICU transfer, she was treated with standard prophylaxis agents, received treatment for severe mucositis, and required multiple transfusions in the setting of pancytopenia. She now shows signs of engraftment with rising cell counts but remains neutropenic. A chest CT scan demonstrates areas of nodular ground-glass parenchymal infiltrates and a few small cavitary lesions. Bronchoscopy is planned. Which of the following is the most likely etiology of her respiratory failure?",
+    "scenario": "A 12-year-old girl with a history of high-risk acute lymphoblastic leukemia is admitted to the pediatric ICU with acute hypoxemic and hypercarbic respiratory failure. She is on day 25 after a matched, unrelated donor hematopoietic stem cell transplant and standard myeloablative conditioning. Before ICU transfer, she was treated with standard prophylaxis agents, received treatment for severe mucositis, and required multiple transfusions in the setting of pancytopenia. She now shows signs of engraftment with rising cell counts but remains neutropenic. A chest CT scan demonstrates areas of nodular ground-glass parenchymal infiltrates and a few small cavitary lesions. Bronchoscopy is planned. Which of the following is the most likely etiology of her respiratory failure?",
     "choices": {
       "A": "Candida albicans",
       "B": "Idiopathic pulmonary syndrome",
@@ -70,7 +70,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7004,
     "title": "PMCCKAP 2022 Question 4",
-    "scenario": "A previously healthy 2-year-old boy is brought to the emergency department with severe respiratory distress. The decision is made to intubate him. Etomidate, 0.6 mg/kg, and rocuronium, 1 mg/kg, are administered intravenously. He is intubated and started on the ventilator with the following settings: rate, 25 breaths/min; positive end-expiratory pressure, 5 cm H2O; and tidal volume, 80 mL (7 mL/kg) with good chest rise. His oxygen saturation increases to 100% on FIO2 0.30. 10 minutes later, his vital signs are: heart rate, 170 beats/min; blood pressure, 110/90 mm Hg; oxygen saturation, 100%; and capillary refill, less than 2 seconds. Arterial blood gas analysis shows: pH, 7.35; PCO,, 51 mm Hg; Pa0,, 90 mm Hg; bicarbonate, 21 mmol/L; and base excess, -2 mmol/L. Which of the following is the most likely etiology for the tachycardia?",
+    "scenario": "A previously healthy 2-year-old boy is brought to the emergency department with severe respiratory distress. The decision is made to intubate him. Etomidate, 0.6 mg/kg, and rocuronium, 1 mg/kg, are administered intravenously. He is intubated and started on the ventilator with the following settings: rate, 25 breaths/min; positive end-expiratory pressure, 5 cm H₂O; and tidal volume, 80 mL (7 mL/kg) with good chest rise. His oxygen saturation increases to 100% on FiO₂ 0.30. 10 minutes later, his vital signs are: heart rate, 170 beats/min; blood pressure, 110/90 mm Hg; oxygen saturation, 100%; and capillary refill, less than 2 seconds. Arterial blood gas analysis shows: pH, 7.35; PCO₂ 51 mm Hg; PaO₂ 90 mm Hg; bicarbonate, 21 mmol/L; and base excess, -2 mmol/L. Which of the following is the most likely etiology for the tachycardia?",
     "choices": {
       "A": "Inadequate sedation",
       "B": "Respiratory acidosis",
@@ -90,7 +90,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7005,
     "title": "PMCCKAP 2022 Question 5",
-    "scenario": "Whatis the difference in PAO; for a person at sea level breathing room air and at Mt. Everest breathing 70% oxygen, assuming that the atmospheric pressure on Mt. Everest is 261 mm Hg, Pac, is 40 mm Hg, and respiratory quotient is 0.87",
+    "scenario": "What is the difference in PAO₂ for a person at sea level breathing room air and at Mt. Everest breathing 70% oxygen, assuming that the atmospheric pressure on Mt. Everest is 261 mm Hg, PaCO₂, is 40 mm Hg, and respiratory quotient is 0.8?",
     "choices": {
       "A": "Increased by 32 mm Hg",
       "B": "Decreased by 24 mm Hg",
@@ -137,7 +137,7 @@ export const mcckap2022Questions: Question[] = [
       "B": "Plasma kallikrein",
       "C": "Immunoglobulin E",
       "D": "Plasma C3a",
-      "E": "Plasmafree metanephrine"
+      "E": "Plasma free metanephrine"
     },
     "correctAnswer": "A",
     "correctAnswerText": "Mast cell tryptase",
@@ -160,7 +160,7 @@ export const mcckap2022Questions: Question[] = [
       "B": "Proceed with brain death exam.",
       "C": "Initiate anti-hypertensive therapy; proceed with brain death exam when systolic blood pressure normalizes.",
       "D": "Obtain ancillary test (radionuclide brain flow study or electroencephalogram) before proceeding.",
-      "E": "Waitforan additional 24 hours; proceed with a brain death exam afterward."
+      "E": "Wait for an additional 24 hours; proceed with a brain death exam afterward."
     },
     "correctAnswer": "B",
     "correctAnswerText": "Proceed with brain death exam.",
@@ -174,12 +174,12 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7009,
     "title": "PMCCKAP 2022 Question 9",
-    "scenario": "AS-year-old boy sustained greater than 80% body surface area burns in a house fire approximately 24 hours ago. His injuries include partial thickness and full thickness burns circumferentially to his thorax and all extremities. He is on mechanical ventilation and has received more than 100 mL/kg of resuscitation fluid. Over the past 2 hours, he has become increasingly hypoxic. He is on conventional ventilation with the following settings: tidal volume, 6 mL/kg; positive end-expiratory pressure (PEEP), 12 cm H2O (recently increased); and FIO2, 0.90. Peak inspiratory pressures are now 40 cm H2O (previously 32 cm H2O). His current vital signs are: heart rate, 145 beats/min; blood pressure, 78/38 mm Hg; respiratory rate, 28 breaths/min; and oxygen saturation, 88%. Examination is notable for equally diminished breath sounds with scattered rhonchi and wheezes. Which of the following interventions is most appropriate to manage his hypoxia?",
+    "scenario": "A 5-year-old boy sustained greater than 80% body surface area burns in a house fire approximately 24 hours ago. His injuries include partial thickness and full thickness burns circumferentially to his thorax and all extremities. He is on mechanical ventilation and has received more than 100 mL/kg of resuscitation fluid. Over the past 2 hours, he has become increasingly hypoxic. He is on conventional ventilation with the following settings: tidal volume, 6 mL/kg; positive end-expiratory pressure (PEEP), 12 cm H₂O (recently increased); and FiO₂, 0.90. Peak inspiratory pressures are now 40 cm H₂O (previously 32 cm H₂O). His current vital signs are: heart rate, 145 beats/min; blood pressure, 78/38 mm Hg; respiratory rate, 28 breaths/min; and oxygen saturation, 88%. Examination is notable for equally diminished breath sounds with scattered rhonchi and wheezes. Which of the following interventions is most appropriate to manage his hypoxia?",
     "choices": {
       "A": "Perform escharotomy along bilateral anterior axillary lines.",
       "B": "Initiate chest tube placement bilaterally.",
-      "C": "Increase PEEP to 14 cm H2O.",
-      "D": "Transition to high-frequency oscillatory ventilation with mean airway pressure 3-5 cm H2O higher than currently measured.",
+      "C": "Increase PEEP to 14 cm H₂O.",
+      "D": "Transition to high-frequency oscillatory ventilation with mean airway pressure 3-5 cm H₂O higher than currently measured.",
       "E": "Initiate venovenous extracorporeal membrane oxygenation."
     },
     "correctAnswer": "A",
@@ -194,11 +194,11 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7010,
     "title": "PMCCKAP 2022 Question 10",
-    "scenario": "Aneonate, born at 37 weeks' gestation, developed respiratory distress in the delivery room and was intubated. A chest radiograph showed a left-sided diaphragmatic hernia. Her weight is 2.8 kg (6.17 1b.), heart rate is 170 beats/min, and blood pressure is 68/35 mm Hg. She is on high-frequency oscillatory ventilation with a mean airway pressure of 22 cm H2O, FIO2 of 1.0, and inhaled nitric oxide (INO) of 20 ppm, and is receiving a dopamine infusion of 8 ug/kg/min. Arterial blood gas analysis shows: pH, 7.19; PaCO,, 69 mm Hg; Pads, 50 mm He; oxygen saturation, 83%; lactate, 5.5 mg/dL; and urine output, 0.5 mL /kg/hr. Which of the following is the most appropriate next step in management?",
+    "scenario": "A neonate, born at 37 weeks' gestation, developed respiratory distress in the delivery room and was intubated. A chest radiograph showed a left-sided diaphragmatic hernia. Her weight is 2.8 kg (6.17 lb.), heart rate is 170 beats/min, and blood pressure is 68/35 mm Hg. She is on high-frequency oscillatory ventilation with a mean airway pressure of 22 cm H₂O, FiO₂ of 1.0, and inhaled nitric oxide (iNO) of 20 ppm, and is receiving a dopamine infusion of 8 µg/kg/min. Arterial blood gas analysis shows: pH, 7.19; PaCO₂ 69 mm Hg; PaO₂, 50 mm Hg; oxygen saturation, 83%; lactate, 5.5 mg/dL; and urine output, 0.5 mL/kg/hr. Which of the following is the most appropriate next step in management?",
     "choices": {
       "A": "Switch to conventional mechanical ventilation.",
       "B": "Continue current management.",
-      "C": "Addadditional pulmonary vasodilator.",
+      "C": "Add additional pulmonary vasodilator.",
       "D": "Begin extracorporeal membrane oxygenation.",
       "E": "Increase iNO to 30 ppm."
     },
@@ -214,11 +214,11 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7011,
     "title": "PMCCKAP 2022 Question 11",
-    "scenario": "A7-month-old boy is brought to the emergency department for onset of fever 8 hours earlier and progressive respiratory distress. On examination, he is febrile with extensive subcostal retractions during inhalation. He has a barky cough. After the clinician makes the diagnosis and initiates treatment with racemic epinephrine and dexamethasone, the patient still appears to be in distress. A respiratory therapist suggests heliox. Which of the following best explains why helio is most likely improve this patient's work of breathing in the short term?",
+    "scenario": "A 7-month-old boy is brought to the emergency department for onset of fever 8 hours earlier and progressive respiratory distress. On examination, he is febrile with extensive subcostal retractions during inhalation. He has a barky cough. After the clinician makes the diagnosis and initiates treatment with racemic epinephrine and dexamethasone, the patient still appears to be in distress. A respiratory therapist suggests heliox. Which of the following best explains why heliox is most likely to improve this patient's work of breathing in the short term?",
     "choices": {
-      "A": "ltreduces airway inflammation to increase the airway's radius.",
+      "A": "It reduces airway inflammation to increase the airway's radius.",
       "B": "It increases oxygen delivery by increasing the fraction of oxygen in mixture.",
-      "C": "ltdecreases discomfort by the humidified aspect of delivered gas.",
+      "C": "It decreases discomfort by the humidified aspect of delivered gas.",
       "D": "It decreases the density of air to improve laminar flow.",
       "E": "It increases laminar flow by improving oxygen diffusion across alveoli."
     },
@@ -235,7 +235,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7012,
     "title": "PMCCKAP 2022 Question 12",
-    "scenario": "A 5-year-old unconscious boy is pulled from a burning building after being trapped for 30 minutes. His carboxyhemoglobin level is 31%. He is given 100% FIO2 and intubated for persistent unconsciousness. He has surface burns to his upper extremities that total an estimated 5% of his total body surface area. 3 hours after the event, he is in the pediatric ICU and is arousing and moving purposefully by attempting to grab his endotracheal tube. Examination is notable for singed nasal hairs and carbonaceous sputum, as well as diffuse thonchi that improve with suctioning. A leak is audible around his endotracheal tube at 20 cm H2O of insufflation pressure. A chest radiograph shows no consolidation, atelectasis, or effusion. Repeat carboxyhemoglobin is 1.8%. His oxygen saturations are 98% on FIO2 of 40% with a positive end-expiratory pressure of 5 cm H2O. Which of the following is the most appropriate immediate management for this patient?",
+    "scenario": "A 5-year-old unconscious boy is pulled from a burning building after being trapped for 30 minutes. His carboxyhemoglobin level is 31%. He is given 100% FiO₂ and intubated for persistent unconsciousness. He has surface burns to his upper extremities that total an estimated 5% of his total body surface area. 3 hours after the event, he is in the pediatric ICU and is arousing and moving purposefully by attempting to grab his endotracheal tube. Examination is notable for singed nasal hairs and carbonaceous sputum, as well as diffuse rhonchi that improve with suctioning. A leak is audible around his endotracheal tube at 20 cm H₂O of insufflation pressure. A chest radiograph shows no consolidation, atelectasis, or effusion. Repeat carboxyhemoglobin is 1.8%. His oxygen saturations are 98% on FiO₂ of 40% with a positive end-expiratory pressure of 5 cm H₂O. Which of the following is the most appropriate immediate management for this patient?",
     "choices": {
       "A": "Perform spontaneous breathing trials.",
       "B": "Extubate to 100% inhaled oxygen by non-rebreather mask.",
@@ -256,7 +256,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7013,
     "title": "PMCCKAP 2022 Question 13",
-    "scenario": "An infant is brought to the emergency department with diarrhea, vomiting, mild tachypnea, and bluish discoloration of skin, mucosa, and nailbeds. His vital signs are: heart rate, 144 beats/min; blood pressure, 80/40 mm Hg; and oxygen saturation, 80% on room air without a change on 100% oxygen. An arterial blood gas analysis shows: pH, 7.32; and PaOj, 90 mm Hg on room air. His serum bicarbonate level is 18 mEq/L. Which of the following is the most appropriate treatment?",
+    "scenario": "An infant is brought to the emergency department with diarrhea, vomiting, mild tachypnea, and bluish discoloration of skin, mucosa, and nailbeds. His vital signs are: heart rate, 144 beats/min; blood pressure, 80/40 mm Hg; and oxygen saturation, 80% on room air without a change on 100% oxygen. An arterial blood gas analysis shows: pH, 7.32; and PaO₂, 90 mm Hg on room air. His serum bicarbonate level is 18 mEq/L. Which of the following is the most appropriate treatment?",
     "choices": {
       "A": "Hyperbaric oxygen",
       "B": "Methylene blue",
@@ -276,7 +276,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7014,
     "title": "PMCCKAP 2022 Question 14",
-    "scenario": "AS5-year-old boy with steroid-resistant nephrotic syndrome is admitted to the general pediatric floor for further diagnostic evaluation. A physician is called to evaluate him when he develops an acute onset of tachypnea with hypoxemia. His oxygen saturations are 80% on a 100% non-rebreathing face mask. A trial of non-invasive positive pressure ventilation fails to improve the saturations, and the physician decides to intubate the patient. The initial end-tidal CO, is 25 mm Hg. A chest radiograph is ordered. The initial arterial blood gas shows: pH, 7.32; PaCO,, 40 mm Hg; and PaO, 50 mm Hg. The alveolar dead space fraction is",
+    "scenario": "A 5-year-old boy with steroid-resistant nephrotic syndrome is admitted to the general pediatric floor for further diagnostic evaluation. A physician is called to evaluate him when he develops an acute onset of tachypnea with hypoxemia. His oxygen saturations are 80% on a 100% non-rebreathing face mask. A trial of non-invasive positive pressure ventilation fails to improve the saturations, and the physician decides to intubate the patient. The initial end-tidal CO₂ is 25 mm Hg. A chest radiograph is ordered. The initial arterial blood gas shows: pH, 7.32; PaCO₂ 40 mm Hg; and PaO₂ 50 mm Hg. The alveolar dead space fraction is",
     "choices": {
       "A": "0.62",
       "B": "0.38",
@@ -297,7 +297,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7015,
     "title": "PMCCKAP 2022 Question 15",
-    "scenario": "A2-month-old, 5-kg (11-lb.) girl returns to the pediatric ICU after a scheduled construction of a Blalock-Taussig shunt. She is noted to be hypotensive. A bedside echocardiogram reveals bleeding at the anastomotic site. To compensate for the blood loss, an emergent order is given for an infusion of 50 mL RBCs over 10 minutes through the inferior vena cava central line. Shortly after the transfusion, her ECG shows changes typical of hyperkalemia; she then goes into cardiac asystole. Which of the following is a known risk factor for hyperkalemia in this patient?",
+    "scenario": "A 2-month-old, 5-kg (11-lb.) girl returns to the pediatric ICU after a scheduled construction of a Blalock-Taussig shunt. She is noted to be hypotensive. A bedside echocardiogram reveals bleeding at the anastomotic site. To compensate for the blood loss, an emergent order is given for an infusion of 50 mL RBCs over 10 minutes through the inferior vena cava central line. Shortly after the transfusion, her ECG shows changes typical of hyperkalemia; she then goes into cardiac asystole. Which of the following is a known risk factor for hyperkalemia in this patient?",
     "choices": {
       "A": "Large transfusion volume",
       "B": "Use of non-irradiated packed RBCs",
@@ -318,7 +318,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7016,
     "title": "PMCCKAP 2022 Question 16",
-    "scenario": "AS5-year-old girl has a history of autosomal dominant polycystic kidney disease 5 months after undergoing a living, related kidney transplant. She is admitted to the pediatric ICU with severe acute hypoxemic respiratory failure following a week of nonproductive cough and low-grade fever. Examination is notable for mild tachypnea without increased work of breathing and diffuse fine crackles throughout her lungs. A chest radiograph demonstrates diffuse bilateral ground-glass perihilar infiltrates. Her family says that she has excellent adherence to her immunosuppression regimen, but frequently misses doses of her antibiotic prophylaxis. Laboratory results are notable for creatinine, 0.5 mg/dL; beta-D-glucan, 220 pg/mL; and lactate dehydrogenase, 1100 U/L. Which of the following tests should be performed to rapidly and sensitively confirm a presumptive diagnosis while starting broad-spectrum treatment?",
+    "scenario": "A 5-year-old girl has a history of autosomal dominant polycystic kidney disease 5 months after undergoing a living, related kidney transplant. She is admitted to the pediatric ICU with severe acute hypoxemic respiratory failure following a week of nonproductive cough and low-grade fever. Examination is notable for mild tachypnea without increased work of breathing and diffuse fine crackles throughout her lungs. A chest radiograph demonstrates diffuse bilateral ground-glass perihilar infiltrates. Her family says that she has excellent adherence to her immunosuppression regimen, but frequently misses doses of her antibiotic prophylaxis. Laboratory results are notable for creatinine, 0.5 mg/dL; beta-D-glucan, 220 pg/mL; and lactate dehydrogenase, 1100 U/L. Which of the following tests should be performed to rapidly and sensitively confirm a presumptive diagnosis while starting broad-spectrum treatment?",
     "choices": {
       "A": "Polymerase chain reaction of the blood",
       "B": "Histologic examination of endotracheal secretions",
@@ -355,10 +355,10 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7018,
     "title": "PMCCKAP 2022 Question 18",
-    "scenario": "A4-month-old boy undergoes total repair of tetralogy of Fallot. In preparation for his transfer to the pediatric ICU from the operating suite, the intensivist discusses with the team the possible postoperative complications. Residual ventricular septal defect (VSD) is addressed. Which of the following best explains why a significant residual VSD in the immediate postsurgical period is not well tolerated?",
+    "scenario": "A 4-month-old boy undergoes total repair of tetralogy of Fallot. In preparation for his transfer to the pediatric ICU from the operating suite, the intensivist discusses with the team the possible postoperative complications. Residual ventricular septal defect (VSD) is addressed. Which of the following best explains why a significant residual VSD in the immediate postsurgical period is not well tolerated?",
     "choices": {
       "A": "It will result in left ventricular dysfunction.",
-      "B": "Itis associated with ventricular dysrhythmias.",
+      "B": "It is associated with ventricular dysrhythmias.",
       "C": "The right ventricle is typically less compliant.",
       "D": "It will result in malignant systemic hypertension.",
       "E": "There is good tolerance to significant residual VSDs."
@@ -464,9 +464,9 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7023,
     "title": "PMCCKAP 2022 Question 23",
-    "scenario": "A 10-year-old boy with an intellectual disability and spastic quadriplegia with intractable seizure disorder presents to the emergency room with increased iritability and discomfort. He takes baclofen for muscular spasticity and pantoprazole for gastroesophageal reflux. He also takes clobazam, levetriacetam, phenobarbital, and valproic acid. He has a tracheostomy and gastrostomy tube, and is ventilator-dependent. Physical examination i significant for light abdominal distention and hypoactive bowel sounds with spasticity of the upper and lower extremities. His vital signs are: heart rate, 140 beats/min; respiratory rate, 40 breaths/min; and blood pressure, 95/53 mm Hg. CBC and metabolic panel information is shown in the figures. Which of the following drugs is most likely causing these findings?",
+    "scenario": "A 10-year-old boy with an intellectual disability and spastic quadriplegia with intractable seizure disorder presents to the emergency room with increased irritability and discomfort. He takes baclofen for muscular spasticity and pantoprazole for gastroesophageal reflux. He also takes clobazam, levetiracetam, phenobarbital, and valproic acid. He has a tracheostomy and gastrostomy tube, and is ventilator-dependent. Physical examination is significant for slight abdominal distention and hypoactive bowel sounds with spasticity of the upper and lower extremities. His vital signs are: heart rate, 140 beats/min; respiratory rate, 40 breaths/min; and blood pressure, 95/53 mm Hg. CBC and metabolic panel information is shown in the figures. Which of the following drugs is most likely causing these findings?",
     "choices": {
-      "A": "Levetriacetam",
+      "A": "Levetiracetam",
       "B": "Valproic acid",
       "C": "Baclofen",
       "D": "Clobazam",
@@ -497,14 +497,14 @@ export const mcckap2022Questions: Question[] = [
     "title": "PMCCKAP 2022 Question 24",
     "scenario": "A 4-year-old girl with mitral and aortic atresia underwent a bidirectional cavopulmonary anastomosis (Glenn procedure) at age 6 months. She now presents for cardiac catheterization in anticipation of Fontan completion. Preoperative evaluation reveals: right atrial mean pressure, 4 mm Hg; right ventricular pressure, 95 mm Hg systolic and 7 mm Hg diastolic; mean Glenn pressure, 9 mm Hg; aortic pressure, 91/30 mm Hg; mean aortic pressure, 49 mm Hg; and pulmonary capillary wedge pressure, 5 mm Hg. Her transpulmonary gradient is:",
     "choices": {
-      "A": "2mm Hg",
-      "B": "4mm Hg",
-      "C": "95mm Hg",
-      "D": "44mm Hg",
-      "E": "7mm Hg"
+      "A": "2 mm Hg",
+      "B": "4 mm Hg",
+      "C": "95 mm Hg",
+      "D": "44 mm Hg",
+      "E": "7 mm Hg"
     },
     "correctAnswer": "B",
-    "correctAnswerText": "4mm Hg",
+    "correctAnswerText": "4 mm Hg",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -515,11 +515,11 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7025,
     "title": "PMCCKAP 2022 Question 25",
-    "scenario": "A 15-year-old boy with a medical history significant for obesity and mild, intermittent asthma is evaluated for dyspnea. He recently recovered from an upper respiratory tract infection and has had progressive fatigue during the past 2 weeks, along with shortness of breath made worse by lying down. Auscultation of the chest reveals bilateral expiratory wheezes and crackles. He has an $3 gallop, easily palpable peripheral pulses, and warm distal extremities. The liver edge is barely palpable below the costal margin. A chest radiograph shows an enlarged cardiac silhouette, cephalization, and Kerley B lines. His b-type natriuretic peptide level is 3,000 pg/mL. Shortly after he is started on continuous positive airway pressure (CPAP), his oxygen saturation improves to 100% and his work of breathing appears markedly improved. Which of the following best explains how CPAP improves symptoms in this condition?",
+    "scenario": "A 15-year-old boy with a medical history significant for obesity and mild, intermittent asthma is evaluated for dyspnea. He recently recovered from an upper respiratory tract infection and has had progressive fatigue during the past 2 weeks, along with shortness of breath made worse by lying down. Auscultation of the chest reveals bilateral expiratory wheezes and crackles. He has an S3 gallop, easily palpable peripheral pulses, and warm distal extremities. The liver edge is barely palpable below the costal margin. A chest radiograph shows an enlarged cardiac silhouette, cephalization, and Kerley B lines. His B-type natriuretic peptide level is 3,000 pg/mL. Shortly after he is started on continuous positive airway pressure (CPAP), his oxygen saturation improves to 100% and his work of breathing appears markedly improved. Which of the following best explains how CPAP improves symptoms in this condition?",
     "choices": {
-      "A": "Itincreases right ventricular afterload.",
+      "A": "It increases right ventricular afterload.",
       "B": "It decreases left ventricular afterload.",
-      "C": "Itincreases left ventricular preload.",
+      "C": "It increases left ventricular preload.",
       "D": "It relaxes bronchial smooth muscle."
     },
     "correctAnswer": "B",
@@ -535,12 +535,12 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7027,
     "title": "PMCCKAP 2022 Question 27",
-    "scenario": "Ala-year-old girl was admitted to the pediatric ICU 2 weeks ago with newly diagnosed fulminant hepatic failure. On hospital day 5, she underwent a iver biopsy and the results are sill pending. She has a moderate amount of ascites and remains disoriented and confused with some asterixis on physical examination. There is some mild oozing from her central venous and arterial line sites. The following hematologic laboratory values are obtained: WBC, count 12,400,000,000/L; hemoglobin, 8.3 g/dL; hematocrit, 24%; platelets 78,000,000,000/L; prothrombin time, 48 seconds; partial thromboplastin time, 78 seconds; INR, 3.8; and fibrinogen, 150 mg/dL. Which of the following is the most appropriate therapeutic intervention in this patient's management?",
+    "scenario": "A 14-year-old girl was admitted to the pediatric ICU 2 weeks ago with newly diagnosed fulminant hepatic failure. On hospital day 5, she underwent a liver biopsy and the results are still pending. She has a moderate amount of ascites and remains disoriented and confused with some asterixis on physical examination. There is some mild oozing from her central venous and arterial line sites. The following hematologic laboratory values are obtained: WBC count 12,400,000,000/L; hemoglobin, 8.3 g/dL; hematocrit, 24%; platelets 78,000,000,000/L; prothrombin time, 48 seconds; partial thromboplastin time, 78 seconds; INR, 3.8; and fibrinogen, 150 mg/dL. Which of the following is the most appropriate therapeutic intervention in this patient's management?",
     "choices": {
       "A": "Vitamin K administration",
-      "B": "Recombinant factor Vil administration",
+      "B": "Recombinant factor VII administration",
       "C": "Cryoprecipitate transfusion",
-      "D": "Platelettransfusion",
+      "D": "Platelet transfusion",
       "E": "Tranexamic acid administration"
     },
     "correctAnswer": "A",
@@ -556,13 +556,13 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7028,
     "title": "PMCCKAP 2022 Question 28",
-    "scenario": "A15-month-old girl is admitted to the pediatric ICU with inspiratory and expiratory stridor accompanied by a barking cough. Respiratory viral panel testing is positive for parainfluenza type 3. The intensivist starts the patient on an 80/20 mix of helium and oxygen (heliox). Which of the following best describes the way in which heliox works?",
+    "scenario": "A 15-month-old girl is admitted to the pediatric ICU with inspiratory and expiratory stridor accompanied by a barking cough. Respiratory viral panel testing is positive for parainfluenza type 3. The intensivist starts the patient on an 80/20 mix of helium and oxygen (heliox). Which of the following best describes the way in which heliox works?",
     "choices": {
-      "A": "Itincreases the density of the delivered gas.",
-      "B": "ltdecreases the viscosity of the delivered gas.",
+      "A": "It increases the density of the delivered gas.",
+      "B": "It decreases the viscosity of the delivered gas.",
       "C": "It decreases the density of the delivered gas.",
-      "D": "ltdecreases the velocity of the delivered gas.",
-      "E": "ltincreases the viscosity of the delivered gas."
+      "D": "It decreases the velocity of the delivered gas.",
+      "E": "It increases the viscosity of the delivered gas."
     },
     "correctAnswer": "C",
     "correctAnswerText": "It decreases the density of the delivered gas.",
@@ -603,12 +603,12 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7030,
     "title": "PMCCKAP 2022 Question 30",
-    "scenario": "A2year-old girl with a history of a seizure disorder is being sedated for a head MRI scan. She has no other medical history and has consumed nothing by mouth for the past 8 hours. Which of the following is an accurate guideline regarding deep sedation screening and preparation with relevance to this patient?",
+    "scenario": "A 2-year-old girl with a history of a seizure disorder is being sedated for a head MRI scan. She has no other medical history and has consumed nothing by mouth for the past 8 hours. Which of the following is an accurate guideline regarding deep sedation screening and preparation with relevance to this patient?",
     "choices": {
       "A": "Clinical observation is reliable in detecting respiratory depression.",
       "B": "Capnography monitoring is mandated by the American Academy of Pediatrics.",
       "C": "Carbonated beverages require a longer avoidance time than clear liquids before a procedure.",
-      "D": "Day-of-procedure screenings not required if a screening was performed 48 hours before sedation."
+      "D": "Day-of-procedure screening is not required if a screening was performed 48 hours before sedation."
     },
     "correctAnswer": "B",
     "correctAnswerText": "Capnography monitoring is mandated by the American Academy of Pediatrics.",
@@ -623,7 +623,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7031,
     "title": "PMCCKAP 2022 Question 31",
-    "scenario": "Al4-year-old boy is being evaluated in the emergency department for shortness of breath. On physical examination, he is tall and thin with long extremities and hyperextensible joints. Which of the following cardiac diseases is most associated with this condition?",
+    "scenario": "A 14-year-old boy is being evaluated in the emergency department for shortness of breath. On physical examination, he is tall and thin with long extremities and hyperextensible joints. Which of the following cardiac diseases is most associated with this condition?",
     "choices": {
       "A": "Tricuspid valve regurgitation",
       "B": "Pulmonary stenosis",
@@ -643,16 +643,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7032,
     "title": "PMCCKAP 2022 Question 32",
-    "scenario": "A 6-year-old girl is brought to the emergency department with bloody diarrhea. Her vital signs are: temperature, 39 °C (102 °F); heart rate, 150 beats/min; respiratory rate, 32 breaths/min; blood pressure, 114/82 mm Hg; and oxygen saturation, 96% on room air. Physical examination reveals a listless but arousable girl with pale and dry mucous membranes, prolonged capillary refill, and scattered petechiae. Laboratory findings are: sodium, 130 mmol/L; potassium, 3.6 mmol/L; chloride, 109 mmol/L; CO,, 20 mmol/L; BUN, 32 mg/dL; creatinine, 1.68 mg/dL; total protein, 4.2 g/dL; albumin, 2.1 g/dL; total bilirubin, 2.2 mg/dL; alkaline phosphate, 107 units/L; AST, 163 units/L; ALT, 83 units/L; WBC count, 39,800/uL; hemoglobin, 8.0 g/dL; hematocrit, 24.7%; and platelets, 37,000/ WL. Which of the following is the most appropriate initial management for this patient?",
+    "scenario": "A 6-year-old girl is brought to the emergency department with bloody diarrhea. Her vital signs are: temperature, 39 °C (102 °F); heart rate, 150 beats/min; respiratory rate, 32 breaths/min; blood pressure, 114/82 mm Hg; and oxygen saturation, 96% on room air. Physical examination reveals a listless but arousable girl with pale and dry mucous membranes, prolonged capillary refill, and scattered petechiae. Laboratory findings are: sodium, 130 mmol/L; potassium, 3.6 mmol/L; chloride, 109 mmol/L; CO₂ 20 mmol/L; BUN, 32 mg/dL; creatinine, 1.68 mg/dL; total protein, 4.2 g/dL; albumin, 2.1 g/dL; total bilirubin, 2.2 mg/dL; alkaline phosphate, 107 units/L; AST, 163 units/L; ALT, 83 units/L; WBC count, 39,800/µL; hemoglobin, 8.0 g/dL; hematocrit, 24.7%; and platelets, 37,000/µL. Which of the following is the most appropriate initial management for this patient?",
     "choices": {
-      "A": "Normalsaline",
+      "A": "Normal saline",
       "B": "Furosemide",
       "C": "Packed RBCs",
       "D": "Maintenance IV fluids",
       "E": "Fluid restriction"
     },
     "correctAnswer": "A",
-    "correctAnswerText": "Normalsaline",
+    "correctAnswerText": "Normal saline",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -703,7 +703,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7035,
     "title": "PMCCKAP 2022 Question 35",
-    "scenario": "A6-month-old girl is being admitted to the cardiovascular ICU after undergoing a bidirectional Glenn shunt procedure for hypoplastic left heart with a cardiopulmonary bypass time of 65 minutes. She is intubated and mechanically ventilated. Her vital signs are: heart rate, 145 beats/min; ventilator rate, 24 breaths/min; positive end-expiratory pressure (PEEP), 5 cm H2O; FIO2, 0.5; oxygen saturation as measured by pulse oximetry, 82%; temperature, 36.5 °C (97.7 °F); and blood pressure, 83/46 mm Hg, She is warm and well perfused. Inotropes include epinephrine, 0.05 g/kg/min and milrinone, 0.25 pg/kg/min. Which of the following is the most important consideration in extubating this patient?",
+    "scenario": "A 6-month-old girl is being admitted to the cardiovascular ICU after undergoing a bidirectional Glenn shunt procedure for hypoplastic left heart with a cardiopulmonary bypass time of 65 minutes. She is intubated and mechanically ventilated. Her vital signs are: heart rate, 145 beats/min; ventilator rate, 24 breaths/min; positive end-expiratory pressure (PEEP), 5 cm H₂O; FiO₂, 0.5; oxygen saturation as measured by pulse oximetry, 82%; temperature, 36.5 °C (97.7 °F); and blood pressure, 83/46 mm Hg. She is warm and well perfused. Inotropes include epinephrine, 0.05 µg/kg/min and milrinone, 0.25 µg/kg/min. Which of the following is the most important consideration in extubating this patient?",
     "choices": {
       "A": "Increasing flow in the inferior vena cava will improve ventricular preload",
       "B": "Decreasing the transpulmonary gradient will improve pulmonary blood flow",
@@ -726,7 +726,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7036,
     "title": "PMCCKAP 2022 Question 36",
-    "scenario": "A 14-year-old girl is admitted after ingesting a large quantity of amitriptyline. On arrival in the pediatric ICU, she is intubated and sedated. Her blood pressure is 90/60 mm Hg, and her heart rate is 125 beats/min. An ECG shows sinus rhythm with a PR interval of 120 ms, a QRS duration of 120 ms, and a QTc interval of 500 ms. Arterial blood gas analysis shows: pH, 7.31; PaCO,, 33 mm Hg; and Pa0,, 155 mm Hg, Which of the following initial treatments is most appropriate for this patient?",
+    "scenario": "A 14-year-old girl is admitted after ingesting a large quantity of amitriptyline. On arrival in the pediatric ICU, she is intubated and sedated. Her blood pressure is 90/60 mm Hg, and her heart rate is 125 beats/min. An ECG shows sinus rhythm with a PR interval of 120 ms, a QRS duration of 120 ms, and a QTc interval of 500 ms. Arterial blood gas analysis shows: pH, 7.31; PaCO₂ 33 mm Hg; and PaO₂ 155 mm Hg. Which of the following initial treatments is most appropriate for this patient?",
     "choices": {
       "A": "Dobutamine",
       "B": "Norepinephrine",
@@ -748,7 +748,7 @@ export const mcckap2022Questions: Question[] = [
     "title": "PMCCKAP 2022 Question 37",
     "scenario": "A previously healthy 16-month-old girl presents to the pediatric ICU with a 3-day history of fever, emesis, and lethargy. She is lethargic and responsive only to painful stimuli. Her vital signs are: heart rate, 160 beats/min; respiratory rate, 40 breaths/min; blood pressure, 60/20 mm Hg; oxygen saturation, 89% on room air; and temperature, 38 °C (104 °F). Soon thereafter she becomes bradycardic, and rapidly progresses to asystole. CPR is begun. Which of the following medication effects is desired during CPR?",
     "choices": {
-      "A": "Increased chronotropic effects of B1 agonism",
+      "A": "Increased chronotropic effects of β1 agonism",
       "B": "Decreased right atrial pressure",
       "C": "Increased aortic diastolic blood pressure",
       "D": "Increased aortic systolic blood pressure",
@@ -764,6 +764,9 @@ export const mcckap2022Questions: Question[] = [
       "Topjian AA, Raymond TT, Atkins D, et al; Pediatric Basic and Advanced Life Support Collaborators. Part 4: pediatric basic and advanced life suppport: 2020 American Heart Association guidelines for cardiopulmonary resuscitation and emergency cardiovascular care. Circulation. 2020 Oct 20;142(16_suppl_2):S469-S523.",
       "Sutton RM, Friess SH, Maltese MR, et al. Hemodynamic-directed cardiopulmonary resuscitation during in-hospital cardiac arrest. Resuscitation. 2014 Aug;85(8):983-986.",
       "American Heart Association. Part 6: Advanced cardiovascular life support. Circulation. 2000 Aug 22;102(Suppl_1):129-135."
+    ],
+    "sourceNotes": [
+      "The scan lists the temperature as 38 °C (104 °F). The two readings do not agree, so both are retained as printed."
     ]
   },
   {
@@ -809,11 +812,11 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7040,
     "title": "PMCCKAP 2022 Question 40",
-    "scenario": "Ad4-year-old girl with acute severe asthma has been in the pediatric ICU for 3 days receiving continuous beta-2 agonist inhalation treatment. Today, her serum potassium level is 2.8 mmol/L, compared to 4.5 mmol/L on admission. The pediatric ICU team attributes her hypokalemia to the beta-2 agonist treatment. Which of the following is the mechanism of hypokalemia in patients receiving beta-2 agonist treatment?",
+    "scenario": "A 4-year-old girl with acute severe asthma has been in the pediatric ICU for 3 days receiving continuous beta-2 agonist inhalation treatment. Today, her serum potassium level is 2.8 mmol/L, compared to 4.5 mmol/L on admission. The pediatric ICU team attributes her hypokalemia to the beta-2 agonist treatment. Which of the following is the mechanism of hypokalemia in patients receiving beta-2 agonist treatment?",
     "choices": {
       "A": "Increase in renin activity",
       "B": "Activation of sodium-potassium ATPase pump",
-      "C": "iIncreaseininsulin activity",
+      "C": "Increase in insulin activity",
       "D": "inhibition of slow voltage-gated potassium channel"
     },
     "correctAnswer": "B",
@@ -893,7 +896,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7044,
     "title": "PMCCKAP 2022 Question 44",
-    "scenario": "A 10-year-old boy with status asthmaticus is admitted to the pediatric ICU from the emergency department. He is afebrile with the following vital signs: heart rate, 145 beats/min; blood pressure, 115/71 mm Hg; respiratory rate, 42 breaths/min; and oxygen saturations, 95% on 2-L nasal cannula oxygen. He just received a 20 mL/kg normal saline bolus. On examination, he has faint wheezes at the apices and diminished breath sounds at the bases. A nebulized albuterol dose is administered. The intensivist is called a short time later because the patient's saturations have dropped to 89% when placed back on 2-L nasal cannula oxygen. His vital signs are now: heart rate, 165 beats/min; blood pressure, 105/64 mm He; and respiratory rate, 40 breaths/min. Breath sounds are more easily audible with diffuse wheezes and rhonchi. Which of the following is the most likely underlying explanation for his drop in oxygen saturation?",
+    "scenario": "A 10-year-old boy with status asthmaticus is admitted to the pediatric ICU from the emergency department. He is afebrile with the following vital signs: heart rate, 145 beats/min; blood pressure, 115/71 mm Hg; respiratory rate, 42 breaths/min; and oxygen saturations, 95% on 2-L nasal cannula oxygen. He just received a 20 mL/kg normal saline bolus. On examination, he has faint wheezes at the apices and diminished breath sounds at the bases. A nebulized albuterol dose is administered. The intensivist is called a short time later because the patient's saturations have dropped to 89% when placed back on 2-L nasal cannula oxygen. His vital signs are now: heart rate, 165 beats/min; blood pressure, 105/64 mm Hg; and respiratory rate, 40 breaths/min. Breath sounds are more easily audible with diffuse wheezes and rhonchi. Which of the following is the most likely underlying explanation for his drop in oxygen saturation?",
     "choices": {
       "A": "Extravascular lung water",
       "B": "Decreased cardiac filling due to tachycardia",
@@ -913,16 +916,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7045,
     "title": "PMCCKAP 2022 Question 45",
-    "scenario": "AS-year-old boy sustained multiple injuries and fractured multiple bones in a motor vehicle collision. A nerve block with bupivacaine is administered to provide local anesthesia for a laceration repair. Shortly after admission to the pediatric ICU, he develops ventricular arrhythmias that progress to ventricular tachycardia with no pulse. CPR results in the return of spontaneous rhythm but, despite epinephrine and a 40-mL/kg normal saline bolus, his blood pressure remains low at 62/34 mm Hg. Which of the following IV medications is most appropriate?",
+    "scenario": "A 5-year-old boy sustained multiple injuries and fractured multiple bones in a motor vehicle collision. A nerve block with bupivacaine is administered to provide local anesthesia for a laceration repair. Shortly after admission to the pediatric ICU, he develops ventricular arrhythmias that progress to ventricular tachycardia with no pulse. CPR results in the return of spontaneous rhythm but, despite epinephrine and a 40-mL/kg normal saline bolus, his blood pressure remains low at 62/34 mm Hg. Which of the following IV medications is most appropriate?",
     "choices": {
       "A": "Hydrocortisone",
       "B": "Sodium bicarbonate",
-      "C": "20%lipid emulsion",
+      "C": "20% lipid emulsion",
       "D": "Magnesium sulfate",
-      "E": "Calciumchloride"
+      "E": "Calcium chloride"
     },
     "correctAnswer": "C",
-    "correctAnswerText": "20%lipid emulsion",
+    "correctAnswerText": "20% lipid emulsion",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -934,7 +937,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7046,
     "title": "PMCCKAP 2022 Question 46",
-    "scenario": "A 5-year-old boy with ornithine transcarbamylase deficiency underwent deceased donor liver transplantation and was subsequently admitted to the ICU. The patient arrives to the ICU endotracheally intubated on volume-targeted synchronized intermittent mandatory ventilation with an abdominal drain in place. Over the first postoperative night, the patient's urine output gradually decreases despite ongoing fluid resuscitation and initiation of dopamine therapy. Peak inspiratory pressure and end-tidal CO, measurements are also rising during this time. Which of the following is the most likely explanation for these clinical changes?",
+    "scenario": "A 5-year-old boy with ornithine transcarbamylase deficiency underwent deceased donor liver transplantation and was subsequently admitted to the ICU. The patient arrives to the ICU endotracheally intubated on volume-targeted synchronized intermittent mandatory ventilation with an abdominal drain in place. Over the first postoperative night, the patient's urine output gradually decreases despite ongoing fluid resuscitation and initiation of dopamine therapy. Peak inspiratory pressure and end-tidal CO₂ measurements are also rising during this time. Which of the following is the most likely explanation for these clinical changes?",
     "choices": {
       "A": "Intravascular volume depletion",
       "B": "Acute tubular necrosis",
@@ -956,9 +959,9 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7047,
     "title": "PMCCKAP 2022 Question 47",
-    "scenario": "A5-day-old girl with hypoplastic left heart syndrome undergoes a Norwood procedure with Sano modification. Afterward, she is brought to the pediatric ICU. Initial arterial blood gas analysis reveals: pH, 7.51; PaC0,, 30 mm Hg; PaO, 42 mm Hg; and arterial oxygen saturation, 83%. She is mechanically ventilated on pressure-regulated volume control mode with the following settings: tidal volume, 7 mL/kg; positive end-expiratory pressure (PEEP), 7 cm H2O; rate, 30 breaths/min; and FIO2, 0.23. Near-infrared spectroscopy (NIRS) on the forehead reads 32%, and the pulse oximetry reading on her left leg is 78%. NIRS reading begins to decline to the mid-20s but pulse oximetry reading remains 75-80%. Which of the following is the most effective means of increasing cerebral oxygen delivery?",
+    "scenario": "A 5-day-old girl with hypoplastic left heart syndrome undergoes a Norwood procedure with Sano modification. Afterward, she is brought to the pediatric ICU. Initial arterial blood gas analysis reveals: pH, 7.51; PaCO₂ 30 mm Hg; PaO₂ 42 mm Hg; and arterial oxygen saturation, 83%. She is mechanically ventilated on pressure-regulated volume control mode with the following settings: tidal volume, 7 mL/kg; positive end-expiratory pressure (PEEP), 7 cm H₂O; rate, 30 breaths/min; and FiO₂, 0.23. Near-infrared spectroscopy (NIRS) on the forehead reads 32%, and the pulse oximetry reading on her left leg is 78%. NIRS reading begins to decline to the mid-20s but pulse oximetry reading remains 75-80%. Which of the following is the most effective means of increasing cerebral oxygen delivery?",
     "choices": {
-      "A": "Increase FIO2.",
+      "A": "Increase FiO₂.",
       "B": "Decrease PEEP.",
       "C": "Decrease minute ventilation.",
       "D": "Decrease inspiratory time.",
@@ -977,9 +980,9 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7048,
     "title": "PMCCKAP 2022 Question 48",
-    "scenario": "A2-month-old boy is brought to the pediatric emergency department (ED). He was born full-term via normal vaginal delivery. Today, he was in his usual state of health prior to his parents finding him unresponsive in his crib. In the ED, the team performs CPR for 40 minutes with no return of spontaneous circulation. This patient's cardiac arrest is most likely secondary to which of the following?",
+    "scenario": "A 2-month-old boy is brought to the pediatric emergency department (ED). He was born full-term via normal vaginal delivery. Today, he was in his usual state of health prior to his parents finding him unresponsive in his crib. In the ED, the team performs CPR for 40 minutes with no return of spontaneous circulation. This patient's cardiac arrest is most likely secondary to which of the following?",
     "choices": {
-      "A": "Arhythmia",
+      "A": "Arrhythmia",
       "B": "Coronary ischemia",
       "C": "Undiagnosed heart disease",
       "D": "Acute hypoxia",
@@ -998,7 +1001,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7049,
     "title": "PMCCKAP 2022 Question 49",
-    "scenario": "A3-month-old boy with irritability, constipation, weak cry, drooling, and respiratory distress requires intubation and mechanical ventilation. Which of the following is the most likely cause of these symptoms?",
+    "scenario": "A 3-month-old boy with irritability, constipation, weak cry, drooling, and respiratory distress requires intubation and mechanical ventilation. Which of the following is the most likely cause of these symptoms?",
     "choices": {
       "A": "Acetylcholine receptor reversibly bound at the motor end plate",
       "B": "Acetylcholine release blocked at the presynaptic membrane",
@@ -1020,7 +1023,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7050,
     "title": "PMCCKAP 2022 Question 50",
-    "scenario": "A 17-year-old boy presents with a 1-day history of headache, nausea, vomiting, and mild photophobia has the CT scan shown below. He collapsed in the school gym earlier today while playing basketball. His medical history is unremarkable and urine drug screen is negative. Which of the following is the most likely diagnosis?",
+    "scenario": "A 17-year-old boy with a 1-day history of headache, nausea, vomiting, and mild photophobia has the CT scan shown below. He collapsed in the school gym earlier today while playing basketball. His medical history is unremarkable and urine drug screen is negative. Which of the following is the most likely diagnosis?",
     "choices": {
       "A": "Metastatic tumor",
       "B": "Craniopharyngioma",
@@ -1082,6 +1085,9 @@ export const mcckap2022Questions: Question[] = [
       "Trottestam H, Horne A, Arico M, et al; Histiocyte Society. Chemoimmunotherapy for hemophagocytic lymphohistiocytosis: long-term results of the HLH-04 treatment protocol. Blood. 2011 Oct 27;118(17):4577-4584.",
       "Crayne C, Cron RQ. Pediatric macrophage activation syndrome, recognizing the tip of the ilceberg. Eur J Rheumatol. 2019 Dec 3;7(Suppl 1):1-8.",
       "Minoia F, Bovis F, Davi S, et al; Pediatric Rheumatology International Trials Organization; Childhood Arthritis and Rheumatology Research Alliance; Pediatric Rheumatology Collaborative Study Group; Histiocyte Society. Development and initial validation of the MS score for diagnosis of macrophage activation syndrome in systemic juvenile idiopathic arthritis. Ann Rheurn Dis. 2019 Oct;78(10):1357-1362."
+    ],
+    "sourceNotes": [
+      "The scan gives the hemoglobin unit as mg/dL. The value and unit are retained as printed."
     ]
   },
   {
@@ -1090,9 +1096,9 @@ export const mcckap2022Questions: Question[] = [
     "scenario": "A 12-year-old boy is admitted to the pediatric ICU with status asthmaticus. He is given a trial of heliox (70% helium/30% oxygen) and, after 30 minutes of therapy, has much less distress. Which of the following characteristics of heliox is most likely responsible for this improvement?",
     "choices": {
       "A": "It decreases the Reynolds number in turbulent flow airways.",
-      "B": "Itisdenser than nitrogen and more effective at delivering bronchodilator medications.",
-      "C": "Ithasdirect bronchodilatory effects.",
-      "D": "Ithas lower viscosity than air and hence results in laminar flow.",
+      "B": "It is denser than nitrogen and more effective at delivering bronchodilator medications.",
+      "C": "It has direct bronchodilatory effects.",
+      "D": "It has lower viscosity than air and hence results in laminar flow.",
       "E": "It has pulmonary vasodilatory properties."
     },
     "correctAnswer": "A",
@@ -1107,7 +1113,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7054,
     "title": "PMCCKAP 2022 Question 54",
-    "scenario": "A 12-year-old girl with chronic renal insufficiency and oliguria due to lupus nephritis is brought to the emergency department with seizures. Her blood pressure is 190/120 mm Hg, Her medical history i significant for hypertension that is difficult to control and has required multiple hospital admissions. Which of the following is the most appropriate initial medication for her?",
+    "scenario": "A 12-year-old girl with chronic renal insufficiency and oliguria due to lupus nephritis is brought to the emergency department with seizures. Her blood pressure is 190/120 mm Hg. Her medical history is significant for hypertension that is difficult to control and has required multiple hospital admissions. Which of the following is the most appropriate initial medication for her?",
     "choices": {
       "A": "Furosemide",
       "B": "Hydralazine",
@@ -1128,15 +1134,15 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7055,
     "title": "PMCCKAP 2022 Question 55",
-    "scenario": "AT7-year-old boy sustained a depressed skull fracture and epidural hematoma in a motor vehicle collision. In the emergency department, his Glasgow Coma Scale (GCS) score is 13 (eye 3, verbal 4, motor 6). He is transported to the operating room for a craniotomy. He receives rocuronium, fentanyl, propofol, and sevoflurane for anesthesia. All are discontinued after the procedure. He is extubated and transported to the pediatric ICU. 3 hours postoperatively, his GCS score is 8 (eye 3, verbal 2, motor 3). A partial dose of naloxone is administered with no improvement. A train-of-four stimulation is performed with a ratio of 0.92. Which of the following is the most appropriate next step in management?",
+    "scenario": "A 7-year-old boy sustained a depressed skull fracture and epidural hematoma in a motor vehicle collision. In the emergency department, his Glasgow Coma Scale (GCS) score is 13 (eye 3, verbal 4, motor 6). He is transported to the operating room for a craniotomy. He receives rocuronium, fentanyl, propofol, and sevoflurane for anesthesia. All are discontinued after the procedure. He is extubated and transported to the pediatric ICU. 3 hours postoperatively, his GCS score is 8 (eye 3, verbal 2, motor 3). A partial dose of naloxone is administered with no improvement. A train-of-four stimulation is performed with a ratio of 0.92. Which of the following is the most appropriate next step in management?",
     "choices": {
       "A": "Administer neostigmine.",
       "B": "Administer sugammadex.",
-      "C": "ObtainaheadCTscan.",
+      "C": "Obtain a head CT scan.",
       "D": "Administer flumazenil."
     },
     "correctAnswer": "C",
-    "correctAnswerText": "ObtainaheadCTscan.",
+    "correctAnswerText": "Obtain a head CT scan.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1147,7 +1153,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7056,
     "title": "PMCCKAP 2022 Question 56",
-    "scenario": "A12-month-old infant is admitted for altered mental status. The parents report that he has been irritable, then lethargic, with decreased oral intake and repeatedly retracting the legs up into the abdomen. Which of the following is the most likely diagnosis?",
+    "scenario": "A 12-month-old infant is admitted for altered mental status. The parents report that he has been irritable, then lethargic, with decreased oral intake and repeatedly retracting the legs up into the abdomen. Which of the following is the most likely diagnosis?",
     "choices": {
       "A": "Appendicitis",
       "B": "Seizures",
@@ -1167,12 +1173,12 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7057,
     "title": "PMCCKAP 2022 Question 57",
-    "scenario": "A4-month-old full-term infant is intubated on positive pressure ventilation with a positive end-expiratory pressure (PEEP) of 5 cm H2O for acute bronchiolitis with respiratory failure, Which of the following best describes pediatric lung mechanics with regard to the PEEP setting?",
+    "scenario": "A 4-month-old full-term infant is intubated on positive pressure ventilation with a positive end-expiratory pressure (PEEP) of 5 cm H₂O for acute bronchiolitis with respiratory failure. Which of the following best describes pediatric lung mechanics with regard to the PEEP setting?",
     "choices": {
       "A": "Infants have closing capacities greater than functional residual capacity.",
       "B": "Decreased compliance of the infant chest increases the possibility of lung collapse.",
       "C": "Surfactant production in infants is low, making it more likely for their lungs to collapse.",
-      "D": "PEEP is set at 5 cm H2O to compensate for ventilator tubing resistance.",
+      "D": "PEEP is set at 5 cm H₂O to compensate for ventilator tubing resistance.",
       "E": "The flow characteristics of a small endotracheal tube require the use of PEEP."
     },
     "correctAnswer": "A",
@@ -1188,7 +1194,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7058,
     "title": "PMCCKAP 2022 Question 58",
-    "scenario": "AS-year-old girl with uncompensated septic shock and a hemoglobin level of 8 g/dL receives a packed RBC transfusion. A 2-hour follow-up laboratory sample shows a hemoglobin level of 9.2 g/dL. Her lactate remains elevated at 3.2 mmol/L and mixed venous oxygen saturation remains 66%. Which of the following characteristics of stored RBCs may account for the lack of improvement in oxygen delivery despite transfusion in this patient?",
+    "scenario": "A 5-year-old girl with uncompensated septic shock and a hemoglobin level of 8 g/dL receives a packed RBC transfusion. A 2-hour follow-up laboratory sample shows a hemoglobin level of 9.2 g/dL. Her lactate remains elevated at 3.2 mmol/L and mixed venous oxygen saturation remains 66%. Which of the following characteristics of stored RBCs may account for the lack of improvement in oxygen delivery despite transfusion in this patient?",
     "choices": {
       "A": "Increased adhesion and aggregation",
       "B": "Decreased 2,3-diphosphoglycerate",
@@ -1208,16 +1214,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7059,
     "title": "PMCCKAP 2022 Question 59",
-    "scenario": "A 10-year-old boy has been on venoarterial extracorporeal membrane oxygenation (VA ECMO) through femoral venous and carotid arterial cannulas for refractory acute respiratory distress syndrome (ARDS) and septic shock. His ventilator settings are: peak inspiratory pressure, 15 cm H2O; positive end-expiratory pressure, 10 cm H2O; rate, 10 breaths/min; and FIO2 0.3. On day 4, the team notices low lung volumes on chest radiograph, desaturation to the low 80s, hypotension, and oliguria. His blood pressure continues to drop despite the increase in ECMO flow and the addition of IV dopamine and IV epinephrine. His ECMO circuit continues to alarm repeatedly for low venous drainage despite multiple fluid boluses. Due to his increased abdominal girth and increased gastric drainage, the team decides to withhold feeding. He is normothermic, well sedated, and paralyzed. His furosemide infusion was discontinued because of his persistent hypotension. His fluid balance is overall positive 3 L. Laboratory analysis shows: hemoglobin, 11 g/dL; platelet count, 350,000; blood lactate level, 4.5 mmol/L; BUN, 25 mg/dL; and creatinine, 1.7 mg/dL. Which of the following is the next best step in his care?",
+    "scenario": "A 10-year-old boy has been on venoarterial extracorporeal membrane oxygenation (VA ECMO) through femoral venous and carotid arterial cannulas for refractory acute respiratory distress syndrome (ARDS) and septic shock. His ventilator settings are: peak inspiratory pressure, 15 cm H₂O; positive end-expiratory pressure, 10 cm H₂O; rate, 10 breaths/min; and FiO₂ 0.3. On day 4, the team notices low lung volumes on chest radiograph, desaturation to the low 80s, hypotension, and oliguria. His blood pressure continues to drop despite the increase in ECMO flow and the addition of IV dopamine and IV epinephrine. His ECMO circuit continues to alarm repeatedly for low venous drainage despite multiple fluid boluses. Due to his increased abdominal girth and increased gastric drainage, the team decides to withhold feeding. He is normothermic, well sedated, and paralyzed. His furosemide infusion was discontinued because of his persistent hypotension. His fluid balance is overall positive 3 L. Laboratory analysis shows: hemoglobin, 11 g/dL; platelet count, 350,000; blood lactate level, 4.5 mmol/L; BUN, 25 mg/dL; and creatinine, 1.7 mg/dL. Which of the following is the next best step in his care?",
     "choices": {
       "A": "Restart furosemide infusion.",
       "B": "Start renal replacement therapy.",
-      "C": "Checkbladder pressure.",
+      "C": "Check bladder pressure.",
       "D": "Add vasopressin infusion.",
       "E": "Transfuse packed RBCs."
     },
     "correctAnswer": "C",
-    "correctAnswerText": "Checkbladder pressure.",
+    "correctAnswerText": "Check bladder pressure.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1228,10 +1234,10 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7060,
     "title": "PMCCKAP 2022 Question 60",
-    "scenario": "A5-day-old boy is admitted to the pediatric ICU after repair of an interrupted aortic arch, type B. He has other congenital defects including cleft palate and bilateral club feet. The cardiothoracic surgeon reports to the ICU team that no thymic tissue was present on median sternotomy. Which of the following immunodeficiencies s likely to be present in this patient?",
+    "scenario": "A 5-day-old boy is admitted to the pediatric ICU after repair of an interrupted aortic arch, type B. He has other congenital defects including cleft palate and bilateral club feet. The cardiothoracic surgeon reports to the ICU team that no thymic tissue was present on median sternotomy. Which of the following immunodeficiencies is likely to be present in this patient?",
     "choices": {
       "A": "Normal numbers of B cells with absent T and natural killer cells",
-      "B": "Absence of circulating 8 cells in peripheral blood",
+      "B": "Absence of circulating B cells in peripheral blood",
       "C": "Absent expression of CD11/CD18 beta-2 integrin complex",
       "D": "Decreased total CD4+/CD8+ cell count",
       "E": "Immunoglobulin A deficiency"
@@ -1293,16 +1299,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7064,
     "title": "PMCCKAP 2022 Question 64",
-    "scenario": "A 6-year-old boy is admitted to the pediatric ICU for management of a severe traumatic brain injury (TBI). He is intubated, has an intracranial pressure monitor, and is receiving standard therapy to maintain his cerebral perfusion pressure. 2 days after his initial injury, intracranial pressures increase to more than 20 mm Hg despite medical management with first-tier therapies including adequate sedation, seizure prevention, and maintenance of serum sodium above 150 mEq/L with hyperosmolar therapy. His examination is otherwise stable with symmetrically reactive pupils. His most recent arterial blood gas analysis shows: pH, 7.38; PaCOj, 35 mm Hg; and Pa0,, 120 mm Hg. A medical student suggests increasing minute ventilation to decrease PaC0; to less than 30 mm Hg. Which of the following must be kept in mind regarding PaCO, management in severe TBI?",
+    "scenario": "A 6-year-old boy is admitted to the pediatric ICU for management of a severe traumatic brain injury (TBI). He is intubated, has an intracranial pressure monitor, and is receiving standard therapy to maintain his cerebral perfusion pressure. 2 days after his initial injury, intracranial pressures increase to more than 20 mm Hg despite medical management with first-tier therapies including adequate sedation, seizure prevention, and maintenance of serum sodium above 150 mEq/L with hyperosmolar therapy. His examination is otherwise stable with symmetrically reactive pupils. His most recent arterial blood gas analysis shows: pH, 7.38; PaCO₂, 35 mm Hg; and PaO₂ 120 mm Hg. A medical student suggests increasing minute ventilation to decrease PaCO₂ to less than 30 mm Hg. Which of the following must be kept in mind regarding PaCO₂ management in severe TBI?",
     "choices": {
-      "A": "Hyperventilation to PacO less than 35 mm Hg should be used only for treatment of acute herniation.",
-      "B": "The goal range for severe TBI is Pac0; 30 to 40 mm Hg.",
-      "C": "Decreasing PaCO; leads to vasodilatation and improved cerebral blood flow.",
-      "D": "Hyperventilation to PaCO, less than 30 mm Hg is never recommended.",
-      "E": "Prolonged duration of PaC0 less than 35 mm Hg requires advanced neuromonitoring."
+      "A": "Hyperventilation to PaCO₂ less than 35 mm Hg should be used only for treatment of acute herniation.",
+      "B": "The goal range for severe TBI is PaCO₂ 30 to 40 mm Hg.",
+      "C": "Decreasing PaCO₂ leads to vasodilatation and improved cerebral blood flow.",
+      "D": "Hyperventilation to PaCO₂ less than 30 mm Hg is never recommended.",
+      "E": "Prolonged duration of PaCO₂ less than 35 mm Hg requires advanced neuromonitoring."
     },
     "correctAnswer": "E",
-    "correctAnswerText": "Prolonged duration of PaC0 less than 35 mm Hg requires advanced neuromonitoring.",
+    "correctAnswerText": "Prolonged duration of PaCO₂ less than 35 mm Hg requires advanced neuromonitoring.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1338,7 +1344,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7067,
     "title": "PMCCKAP 2022 Question 67",
-    "scenario": "Afull-term neonate whose mother had an uncomplicated pregnancy and delivery is postnatally diagnosed with truncus arteriosus. After an uncomplicated arterial switch operation, the patient is persistently hypocalcemic in the postoperative period, requiring a calcium chloride infusion to maintain goal levels. A diagnosis of 22q11.2 deletion syndrome is suspected. Which of the following describes the mechanism of hypocalcemia in patients with 22q11.2 syndrome?",
+    "scenario": "A full-term neonate whose mother had an uncomplicated pregnancy and delivery is postnatally diagnosed with truncus arteriosus. After an uncomplicated arterial switch operation, the patient is persistently hypocalcemic in the postoperative period, requiring a calcium chloride infusion to maintain goal levels. A diagnosis of 22q11.2 deletion syndrome is suspected. Which of the following describes the mechanism of hypocalcemia in patients with 22q11.2 syndrome?",
     "choices": {
       "A": "Primary hypoparathyroidism secondary to a mutation in the parathyroid hormone gene",
       "B": "Secondary hypoparathyroidism due to damage to the parathyroid glands",
@@ -1358,7 +1364,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7068,
     "title": "PMCCKAP 2022 Question 68",
-    "scenario": "A 5-year old boy is admitted to the pediatric ICU with rhinoviral pneumonia. He subsequently develops foul-smelling diarrhea and is diagnosed with Clostridioides difficile enteritis. Which of the following isolation designation and precaution measures are most appropriate?",
+    "scenario": "A 5-year-old boy is admitted to the pediatric ICU with rhinoviral pneumonia. He subsequently develops foul-smelling diarrhea and is diagnosed with Clostridioides difficile enteritis. Which of the following isolation designation and precaution measures are most appropriate?",
     "choices": {
       "A": "Standard and contact isolation; hand hygiene with alcohol-based sanitizer before and after; gloves and gown",
       "B": "Standard and droplet isolation; hand hygiene with alcohol-based sanitizer before and after; gloves, gown, and face mask",
@@ -1378,7 +1384,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7069,
     "title": "PMCCKAP 2022 Question 69",
-    "scenario": "A7-month-old unresponsive boy is brought to the emergency department (ED). At the scene, the mother's boyfriend told emergency medical services that the patient was running, tripped over some toys in the living room, and may have hit his head. Glasgow Coma Scale score on presentation to the ED is 6 (motor 4, verbal 1, eye opening 1). Skin examination reveals bruising on cheeks bilaterally. The trauma team orders an emergent CT scan after the airway is secured. A head CT scan shows a large, right-sided subdural hematoma. Physical examination and vital signs support increased intracranial pressure. Which of the following is the most likely explanation for this lesion?",
+    "scenario": "A 7-month-old unresponsive boy is brought to the emergency department (ED). At the scene, the mother's boyfriend told emergency medical services that the patient was running, tripped over some toys in the living room, and may have hit his head. Glasgow Coma Scale score on presentation to the ED is 6 (motor 4, verbal 1, eye opening 1). Skin examination reveals bruising on cheeks bilaterally. The trauma team orders an emergent CT scan after the airway is secured. A head CT scan shows a large, right-sided subdural hematoma. Physical examination and vital signs support increased intracranial pressure. Which of the following is the most likely explanation for this lesion?",
     "choices": {
       "A": "Mass effect of previously undiagnosed tumor causing the poor gait leading to the fall",
       "B": "Tearing of the bridging veins secondary to shaking the patient",
@@ -1398,7 +1404,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7070,
     "title": "PMCCKAP 2022 Question 70",
-    "scenario": "A 14-year-old boy with moderate persistent asthma is admitted to the pediatric ICU with a 1-day history of progressive increased work of breathing after mowing a lawn. His vital signs are: respiratory rate, 30 breaths/min; and oxygen saturation as measured by pulse oximetry, 92% on continuous albuterol at a rate of 20 mg/hr driven by 100% oxygen. On examination, he has severely diminished breath sounds throughout all lung fields and barely audible wheezing with severe retractions. Current arterial blood gas analysis shows: pH, 7.36; PaC0;, 30 mm Hg; Pa0j, 60 mm Hg; and base excess, 4 mEq/L. He is on IV corticosteroids. Which of the following is the most appropriate next step in the treatment of his exacerbation?",
+    "scenario": "A 14-year-old boy with moderate persistent asthma is admitted to the pediatric ICU with a 1-day history of progressive increased work of breathing after mowing a lawn. His vital signs are: respiratory rate, 30 breaths/min; and oxygen saturation as measured by pulse oximetry, 92% on continuous albuterol at a rate of 20 mg/hr driven by 100% oxygen. On examination, he has severely diminished breath sounds throughout all lung fields and barely audible wheezing with severe retractions. Current arterial blood gas analysis shows: pH, 7.36; PaCO₂, 30 mm Hg; PaO₂, 60 mm Hg; and base excess, −4 mEq/L. He is on IV corticosteroids. Which of the following is the most appropriate next step in the treatment of his exacerbation?",
     "choices": {
       "A": "Endotracheal intubation",
       "B": "Inhaled heliox",
@@ -1424,7 +1430,7 @@ export const mcckap2022Questions: Question[] = [
       "A": "Magnesium sulfate",
       "B": "Amiodarone",
       "C": "Procainamide",
-      "D": "Propranalol",
+      "D": "Propranolol",
       "E": "Lidocaine"
     },
     "correctAnswer": "A",
@@ -1448,7 +1454,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7072,
     "title": "PMCCKAP 2022 Question 72",
-    "scenario": "AA9-month-old boy is brought to the emergency department by a relative who found the infant alone in dirty conditions. The infant's mother has a history of significant drug abuse. On examination, the patient is awake, alert, and crying, with severe cachexia and muscle wasting. While length and head circumference are appropriate for age, his weight is less than the first percentile. He appears moderately dehydrated and is administered a 20 mL/kg normal saline bolus. His laboratory analysis is unremarkable. In an effort to calm the infant, he is offered a bottle and promptly consumes 7 oz. of standard formula. He is subsequently admitted to the pediatric ICU for further observation. Which of the following electrolyte abnormalities is most likely in this patient?",
+    "scenario": "A 9-month-old boy is brought to the emergency department by a relative who found the infant alone in dirty conditions. The infant's mother has a history of significant drug abuse. On examination, the patient is awake, alert, and crying, with severe cachexia and muscle wasting. While length and head circumference are appropriate for age, his weight is less than the first percentile. He appears moderately dehydrated and is administered a 20 mL/kg normal saline bolus. His laboratory analysis is unremarkable. In an effort to calm the infant, he is offered a bottle and promptly consumes 7 oz. of standard formula. He is subsequently admitted to the pediatric ICU for further observation. Which of the following electrolyte abnormalities is most likely in this patient?",
     "choices": {
       "A": "Hypoglycemia",
       "B": "Hypophosphatemia",
@@ -1468,15 +1474,15 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7073,
     "title": "PMCCKAP 2022 Question 73",
-    "scenario": "A 12-year-old girl is intubated for pediatric acute respiratory distress syndrome (ARDS). Her ventilator settings are: tidal volume, 6 mL/kg; rate, 22 breaths/min; inspiratory time, 1 sec; positive end- expiratory pressure (PEEP), 8 cm H2O; and FIO2 0.8. PEEP is subsequently increased to 12 cm H2O. Pulse oximetry improves from 70% to 88%. The clinician draws the curve shown below and explains that, in addition to improving hypoxemia, the increased PEEP has likely led to which of the following changes on the curve?",
+    "scenario": "A 12-year-old girl is intubated for pediatric acute respiratory distress syndrome (ARDS). Her ventilator settings are: tidal volume, 6 mL/kg; rate, 22 breaths/min; inspiratory time, 1 sec; positive end-expiratory pressure (PEEP), 8 cm H₂O; and FiO₂ 0.8. PEEP is subsequently increased to 12 cm H₂O. Pulse oximetry improves from 70% to 88%. The clinician draws the curve shown below and explains that, in addition to improving hypoxemia, the increased PEEP has likely led to which of the following changes on the curve?",
     "choices": {
-      "A": "AtoC",
-      "B": "CtoD",
-      "C": "BtoD",
-      "D": "AtoE"
+      "A": "A to C",
+      "B": "C to D",
+      "C": "B to D",
+      "D": "A to E"
     },
     "correctAnswer": "A",
-    "correctAnswerText": "AtoC",
+    "correctAnswerText": "A to C",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1493,12 +1499,12 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7074,
     "title": "PMCCKAP 2022 Question 74",
-    "scenario": "A 14-year-old boy is evaluated in the emergency department with delirium and hyperthermia. His vital signs are: temperature, 40.5 °C (104.9 °F); heart rate, 145 beats/mi; and blood pressure, 140/90 mm Hg. His medical history includes attention-deficit/hyperactivity disorder, panic disorder, schizophrenia, and thyroid dysfunction. His medications include methimazole, olanzapine, and sertraline. His symptoms were mild for about a week until today. On physical examination, he is agitated, delirious, flushed, and diaphoretic. His pupils are equal and reactive to light, and all extremities are warm and well perfused with a certain degree of rigidity. The remainder of the examination is normal. Laboratory findings are normal, except for mild hyperkalemia of 5.3 mmol/L. A urine sample is dark red. Which of the following is the most likely diagnosis?",
+    "scenario": "A 14-year-old boy is evaluated in the emergency department with delirium and hyperthermia. His vital signs are: temperature, 40.5 °C (104.9 °F); heart rate, 145 beats/min; and blood pressure, 140/90 mm Hg. His medical history includes attention-deficit/hyperactivity disorder, panic disorder, schizophrenia, and thyroid dysfunction. His medications include methimazole, olanzapine, and sertraline. His symptoms were mild for about a week until today. On physical examination, he is agitated, delirious, flushed, and diaphoretic. His pupils are equal and reactive to light, and all extremities are warm and well perfused with a certain degree of rigidity. The remainder of the examination is normal. Laboratory findings are normal, except for mild hyperkalemia of 5.3 mmol/L. A urine sample is dark red. Which of the following is the most likely diagnosis?",
     "choices": {
-      "A": "Serotoninsyndrome",
+      "A": "Serotonin syndrome",
       "B": "Neuroleptic malignant syndrome",
       "C": "Malignant hyperthermia",
-      "D": "Thyroidstorm",
+      "D": "Thyroid storm",
       "E": "Anticholinergic toxicity"
     },
     "correctAnswer": "B",
@@ -1536,14 +1542,14 @@ export const mcckap2022Questions: Question[] = [
     "title": "PMCCKAP 2022 Question 76",
     "scenario": "A 15-year-old boy sustained subdural and epidural bleeds in a motor vehicle collision and subsequently underwent an emergency decompressive craniectomy. An external ventricular drain was inserted and he was transferred to the pediatric ICU. He is intubated and sedated. His vital signs are: heart rate, 90 beats/min; respiratory rate, 20 breaths/min; and blood pressure, 112/64 mm Hg; and mean arterial pressure, 80 mm Hg. The intracranial pressure reading from the external ventricular drain is 17 mm Hg. His central venous pressure is 13 mm Hg. What is the cerebral perfusion pressure?",
     "choices": {
-      "A": "50mm Hg",
-      "B": "63mm Hg",
+      "A": "50 mm Hg",
+      "B": "63 mm Hg",
       "C": "77 mm Hg",
       "D": "97 mm Hg",
-      "E": "118mm Hg"
+      "E": "118 mm Hg"
     },
     "correctAnswer": "B",
-    "correctAnswerText": "63mm Hg",
+    "correctAnswerText": "63 mm Hg",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1556,15 +1562,15 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7077,
     "title": "PMCCKAP 2022 Question 77",
-    "scenario": "A-year-old girl was sustained inhalation injuries in a house fire and is admitted to the pediatric ICU for mechanical ventilation. Carbon monoxide testing with co-oximetry analysis shows a carboxyhemoglobin level of 5256. Which of the following findings is most likely to be seen on further laboratory testing or clinical examination?",
+    "scenario": "A 6-year-old girl sustained inhalation injuries in a house fire and is admitted to the pediatric ICU for mechanical ventilation. Carbon monoxide testing with co-oximetry analysis shows a carboxyhemoglobin level of 52%. Which of the following findings is most likely to be seen on further laboratory testing or clinical examination?",
     "choices": {
-      "A": "Metbolicacidosis",
-      "B": "Low PaO,",
+      "A": "Metabolic acidosis",
+      "B": "Low PaO₂",
       "C": "Low oxygen saturation",
-      "D": "Highoxyhemoglobin level"
+      "D": "High oxyhemoglobin level"
     },
     "correctAnswer": "A",
-    "correctAnswerText": "Metbolicacidosis",
+    "correctAnswerText": "Metabolic acidosis",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1576,16 +1582,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7078,
     "title": "PMCCKAP 2022 Question 78",
-    "scenario": "A 12-year-old girl with a developmental delay and static encephalopathy is admitted postoperatively after a thoracolumbar spinal fusion. On postoperative day 3, she develops acute respiratory failure secondary to aspiration and requires intubation and mechanical ventilatory support. Current ventilator settings are: FIO2, 0.80; rate, 20 breaths/min; tidal volume, 7 mL/kg; peak inspiratory pressures, 35 cm H2O; and positive end-expiratory pressure, 12 cm H2O. Which of the following most accurately describes changes at the cellular level associated with this acute lung injury?",
+    "scenario": "A 12-year-old girl with a developmental delay and static encephalopathy is admitted postoperatively after a thoracolumbar spinal fusion. On postoperative day 3, she develops acute respiratory failure secondary to aspiration and requires intubation and mechanical ventilatory support. Current ventilator settings are: FiO₂, 0.80; rate, 20 breaths/min; tidal volume, 7 mL/kg; peak inspiratory pressures, 35 cm H₂O; and positive end-expiratory pressure, 12 cm H₂O. Which of the following most accurately describes changes at the cellular level associated with this acute lung injury?",
     "choices": {
-      "A": "Type | pneumocytes, which line the majority of the alveolar air space, produce more surfactant in response to direct injury.",
-      "B": "Type Il pneumocytes, which line the majority of the alveolar air space, produce more surfactant in response to direct injury.",
+      "A": "Type I pneumocytes, which line the majority of the alveolar air space, produce more surfactant in response to direct injury.",
+      "B": "Type II pneumocytes, which line the majority of the alveolar air space, produce more surfactant in response to direct injury.",
       "C": "Alveolar macrophages produce increased inflammatory cytokines to increase the production of surfactant.",
-      "D": "Type Il pneumocytes, which line a small portion of the alveolar air space, have reduced surfactant synthesis.",
-      "E": "Type | pneumocytes, which line a small portion of the alveolar air space, have reduced surfactant synthesis."
+      "D": "Type II pneumocytes, which line a small portion of the alveolar air space, have reduced surfactant synthesis.",
+      "E": "Type I pneumocytes, which line a small portion of the alveolar air space, have reduced surfactant synthesis."
     },
     "correctAnswer": "D",
-    "correctAnswerText": "Type Il pneumocytes, which line a small portion of the alveolar air space, have reduced surfactant synthesis.",
+    "correctAnswerText": "Type II pneumocytes, which line a small portion of the alveolar air space, have reduced surfactant synthesis.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1602,11 +1608,11 @@ export const mcckap2022Questions: Question[] = [
       "A": "Increase heparin to 40 U/kg/hr.",
       "B": "Transfuse platelets.",
       "C": "Administer vitamin K.",
-      "D": "Administer ATIll",
+      "D": "Administer ATIII",
       "E": "Change the membrane."
     },
     "correctAnswer": "D",
-    "correctAnswerText": "Administer ATIll",
+    "correctAnswerText": "Administer ATIII",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1617,13 +1623,13 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7080,
     "title": "PMCCKAP 2022 Question 80",
-    "scenario": "A 13-year-old boy's breathing room air is evaluated in the emergency department after being found unconscious in a house fire. His vital signs are: heart rate, 120 beats/min; respiratory rate, 25 breaths/min; blood pressure, 125/78 mm Hg; and oxygen saturation as measured by pulse oximetry, 97%. Arterial blood gas analysis reveals: pH, 7.43; PaCOj, 38 mm Hg; PaO;, 80 mm Hg; and arterial oxygen saturation, 53%. Which of the following is the most likely reason for the difference between pulse oximetry and arterial oxygen saturation levels?",
+    "scenario": "A 13-year-old boy breathing room air is evaluated in the emergency department after being found unconscious in a house fire. His vital signs are: heart rate, 120 beats/min; respiratory rate, 25 breaths/min; blood pressure, 125/78 mm Hg; and oxygen saturation as measured by pulse oximetry, 97%. Arterial blood gas analysis reveals: pH, 7.43; PaCO₂, 38 mm Hg; PaO₂, 80 mm Hg; and arterial oxygen saturation, 53%. Which of the following is the most likely reason for the difference between pulse oximetry and arterial oxygen saturation levels?",
     "choices": {
       "A": "Inhalational injury",
-      "B": "Pumonaryedema",
+      "B": "Pulmonary edema",
       "C": "Methemoglobinemia",
       "D": "Carboxyhemoglobin",
-      "E": "Sicklecelldisease"
+      "E": "Sickle cell disease"
     },
     "correctAnswer": "D",
     "correctAnswerText": "Carboxyhemoglobin",
@@ -1638,7 +1644,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7081,
     "title": "PMCCKAP 2022 Question 81",
-    "scenario": "Al-week-old, exclusively breast-fed, full term, 3-kg (6-1b.) boy presents with lethargy, emesis, and decreased oral intake. He is admitted to the pediatric ICU after resuscitation with 40 mL/kg of IV isotonic solution, but he remains anuric. His vital signs are: heart rate, 182 beats/min; respiratory rate, 56 breaths/min; and blood pressure, 55/32 mm Hg. On examination, he has delayed capillary refill in all extremities. Heart, lung, and genitalia examinations are unremarkable. Pulses are equal in all extremities. His electrolyte levels include: sodium, 121 mEq/L; potassium, 6.8 mEq/L; chloride, 101 mEq/L; glucose, 68 mg/dL; and bicarbonate, 10 mmol/L; BUN level, 10 mg/dL; and creatinine level, less than 0.4 mg/dL. Which of the following is the most appropriate next step in treating this infant?",
+    "scenario": "A 1-week-old, exclusively breast-fed, full term, 3-kg (6 lb.) boy presents with lethargy, emesis, and decreased oral intake. He is admitted to the pediatric ICU after resuscitation with 40 mL/kg of IV isotonic solution, but he remains anuric. His vital signs are: heart rate, 182 beats/min; respiratory rate, 56 breaths/min; and blood pressure, 55/32 mm Hg. On examination, he has delayed capillary refill in all extremities. Heart, lung, and genitalia examinations are unremarkable. Pulses are equal in all extremities. His electrolyte levels include: sodium, 121 mEq/L; potassium, 6.8 mEq/L; chloride, 101 mEq/L; glucose, 68 mg/dL; and bicarbonate, 10 mmol/L; BUN level, 10 mg/dL; and creatinine level, less than 0.4 mg/dL. Which of the following is the most appropriate next step in treating this infant?",
     "choices": {
       "A": "Initiate dialysis.",
       "B": "Administer sodium bicarbonate, 1 mEq/kg.",
@@ -1662,11 +1668,11 @@ export const mcckap2022Questions: Question[] = [
       "A": "Syrup of ipecac",
       "B": "Gastric lavage",
       "C": "Activated charcoal",
-      "D": "Whole-bowelirrigation",
+      "D": "Whole-bowel irrigation",
       "E": "Surgical decontamination"
     },
     "correctAnswer": "D",
-    "correctAnswerText": "Whole-bowelirrigation",
+    "correctAnswerText": "Whole-bowel irrigation",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1726,7 +1732,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7085,
     "title": "PMCCKAP 2022 Question 85",
-    "scenario": "Aresearcher wishes to study critical illness neuropathy in children admitted for respiratory failure to the pediatric ICU. She is able to find records of 15 patients admitted during a 20-year period who were placed on noninvasive or invasive respiratory support within 24 hours after PICU admission and were subsequently diagnosed with critical illness neuropathy. She performs statistical analyses to compare medication exposures of these patients with 60 demographically similar patients who were also placed on these types of respiratory support within 24 hours after admission during that same 20-year period. Which of the following types of investigations is this?",
+    "scenario": "A researcher wishes to study critical illness neuropathy in children admitted for respiratory failure to the pediatric ICU. She is able to find records of 15 patients admitted during a 20-year period who were placed on noninvasive or invasive respiratory support within 24 hours after PICU admission and were subsequently diagnosed with critical illness neuropathy. She performs statistical analyses to compare medication exposures of these patients with 60 demographically similar patients who were also placed on these types of respiratory support within 24 hours after admission during that same 20-year period. Which of the following types of investigations is this?",
     "choices": {
       "A": "Longitudinal study",
       "B": "Randomized control study",
@@ -1747,7 +1753,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7086,
     "title": "PMCCKAP 2022 Question 86",
-    "scenario": "Al4-year-old boy with a history of Wilson disease is admitted to the pediatric ICU with worsening acute kidney injury complicated by hypertensive urgency. On admission, his blood pressure is 194/112 mm Hg. He is awake, alert, and neurologically intact. His only symptom is a mild frontal headache. Physical examination is significant for jaundice and ascites. An antihypertensive agent is initiated. During the first several hours, his blood pressure slowly declines. He becomes acutely encephalopathic and hypotensive. Blood gas analysis reveals marked metabolic acidosis. Which of the following antihypertensive agents is most likely responsible for this decompensation?",
+    "scenario": "A 14-year-old boy with a history of Wilson disease is admitted to the pediatric ICU with worsening acute kidney injury complicated by hypertensive urgency. On admission, his blood pressure is 194/112 mm Hg. He is awake, alert, and neurologically intact. His only symptom is a mild frontal headache. Physical examination is significant for jaundice and ascites. An antihypertensive agent is initiated. During the first several hours, his blood pressure slowly declines. He becomes acutely encephalopathic and hypotensive. Blood gas analysis reveals marked metabolic acidosis. Which of the following antihypertensive agents is most likely responsible for this decompensation?",
     "choices": {
       "A": "Esmolol",
       "B": "Hydralazine",
@@ -1796,7 +1802,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7088,
     "title": "PMCCKAP 2022 Question 88",
-    "scenario": "Al4-year-old boy was found in the barn on his family's farm with altered mental status. Earlier that day, he was helping spread insecticide over the fields. In the emergency department he is diagnosed with organophosphate toxicity. Which of the following constellations of symptoms would suggest nicotinic overstimulation rather than muscarinic effects of this poisoning?",
+    "scenario": "A 14-year-old boy was found in the barn on his family's farm with altered mental status. Earlier that day, he was helping spread insecticide over the fields. In the emergency department he is diagnosed with organophosphate toxicity. Which of the following constellations of symptoms would suggest nicotinic overstimulation rather than muscarinic effects of this poisoning?",
     "choices": {
       "A": "Diarrhea, urination, and miosis",
       "B": "Bronchospasm, emesis, and lacrimation",
@@ -1837,7 +1843,7 @@ export const mcckap2022Questions: Question[] = [
     "scenario": "A 12-year-old boy with a history of severe developmental delay and gastrostomy tube dependence is admitted for septic shock secondary to a sacral deep tissue injury. Due to financial constraints, his family has been diluting his formula and giving less than the prescribed volume with each feed for several months. The dietitian's assessment finds that he meets criteria for severe protein-calorie malnutrition. Serial electrolytes are monitored when enteral feeds are reinitiated. This patient is at high risk for electrolyte disturbances due to which of the following?",
     "choices": {
       "A": "Malabsorption of enteral nutrition with subsequent hypokalemia and hypophosphatemia",
-      "B": "Poorfeeding tolerance secondary to critical illness-related ileus",
+      "B": "Poor feeding tolerance secondary to critical illness-related ileus",
       "C": "Intracellular shift of phosphorus and potassium in response to insulin secretion",
       "D": "Increased electrolyte use leading to hypocalcemia and hypophosphatemia"
     },
@@ -1853,16 +1859,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7091,
     "title": "PMCCKAP 2022 Question 91",
-    "scenario": "A6-kg (13-1b.), 2-month-old boy is brought to the emergency department with seizures. His head CT scan is normal. His history reveals dilute formula reconstitution for several weeks. Initial blood work shows: sodium, 120 mmol/L; potassium, 3.6 mmol/L; chloride, 109 mmol/L; CO, 25 mmol/L; BUN, 12 mg/dL; creatinine, 0.28 mg/dL; glucose, 84 mg/dL; WBC count, 8,300/uL; hemoglobin, 10.2 g/dL; hematocrit, 30.8%; and platelets, 354,000/L. The seizures resolve after 30 mL of 3% saline (15 mmol sodium) is administered. How much sodium is required to correct the sodium to 140 mmol/L during the next several days?",
+    "scenario": "A 6-kg (13 lb.), 2-month-old boy is brought to the emergency department with seizures. His head CT scan is normal. His history reveals dilute formula reconstitution for several weeks. Initial blood work shows: sodium, 120 mmol/L; potassium, 3.6 mmol/L; chloride, 109 mmol/L; CO₂ 25 mmol/L; BUN, 12 mg/dL; creatinine, 0.28 mg/dL; glucose, 84 mg/dL; WBC count, 8,300/µL; hemoglobin, 10.2 g/dL; hematocrit, 30.8%; and platelets, 354,000/µL. The seizures resolve after 30 mL of 3% saline (15 mmol sodium) is administered. How much sodium is required to correct the sodium to 140 mmol/L during the next several days?",
     "choices": {
       "A": "6 mmol",
       "B": "60 mmol",
-      "C": "72mmol",
+      "C": "72 mmol",
       "D": "84 mmol",
       "E": "120 mmol"
     },
     "correctAnswer": "C",
-    "correctAnswerText": "72mmol",
+    "correctAnswerText": "72 mmol",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1898,7 +1904,7 @@ export const mcckap2022Questions: Question[] = [
     "title": "PMCCKAP 2022 Question 93",
     "scenario": "Which of the following allows states to confer emancipated status on a minor?",
     "choices": {
-      "A": "They are is seeking non-emergency treatment for his/her own asthma.",
+      "A": "They are seeking non-emergency treatment for their own asthma.",
       "B": "They are on active military duty.",
       "C": "They are seeking emergency treatment for a younger sibling.",
       "D": "They are a parent seeking treatment for their own asthma.",
@@ -1916,7 +1922,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7094,
     "title": "PMCCKAP 2022 Question 94",
-    "scenario": "Al4-year-old girl with a history of immunomodulating therapy for systemic lupus erythematosus is admitted with seizures, altered mental status, and severe hypertension. Brain imaging findings suggest posterior reversible encephalopathy syndrome, and a sodium nitroprusside infusions titrated to a dose of 5 ug/kg/min to achieve target systolic blood pressure of 120-140 mm Hg. After 24 hours, she has acutely worsening confusion and severe headache. Her vital signs are: heart rate, 138 beats/min; blood pressure, 140/95 mm Hg; respiratory rate, 31 breaths/min; and oxygen saturation as measured by pulse oximetry, 100% on 1-L nasal cannula oxygen. Her skin is flushed. Her pupils are equal and reactive, but she is now only responding to noxious stimuli, Laboratory results are significant for: lactate, 5.5 mmol/L; arterial pH, 7.21; and creatinine level that has doubled from 0.6 mg/dL on admission to 1.2 mg/dL. Which of the following treatments is most likely to address the cause of her acute worsening?",
+    "scenario": "A 14-year-old girl with a history of immunomodulating therapy for systemic lupus erythematosus is admitted with seizures, altered mental status, and severe hypertension. Brain imaging findings suggest posterior reversible encephalopathy syndrome, and a sodium nitroprusside infusion is titrated to a dose of 5 µg/kg/min to achieve target systolic blood pressure of 120-140 mm Hg. After 24 hours, she has acutely worsening confusion and severe headache. Her vital signs are: heart rate, 138 beats/min; blood pressure, 140/95 mm Hg; respiratory rate, 31 breaths/min; and oxygen saturation as measured by pulse oximetry, 100% on 1-L nasal cannula oxygen. Her skin is flushed. Her pupils are equal and reactive, but she is now only responding to noxious stimuli. Laboratory results are significant for: lactate, 5.5 mmol/L; arterial pH, 7.21; and creatinine level that has doubled from 0.6 mg/dL on admission to 1.2 mg/dL. Which of the following treatments is most likely to address the cause of her acute worsening?",
     "choices": {
       "A": "Nicardipine",
       "B": "Nimodipine",
@@ -1936,7 +1942,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7095,
     "title": "PMCCKAP 2022 Question 95",
-    "scenario": "A 6-year-old child with respiratory failure and acute respiratory distress syndrome due to bacterial pneumonia requires high-frequency oscillatory ventilation. Several hours after the transition, Settings are: mean airway pressure, 28 cm H2O; FIO2 0.6; amplitude, 55 cm H2O; frequency, 10 Hz; bias flow, 20 L/min; and inspiratory time, 33%. Chest wiggle is noted down to the groin level. Chest radiograph demonstrates high-normal lung volumes with diffuse alveolar infiltrates. Arterial blood gas analysis reveals: pH, 7.08; PaC0, 83 mm Hg; PaO, 58 mm Hg; CO, 21 mEq/L; and oxygen saturation, 89%. Which of the following ventilator parameters should be decreased?",
+    "scenario": "A 6-year-old child with respiratory failure and acute respiratory distress syndrome due to bacterial pneumonia requires high-frequency oscillatory ventilation. Several hours after the transition, the settings are: mean airway pressure, 28 cm H₂O; FiO₂ 0.6; amplitude, 55 cm H₂O; frequency, 10 Hz; bias flow, 20 L/min; and inspiratory time, 33%. Chest wiggle is noted down to the groin level. Chest radiograph demonstrates high-normal lung volumes with diffuse alveolar infiltrates. Arterial blood gas analysis reveals: pH, 7.08; PaCO₂ 83 mm Hg; PaO₂ 58 mm Hg; CO₂ 21 mEq/L; and oxygen saturation, 89%. Which of the following ventilator parameters should be decreased?",
     "choices": {
       "A": "Mean airway pressure",
       "B": "Amplitude",
@@ -1957,16 +1963,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7096,
     "title": "PMCCKAP 2022 Question 96",
-    "scenario": "A 3-year-old boy with acute respiratory distress syndrome has been managed with high-frequency oscillatory ventilation for the past 2 hours with the following settings: delta P, 45 cm H2O; frequency, 5 Hz; mean airway pressure, 24 cm H2O; and inspiratory time, 0.33 seconds. Arterial blood gas results show: pH, of 7.48; PaC0,, 30 mm Hg; PaO,, 60 mm Hg; bicarbonate level, 22 mg/dL; and oxygen saturation, 97% on FIO2 of 0.50. Which of the following is the most appropriate intervention?",
+    "scenario": "A 3-year-old boy with acute respiratory distress syndrome has been managed with high-frequency oscillatory ventilation for the past 2 hours with the following settings: delta P, 45 cm H₂O; frequency, 5 Hz; mean airway pressure, 24 cm H₂O; and inspiratory time, 0.33 seconds. Arterial blood gas results show: pH, 7.48; PaCO₂ 30 mm Hg; PaO₂ 60 mm Hg; bicarbonate level, 22 mg/dL; and oxygen saturation, 97% on FiO₂ of 0.50. Which of the following is the most appropriate intervention?",
     "choices": {
-      "A": "Wean the FIO2.",
+      "A": "Wean the FiO₂.",
       "B": "Increase the delta P.",
       "C": "Increase inspiratory time.",
       "D": "Increase the mean airway pressure.",
-      "E": "Changethefrequencyto6 Hz."
+      "E": "Change the frequency to 6 Hz."
     },
     "correctAnswer": "E",
-    "correctAnswerText": "Changethefrequencyto6 Hz.",
+    "correctAnswerText": "Change the frequency to 6 Hz.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -1997,7 +2003,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7098,
     "title": "PMCCKAP 2022 Question 98",
-    "scenario": "AT-year-old girl with acute lymphoblastic leukemia is admitted secondary to evidence of relapse with a peripheral WBC count of 58,000/uL and lymphoblasts on blood smear. She is afebrile and has normal perfusion and mentation; however, she is tachypneic and tachycardic. Echocardiography demonstrates a moderate-sized pericardial effusion with cellular debris, right atrial collapse throughout diastole, and bilateral pleural effusions. Which of the following is the most appropriate initial course of action for her?",
+    "scenario": "A 7-year-old girl with acute lymphoblastic leukemia is admitted secondary to evidence of relapse with a peripheral WBC count of 58,000/µL and lymphoblasts on blood smear. She is afebrile and has normal perfusion and mentation; however, she is tachypneic and tachycardic. Echocardiography demonstrates a moderate-sized pericardial effusion with cellular debris, right atrial collapse throughout diastole, and bilateral pleural effusions. Which of the following is the most appropriate initial course of action for her?",
     "choices": {
       "A": "Emergent intubation",
       "B": "Normal saline fluid bolus",
@@ -2056,7 +2062,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7101,
     "title": "PMCCKAP 2022 Question 101",
-    "scenario": "Aclinician is planning to perform a retrospective analysis of a large pediatric critical care database that includes children with status asthmaticus who required mechanical ventilation in the pediatric ICU. The clinician is seeking to compare outcomes of children who received 3 different IV infusions for the treatment of status asthmaticus: magnesium sulfate, aminophylline, and terbutaline. The primary objective is to compare the mean length of time on mechanical ventilation in hours among the 3 groups. Which of the following is the most appropriate statistical test to analyze the primary objective?",
+    "scenario": "A clinician is planning to perform a retrospective analysis of a large pediatric critical care database that includes children with status asthmaticus who required mechanical ventilation in the pediatric ICU. The clinician is seeking to compare outcomes of children who received 3 different IV infusions for the treatment of status asthmaticus: magnesium sulfate, aminophylline, and terbutaline. The primary objective is to compare the mean length of time on mechanical ventilation in hours among the 3 groups. Which of the following is the most appropriate statistical test to analyze the primary objective?",
     "choices": {
       "A": "Analysis of variance (ANOVA)",
       "B": "Kruskal Wallis one-way ANOVA",
@@ -2078,7 +2084,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7103,
     "title": "PMCCKAP 2022 Question 103",
-    "scenario": "AA6-month-old boy who was born premature is in the pediatric ICU on mechanical ventilation with a viral respiratory illness. Nitric oxide (NO) is added to the ventilator circuit due to severe hypoxia with evidence of pulmonary hypertension, with improvement in his pulse oximetry. After several days of therapy, his inhaled NO (iNO) is weaned from 20 ppm to 0 ppm over several hours. A short time later, he has a pulse oximetry in the low 80s, hypotension, and hypercarbia. Which of the following is the most likely reason for his clinical deterioration?",
+    "scenario": "A 6-month-old boy who was born premature is in the pediatric ICU on mechanical ventilation with a viral respiratory illness. Nitric oxide (NO) is added to the ventilator circuit due to severe hypoxia with evidence of pulmonary hypertension, with improvement in his pulse oximetry. After several days of therapy, his inhaled NO (iNO) is weaned from 20 ppm to 0 ppm over several hours. A short time later, he has a pulse oximetry in the low 80s, hypotension, and hypercarbia. Which of the following is the most likely reason for his clinical deterioration?",
     "choices": {
       "A": "Airway epithelial hyperreactivity",
       "B": "Decreased phosphodiesterase type 5 activity",
@@ -2123,7 +2129,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7105,
     "title": "PMCCKAP 2022 Question 105",
-    "scenario": "Which of the following is a recognized mechanism of action of the coordination of the active form of vitamin D to help mineralize new bone?",
+    "scenario": "Which of the following is a recognized mechanism of action of the active form of vitamin D to help mineralize new bone?",
     "choices": {
       "A": "Increased intestinal absorption of calcium and phosphate",
       "B": "Decreased activity of 1-alpha-hydroxylase with subsequent decreased release of parathyroid hormone",
@@ -2142,7 +2148,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7106,
     "title": "PMCCKAP 2022 Question 106",
-    "scenario": "A 2-year-old boy presents to the pediatric ICU with community-acquired pneumonia. He has a 5-day history of fever, cough, and progressing respiratory distress. He has had poor oral intake and decreased urine output for the past 48 hours. On examination, he appears ill, in moderate respiratory distress but neurologically appropriate. His vital signs are: heart rate, 114 beats/min; respiratory rate, 34 breaths/min; blood pressure, 104/62 mm Hg; and temperature 38.5 °C (101.3 °F). On chest examination, coarse crackles are present in the right middle chest. He is administered a 20-mL/kg 0.9% normal saline bolus, and 1 ceftriaxone dose after a blood sample is drawn. He is started on 15 L/min heated high-flow nasal cannula at 50% FIO2. Laboratory findings are shown below. Additional laboratory tests reveal severe hyponatremia. Which of the following is the most likely etiology of his hyponatremia?",
+    "scenario": "A 2-year-old boy presents to the pediatric ICU with community-acquired pneumonia. He has a 5-day history of fever, cough, and progressing respiratory distress. He has had poor oral intake and decreased urine output for the past 48 hours. On examination, he appears ill, in moderate respiratory distress but neurologically appropriate. His vital signs are: heart rate, 114 beats/min; respiratory rate, 34 breaths/min; blood pressure, 104/62 mm Hg; and temperature 38.5 °C (101.3 °F). On chest examination, coarse crackles are present in the right middle chest. He is administered a 20-mL/kg 0.9% normal saline bolus, and 1 ceftriaxone dose after a blood sample is drawn. He is started on 15 L/min heated high-flow nasal cannula at 50% FiO₂. Laboratory findings are shown below. Additional laboratory tests reveal severe hyponatremia. Which of the following is the most likely etiology of his hyponatremia?",
     "choices": {
       "A": "Overwhelmed water resorption capabilities in the renal tubules due to water intoxication",
       "B": "Agonism of V2 receptors in the inner medullary collecting duct",
@@ -2167,16 +2173,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7107,
     "title": "PMCCKAP 2022 Question 107",
-    "scenario": "AT7-year-old boy is rescued from a house fire and brought to the emergency department by emergency medical services. On arrival, physical examination reveals a well-grown boy lying supine on the stretcher with eyes closed. He has no external signs of trauma. His pupils are equal, round, and reactive to light. His Glasgow Coma Scale score is 11. He is arousable, confused, disoriented, and sleepy. There is soot in his nares and oral cavity. Breath sounds are clear bilaterally and work of breathing is normal. He has sinus tachycardia with normal pulses and perfusion. His abdomen is nontender throughout. A chest radiograph is unremarkable. His vital signs are: heart rate, 124 beats/min; blood pressure, 123/73 mm Hg; respiratory rate, 28 breaths/min; oxygen saturation, 100% on 21/min nasal cannula; and temperature, 37.8 °C (100.0 °F). Which of the following is the most appropriate treatment approach for this patient?",
+    "scenario": "A 7-year-old boy is rescued from a house fire and brought to the emergency department by emergency medical services. On arrival, physical examination reveals a well-grown boy lying supine on the stretcher with eyes closed. He has no external signs of trauma. His pupils are equal, round, and reactive to light. His Glasgow Coma Scale score is 11. He is arousable, confused, disoriented, and sleepy. There is soot in his nares and oral cavity. Breath sounds are clear bilaterally and work of breathing is normal. He has sinus tachycardia with normal pulses and perfusion. His abdomen is nontender throughout. A chest radiograph is unremarkable. His vital signs are: heart rate, 124 beats/min; blood pressure, 123/73 mm Hg; respiratory rate, 28 breaths/min; oxygen saturation, 100% on 2 L/min by nasal cannula; and temperature, 37.8 °C (100.0 °F). Which of the following is the most appropriate treatment approach for this patient?",
     "choices": {
-      "A": "Prepare forimmediate intubation and mechanical ventilation.",
+      "A": "Prepare for immediate intubation and mechanical ventilation.",
       "B": "Obtain emergent noncontrast head CT scan.",
-      "C": "Administer 100% FIO2 via nonrebreather mask and arrange for admission.",
+      "C": "Administer 100% FiO₂ via nonrebreather mask and arrange for admission.",
       "D": "Arrange for fiberoptic bronchoscopy in the operating room.",
       "E": "Administer hydroxocobalamin and sodium thiosulfate IV."
     },
     "correctAnswer": "A",
-    "correctAnswerText": "Prepare forimmediate intubation and mechanical ventilation.",
+    "correctAnswerText": "Prepare for immediate intubation and mechanical ventilation.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2191,12 +2197,12 @@ export const mcckap2022Questions: Question[] = [
     "scenario": "Which of the following clinical scenarios is most likely based on the findings in the image shown below?",
     "choices": {
       "A": "Acute-onset right-sided hemiparesis and slurred speech",
-      "B": "subacuteheadaches and emesis with recent sinusitis",
+      "B": "Subacute headaches and emesis with recent sinusitis",
       "C": "Subacute altered mental status following traumatic brain injury",
       "D": "Acutely altered mental status and bradycardia in a patient with a ventriculoperitoneal shunt"
     },
     "correctAnswer": "B",
-    "correctAnswerText": "subacuteheadaches and emesis with recent sinusitis",
+    "correctAnswerText": "Subacute headaches and emesis with recent sinusitis",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2213,11 +2219,11 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7109,
     "title": "PMCCKAP 2022 Question 109",
-    "scenario": "A 12-year-old girl who is allergic to peanuts presents to the emergency department with difficulty breathing, a diffuse rash, and abdominal pain after a family picnic. Her hemodynamics are most likely to represent a shift of the basal curve shown below to which of the following curves? VR = Venous Return (L/min) ; Pm = Right Atrial Pressure (mm Hg)",
+    "scenario": "A 12-year-old girl who is allergic to peanuts presents to the emergency department with difficulty breathing, a diffuse rash, and abdominal pain after a family picnic. Her hemodynamics are most likely to represent a shift of the basal curve shown below to which of the following curves? VR = Venous Return (L/min); Pm = Right Atrial Pressure (mm Hg)",
     "choices": {
       "A": "A",
       "B": "B",
-      "C": "Cc",
+      "C": "C",
       "D": "D"
     },
     "correctAnswer": "B",
@@ -2238,16 +2244,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7110,
     "title": "PMCCKAP 2022 Question 110",
-    "scenario": "AG-year-old boy is brought to the emergency department (ED) with fever and decreased mental status secondary to suspected bacterial meningitis. In the ED he has seizures, so antiepileptic agents are initiated including an IV benzodiazepine infusion in addition to levetiracetam and phenobarbital loading doses. Which of the following is the most appropriate agent for his refractory status epilepticus?",
+    "scenario": "A 6-year-old boy is brought to the emergency department (ED) with fever and decreased mental status secondary to suspected bacterial meningitis. In the ED he has seizures, so antiepileptic agents are initiated including an IV benzodiazepine infusion in addition to levetiracetam and phenobarbital loading doses. Which of the following is the most appropriate agent for his refractory status epilepticus?",
     "choices": {
-      "A": "pentobarbital",
+      "A": "Pentobarbital",
       "B": "Lorazepam",
       "C": "Propofol",
       "D": "Ketamine",
       "E": "Isoflurane"
     },
     "correctAnswer": "A",
-    "correctAnswerText": "pentobarbital",
+    "correctAnswerText": "Pentobarbital",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2260,7 +2266,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7111,
     "title": "PMCCKAP 2022 Question 111",
-    "scenario": "Afemale infant is recovering in the pediatric ICU after surgical closure of a patent ductus arteriosus via lateral thoracotomy approach. She is extubated approximately 12 hours after the procedure and is noted to have a hoarse cry, subcostal retractions, and nasal flaring. She has a left chest drain in place with scant serosanguinous drainage. Which of the following is most likely to reveal the etiology of her respiratory distress?",
+    "scenario": "A female infant is recovering in the pediatric ICU after surgical closure of a patent ductus arteriosus via lateral thoracotomy approach. She is extubated approximately 12 hours after the procedure and is noted to have a hoarse cry, subcostal retractions, and nasal flaring. She has a left chest drain in place with scant serosanguinous drainage. Which of the following is most likely to reveal the etiology of her respiratory distress?",
     "choices": {
       "A": "Laryngoscopy",
       "B": "Diaphragm ultrasound",
@@ -2309,7 +2315,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7113,
     "title": "PMCCKAP 2022 Question 113",
-    "scenario": "A 2-year-old boy is brought to the hospital with a 3-day history of high fever, headache, abdominal pain, and vomiting. He also has a blanching erythematous macular rash, which began on his wrist and ankles and has now spread all over his body involving his palms and soles. His WBC count is 8,000/L and platelet count is 80,000/jL. His serum chemistry is normal except for a sodium level of 128 mEq/L. While antibody titers are pending, which of the following medications should be initiated?",
+    "scenario": "A 2-year-old boy is brought to the hospital with a 3-day history of high fever, headache, abdominal pain, and vomiting. He also has a blanching erythematous macular rash, which began on his wrist and ankles and has now spread all over his body involving his palms and soles. His WBC count is 8,000/µL and platelet count is 80,000/µL. His serum chemistry is normal except for a sodium level of 128 mEq/L. While antibody titers are pending, which of the following medications should be initiated?",
     "choices": {
       "A": "Doxycycline",
       "B": "Chloramphenicol",
@@ -2328,7 +2334,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7114,
     "title": "PMCCKAP 2022 Question 114",
-    "scenario": "Al4-year-old boy with quadriplegia had spinal surgery to stabilize a C4-5 fracture 7 days ago. He has been clinically stable for the past 7 days, but today the pediatric intensive care physician is called to his bedside emergently for acute tachycardia (175 beats/min) and hypertension (220/130 mm Hg). The rest of his vital signs include a temperature of 37 °C (98.6 °F), a respiratory rate of 20 breaths/min, and pulse oximetry of 98% while breathing room air. The patient is awake and diaphoretic, but the records show that he has not passed urine for the past 10 hours. Which of the following is the best initial intervention for this patient?",
+    "scenario": "A 14-year-old boy with quadriplegia had spinal surgery to stabilize a C4-5 fracture 7 days ago. He has been clinically stable for the past 7 days, but today the pediatric intensive care physician is called to his bedside emergently for acute tachycardia (175 beats/min) and hypertension (220/130 mm Hg). The rest of his vital signs include a temperature of 37 °C (98.6 °F), a respiratory rate of 20 breaths/min, and pulse oximetry of 98% while breathing room air. The patient is awake and diaphoretic, but the records show that he has not passed urine for the past 10 hours. Which of the following is the best initial intervention for this patient?",
     "choices": {
       "A": "Start broad-spectrum antibiotics.",
       "B": "Obtain an emergent head CT scan.",
@@ -2349,7 +2355,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7115,
     "title": "PMCCKAP 2022 Question 115",
-    "scenario": "A 2-year-old girl is admitted to the pediatric ICU for sepsis, acute kidney injury with fluid overload, and respiratory failure. She has been intubated for several days and remains on high ventilator settings. Sedation includes: midazolam, 0.2 mg/kg/hr; fentanyl, 2 pg/kg/hr; dexmedetomidine, 1 pg/kg/hr; and ketamine, 0.5 mg/kg/hr. Despite these infusions, she remains awake, agitated, and combative on the ventilator. A delirium screening is positive, so she is started on quetiapine. 3 days later, she develops muscle rigidity and decreased arousal. Her vital signs are: temperature, 40.8 °C (105.4 °F); heart rate, 170 beats/min; respiratory rate, 48 breaths/min; blood pressure, 140/78 mm Hg; and oxygen saturation, 98%. She is diaphoretic and unresponsive, with increased tone throughout. Laboratory findings are: WBC count, 18,000/uL; hemoglobin, 12.5 g/dL; hematocrit, 38%; platelets, 351,000/uL; sodium, 142 mmol/L; potassium, 4.8 mmol/L; chloride, 101 mmol/L; CO,, 24 mmol/L; BUN, 14 mg/dL; creatinine, 0.3 mg/dL, glucose, 110 mg/dL; and creatine kinase, 130,000 U/L. Which of the following is the most appropriate change to her medication regimen?",
+    "scenario": "A 2-year-old girl is admitted to the pediatric ICU for sepsis, acute kidney injury with fluid overload, and respiratory failure. She has been intubated for several days and remains on high ventilator settings. Sedation includes: midazolam, 0.2 mg/kg/hr; fentanyl, 2 µg/kg/hr; dexmedetomidine, 1 µg/kg/hr; and ketamine, 0.5 mg/kg/hr. Despite these infusions, she remains awake, agitated, and combative on the ventilator. A delirium screening is positive, so she is started on quetiapine. 3 days later, she develops muscle rigidity and decreased arousal. Her vital signs are: temperature, 40.8 °C (105.4 °F); heart rate, 170 beats/min; respiratory rate, 48 breaths/min; blood pressure, 140/78 mm Hg; and oxygen saturation, 98%. She is diaphoretic and unresponsive, with increased tone throughout. Laboratory findings are: WBC count, 18,000/µL; hemoglobin, 12.5 g/dL; hematocrit, 38%; platelets, 351,000/µL; sodium, 142 mmol/L; potassium, 4.8 mmol/L; chloride, 101 mmol/L; CO₂ 24 mmol/L; BUN, 14 mg/dL; creatinine, 0.3 mg/dL, glucose, 110 mg/dL; and creatine kinase, 130,000 U/L. Which of the following is the most appropriate change to her medication regimen?",
     "choices": {
       "A": "Add dantrolene.",
       "B": "Decrease midazolam.",
@@ -2368,16 +2374,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7116,
     "title": "PMCCKAP 2022 Question 116",
-    "scenario": "Apreviously healthy 2-month-old boy is admitted to the pediatric ICU for progressively worsening increased work of breathing. His vital signs are: heart rate, 186 beats/min; respiratory rate, 70 breaths/min; and oxygen saturation, 86% on FIO2 1.0. He has poor perfusion with gallop rhythm and significant hepatomegaly. He is intubated and mechanically ventilated with arterial and central venous access. During the next 2 hours, he deteriorates clinically and subsequently goes into full cardiac arrest. Which of the following is the best indicator of high-quality CPR in this patient?",
+    "scenario": "A previously healthy 2-month-old boy is admitted to the pediatric ICU for progressively worsening increased work of breathing. His vital signs are: heart rate, 186 beats/min; respiratory rate, 70 breaths/min; and oxygen saturation, 86% on FiO₂ 1.0. He has poor perfusion with gallop rhythm and significant hepatomegaly. He is intubated and mechanically ventilated with arterial and central venous access. During the next 2 hours, he deteriorates clinically and subsequently goes into full cardiac arrest. Which of the following is the best indicator of high-quality CPR in this patient?",
     "choices": {
       "A": "systolic blood pressure of 40 mm Hg",
       "B": "Diastolic blood pressure of 10 mm Hg",
       "C": "Heart rate of 110 beats/min",
-      "D": "End-tidal CO, of 25 mm Hg",
+      "D": "End-tidal CO₂ of 25 mm Hg",
       "E": "Palpable pulses with chest compressions"
     },
     "correctAnswer": "D",
-    "correctAnswerText": "End-tidal CO, of 25 mm Hg",
+    "correctAnswerText": "End-tidal CO₂ of 25 mm Hg",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2388,7 +2394,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7117,
     "title": "PMCCKAP 2022 Question 117",
-    "scenario": "A 6-year-old boy sustained burns totaling greater than 60% total body surface in an open fire caused by accelerant use. Which of the following is the most important nutritional consideration for this",
+    "scenario": "A 6-year-old boy sustained burns totaling greater than 60% total body surface in an open fire caused by accelerant use. Which of the following is the most important nutritional consideration for this patient?",
     "choices": {
       "A": "The hypermetabolic phase begins immediately after the injury.",
       "B": "Nutritional needs increase approximately 25% above baseline.",
@@ -2409,13 +2415,13 @@ export const mcckap2022Questions: Question[] = [
     "title": "PMCCKAP 2022 Question 118",
     "scenario": "The difference between inhalation and exhalation in the image tracings becomes smaller with damage to which of the following?",
     "choices": {
-      "A": "Typelalveolar epithelial cells",
-      "B": "Type ll alveolar epithelial cells",
+      "A": "Type I alveolar epithelial cells",
+      "B": "Type II alveolar epithelial cells",
       "C": "Pulmonary macrophages",
       "D": "Small airway smooth muscle"
     },
     "correctAnswer": "B",
-    "correctAnswerText": "Type ll alveolar epithelial cells",
+    "correctAnswerText": "Type II alveolar epithelial cells",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2435,7 +2441,7 @@ export const mcckap2022Questions: Question[] = [
     "scenario": "Shown below is the chest CT scan of a 15-year-old boy admitted to the pediatric ICU. He has been having episodic dyspnea on exertion for the past 3 weeks. On physical examination, he is sitting up in bed, but appears uncomfortable with mild dyspnea when he tries to lay flat. His vital signs are: heart rate, 100 beats/min; respiratory rate, 26 breaths/min; and blood pressure, 122/77 mm Hg. Which of the following agents is most appropriate for pleurocentesis in this patient?",
     "choices": {
       "A": "Intranasal fentanyl",
-      "B": "WV propofol",
+      "B": "IV propofol",
       "C": "Subcutaneous lidocaine",
       "D": "Intranasal midazolam",
       "E": "IV ketamine"
@@ -2462,12 +2468,12 @@ export const mcckap2022Questions: Question[] = [
     "choices": {
       "A": "Heart failure with pulmonary edema",
       "B": "Long-standing anticoagulation therapy",
-      "C": "Pumonaryareriovenous malformation",
+      "C": "Pulmonary arteriovenous malformation",
       "D": "Cirrhosis of liver",
       "E": "Pulmonary embolism"
     },
     "correctAnswer": "C",
-    "correctAnswerText": "Pumonaryareriovenous malformation",
+    "correctAnswerText": "Pulmonary arteriovenous malformation",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2478,15 +2484,15 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7121,
     "title": "PMCCKAP 2022 Question 121",
-    "scenario": "Al4-year-old girl presents to the pediatric ICU after intentionally ingesting lithium. She has muscle weaknesses, ataxia, vomiting, and diarrhea. Her medical history includes bipolar disorder and multiple suicide attempts. She says she took 12 extended-release tablets of lithium, 450 mg, approximately 2 hours ago. Lithium concentration on arrival is 2.2 mmol/L (range 0.6-1.2 mmol/L). On examination, she is lethargic. Which of the following is the most appropriate treatment for reversing her lithium toxicity?",
+    "scenario": "A 14-year-old girl presents to the pediatric ICU after intentionally ingesting lithium. She has muscle weaknesses, ataxia, vomiting, and diarrhea. Her medical history includes bipolar disorder and multiple suicide attempts. She says she took 12 extended-release tablets of lithium, 450 mg, approximately 2 hours ago. Lithium concentration on arrival is 2.2 mmol/L (range 0.6-1.2 mmol/L). On examination, she is lethargic. Which of the following is the most appropriate treatment for reversing her lithium toxicity?",
     "choices": {
       "A": "Activated charcoal",
-      "B": "Polyethene glycol",
+      "B": "Polyethylene glycol",
       "C": "Sodium bicarbonate",
       "D": "Furosemide"
     },
     "correctAnswer": "B",
-    "correctAnswerText": "Polyethene glycol",
+    "correctAnswerText": "Polyethylene glycol",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -2499,13 +2505,13 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7122,
     "title": "PMCCKAP 2022 Question 122",
-    "scenario": "A 6-year-old girl is admitted to the pediatric ICU with diagnoses of sepsis and acute respiratory distress syndrome. She is intubated and on mechanical ventilation. She is being treated with appropriate antibiotics and is receiving dopamine, 10 g/kg/min, to maintain blood pressure in the normal range. Her blood glucose level is consistently above 220 mg/dL. Which of the following is the most appropriate therapeutic approach to control her hyperglycemia?",
+    "scenario": "A 6-year-old girl is admitted to the pediatric ICU with diagnoses of sepsis and acute respiratory distress syndrome. She is intubated and on mechanical ventilation. She is being treated with appropriate antibiotics and is receiving dopamine, 10 µg/kg/min, to maintain blood pressure in the normal range. Her blood glucose level is consistently above 220 mg/dL. Which of the following is the most appropriate therapeutic approach to control her hyperglycemia?",
     "choices": {
-      "A": "Startinsulin infusion for tight control of glucose between 80-110 mg/dL.",
+      "A": "Start insulin infusion for tight control of glucose between 80-110 mg/dL.",
       "B": "Start insulin infusion with target glucose of 150-180 mg/dL.",
       "C": "Do not start insulin since glucose control is not beneficial in children.",
       "D": "Stop dopamine because it may be contributing to her hyperglycemia.",
-      "E": "Startinsulin infusion only if glucose levels are consistently above 250 mg/dL."
+      "E": "Start insulin infusion only if glucose levels are consistently above 250 mg/dL."
     },
     "correctAnswer": "B",
     "correctAnswerText": "Start insulin infusion with target glucose of 150-180 mg/dL.",
@@ -2519,12 +2525,12 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7123,
     "title": "PMCCKAP 2022 Question 123",
-    "scenario": "A 14-year-old girl presents to the emergency department with a 1-day history of lower abdominal pain, muscle aches, diarrhea, and vomiting. She had a tampon in place for 24 hours. Her vital signs are: blood pressure, 75/53mm Hg; temperature, 39.8 °C (103.64 °F); and heart rate, 160 beats/min. She has mottled skin with delayed capillary refill time (8 seconds), and she is intermittently drowsy. Vaginal examination reveals a malodorous tampon coated in a green mucopurulent discharge and a tender lower abdomen. Laboratory findings are: arterial pH 7.03, serum lactate 13 mmol/L, WBC count 17.4 x 10/L, and C-reactive protein 206 mg/L. Which of the following is true regarding her clinical condition?",
+    "scenario": "A 14-year-old girl presents to the emergency department with a 1-day history of lower abdominal pain, muscle aches, diarrhea, and vomiting. She had a tampon in place for 24 hours. Her vital signs are: blood pressure, 75/53 mm Hg; temperature, 39.8 °C (103.64 °F); and heart rate, 160 beats/min. She has mottled skin with delayed capillary refill time (8 seconds), and she is intermittently drowsy. Vaginal examination reveals a malodorous tampon coated in a green mucopurulent discharge and a tender lower abdomen. Laboratory findings are: arterial pH 7.03, serum lactate 13 mmol/L, WBC count 17.4 × 10⁹/L, and C-reactive protein 206 mg/L. Which of the following is true regarding her clinical condition?",
     "choices": {
-      "A": "Itis caused by massive activation of the body’s immune response through direct activation of B cells.",
+      "A": "It is caused by massive activation of the body’s immune response through direct activation of B cells.",
       "B": "Blood cultures are positive in more than 90% of such cases caused by Staphylococcus aureus.",
       "C": "Diagnostic criteria include the presence of hypotension with at least 3 other system involvements.",
-      "D": "IVimmunoglobulin has no role in the treatment of this condition.",
+      "D": "IV immunoglobulin has no role in the treatment of this condition.",
       "E": "Clindamycin and linezolid administration should be avoided."
     },
     "correctAnswer": "C",
@@ -2541,7 +2547,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7124,
     "title": "PMCCKAP 2022 Question 124",
-    "scenario": "Apreviously healthy, 19-kg (42-1b.), 3-year-old girl is brought to the emergency department after she was found unconscious in her grandmother's bathroom with several open pill bottles nearby. Her vital signs are: temperature, 39.2 °C (102.6 °F); heart rate, 150 beats/min; respiratory rate, 16 breaths/min; blood pressure, 68/40 mm Hg; and oxygen saturation, 96% on room air. Physical examination reveals pupils 4-5 mm and reactive, flushed skin, and altered mental status. Her Glasgow Coma Scale score is 8 (eye 2, motor 4, verbal 2). She is tachycardic with no audible murmur and has 2+ peripheral pulses and capillary refill ime 3 sec. Initial work-up includes a 12-lead ECG that shows sinus tachycardia with heart rate 150 beats/min, PR interval 188 ms, QRS duration 160 ms, and QTc 440 ms. Which of the following IV medications will most effectively decrease her risk of arrhythmia?",
+    "scenario": "A previously healthy, 19-kg (42 lb.), 3-year-old girl is brought to the emergency department after she was found unconscious in her grandmother's bathroom with several open pill bottles nearby. Her vital signs are: temperature, 39.2 °C (102.6 °F); heart rate, 150 beats/min; respiratory rate, 16 breaths/min; blood pressure, 68/40 mm Hg; and oxygen saturation, 96% on room air. Physical examination reveals pupils 4-5 mm and reactive, flushed skin, and altered mental status. Her Glasgow Coma Scale score is 8 (eye 2, motor 4, verbal 2). She is tachycardic with no audible murmur and has 2+ peripheral pulses and capillary refill time 3 sec. Initial work-up includes a 12-lead ECG that shows sinus tachycardia with heart rate 150 beats/min, PR interval 188 ms, QRS duration 160 ms, and QTc 440 ms. Which of the following IV medications will most effectively decrease her risk of arrhythmia?",
     "choices": {
       "A": "Calcium chloride",
       "B": "Sodium bicarbonate",
@@ -2567,7 +2573,7 @@ export const mcckap2022Questions: Question[] = [
       "A": "100% oxygen",
       "B": "Increased sedation",
       "C": "Hypoventilation",
-      "D": "Nitricoxide",
+      "D": "Nitric oxide",
       "E": "sildenafil"
     },
     "correctAnswer": "C",
@@ -2582,7 +2588,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7126,
     "title": "PMCCKAP 2022 Question 126",
-    "scenario": "A-month-old boy is brought to the emergency department with irritability, a weak cry, and poor feeding. His mother reports that he is urinating normally but has not passed stool in 4 days. On further questioning, the clinician learns that the family recently moved to a new home. The backyard is being excavated in preparation for the planting of a vegetable garden. On physical examination, the patient has ptosis with poor head control and generalized weakness. Which of the following is this clinical presentation most likely the result of?",
+    "scenario": "A 6-month-old boy is brought to the emergency department with irritability, a weak cry, and poor feeding. His mother reports that he is urinating normally but has not passed stool in 4 days. On further questioning, the clinician learns that the family recently moved to a new home. The backyard is being excavated in preparation for the planting of a vegetable garden. On physical examination, the patient has ptosis with poor head control and generalized weakness. Which of the following is this clinical presentation most likely the result of?",
     "choices": {
       "A": "Autoimmune destruction of anterior horn cells",
       "B": "Prevention of release of acetylcholine to the neuromuscular junction",
@@ -2602,7 +2608,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7127,
     "title": "PMCCKAP 2022 Question 127",
-    "scenario": "AT-year-old girl is admitted to the pediatric ICU for management of sepsis from bacterial meningitis. Due to overwhelming shock, she is intubated on admission and started on appropriate antibiotics and parenteral nutrition. On day 4 of mechanical ventilation, her ventilation settings are relatively low. Increasing hypercarbia is noted without any changes to the ventilator settings. Which of the following dietary recommendations is most likely to be helpful?",
+    "scenario": "A 7-year-old girl is admitted to the pediatric ICU for management of sepsis from bacterial meningitis. Due to overwhelming shock, she is intubated on admission and started on appropriate antibiotics and parenteral nutrition. On day 4 of mechanical ventilation, her ventilation settings are relatively low. Increasing hypercarbia is noted without any changes to the ventilator settings. Which of the following dietary recommendations is most likely to be helpful?",
     "choices": {
       "A": "Decrease dextrose concentration to lower the respiratory quotient.",
       "B": "Decrease fat content because of increasing abdominal distention.",
@@ -2695,7 +2701,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7131,
     "title": "PMCCKAP 2022 Question 131",
-    "scenario": "Achild with a history of mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes (MELAS syndrome) presents with an acute right facial droop and left hemiparesis. MRI scan diffusion-weighted sequences reveal hyperintense lesions involving the bilateral occipital lobes and scattered areas of the right temporal and parietal lobes. Initial management should include which of the following?",
+    "scenario": "A child with a history of mitochondrial myopathy, encephalopathy, lactic acidosis, and stroke-like episodes (MELAS syndrome) presents with an acute right facial droop and left hemiparesis. MRI scan diffusion-weighted sequences reveal hyperintense lesions involving the bilateral occipital lobes and scattered areas of the right temporal and parietal lobes. Initial management should include which of the following?",
     "choices": {
       "A": "Endovascular thrombectomy",
       "B": "Systemic tissue plasminogen activator",
@@ -2717,7 +2723,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7132,
     "title": "PMCCKAP 2022 Question 132",
-    "scenario": "Al-year-old boy is brought to the emergency department by his mother for lethargy. There are bruises in multiple stages of healing on his back and posterior pinna. A head CT scan reveals bilateral subdural hematomas, diffuse cerebral edema with loss of gray-white differentiation, a mild subarachnoid bleed in the right parietal region, and a nondisplaced occipital bone fracture. Laboratory studies reveal: serum sodium, 121 mEq/L; urine osmolality, 700 mOsm/kg; and serum osmolality, 255 mOsm/kg. Syndrome of inappropriate antidiuretic hormone secretion is diagnosed. Over how many hours should the sodium be corrected to 140 mEq/L?",
+    "scenario": "A 1-year-old boy is brought to the emergency department by his mother for lethargy. There are bruises in multiple stages of healing on his back and posterior pinna. A head CT scan reveals bilateral subdural hematomas, diffuse cerebral edema with loss of gray-white differentiation, a mild subarachnoid bleed in the right parietal region, and a nondisplaced occipital bone fracture. Laboratory studies reveal: serum sodium, 121 mEq/L; urine osmolality, 700 mOsm/kg; and serum osmolality, 255 mOsm/kg. Syndrome of inappropriate antidiuretic hormone secretion is diagnosed. Over how many hours should the sodium be corrected to 140 mEq/L?",
     "choices": {
       "A": "6 hours",
       "B": "12 hours",
@@ -2758,7 +2764,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7135,
     "title": "PMCCKAP 2022 Question 135",
-    "scenario": "A6-month-old boy who was 30 weeks premature has been intubated in the pediatric ICU for 2 weeks secondary to significant full-thickness burns and inhalational injury. The physician would like to evaluate the patient's nutritional status and orders indirect calorimetry through use of a metabolic cart. A respiratory quotient of greater than 1 on the metabolic cart may indicate which of the following?",
+    "scenario": "A 6-month-old boy who was 30 weeks premature has been intubated in the pediatric ICU for 2 weeks secondary to significant full-thickness burns and inhalational injury. The physician would like to evaluate the patient's nutritional status and orders indirect calorimetry through use of a metabolic cart. A respiratory quotient of greater than 1 on the metabolic cart may indicate which of the following?",
     "choices": {
       "A": "Overventilation",
       "B": "Overfeeding",
@@ -2801,13 +2807,13 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7137,
     "title": "PMCCKAP 2022 Question 137",
-    "scenario": "A 5-year-old boy has septic shock. After appropriate therapy with fluids, dopamine and epinephrine infusions, and hydrocortisone, he remains in shock. His examination reveals normal blood pressure, cold extremities, and persistent delayed capillary refill His heart sounds are normal and there is no significant hepatomegaly. His venous saturations from a central venous line reveal Scv0, below 70% and a central venous pressure of 10 mm Hg, Which of the following is the best next course of action for his shock?",
+    "scenario": "A 5-year-old boy has septic shock. After appropriate therapy with fluids, dopamine and epinephrine infusions, and hydrocortisone, he remains in shock. His examination reveals normal blood pressure, cold extremities, and persistent delayed capillary refill. His heart sounds are normal and there is no significant hepatomegaly. His venous saturations from a central venous line reveal ScvO₂ below 70% and a central venous pressure of 10 mm Hg. Which of the following is the best next course of action for his shock?",
     "choices": {
       "A": "Provide a bolus of 20 mL/kg of normal saline.",
       "B": "Increase the epinephrine infusion.",
-      "C": "Startanorepinephrine infusion.",
+      "C": "Start a norepinephrine infusion.",
       "D": "Start a milrinone infusion.",
-      "E": "Makenochangeinintervention."
+      "E": "Make no change in intervention."
     },
     "correctAnswer": "D",
     "correctAnswerText": "Start a milrinone infusion.",
@@ -2821,7 +2827,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7138,
     "title": "PMCCKAP 2022 Question 138",
-    "scenario": "A3-month-old girl is brought to the pediatric ICU with increased secretions and concern for impending respiratory failure. She was born full term and there were no complications. She is her parents’ first child and her mother is healthy. She was exclusively bottle fed and had been developing normally until approximately 3 weeks ago when she began to have trouble sucking and swallowing. Her parents deny any fevers or infectious symptoms, sick contacts, new exposures, changes in bowel or bladder function, or trauma. This patient's disease process primarily affects which of the following physiologic body processes?",
+    "scenario": "A 3-month-old girl is brought to the pediatric ICU with increased secretions and concern for impending respiratory failure. She was born full term and there were no complications. She is her parents’ first child and her mother is healthy. She was exclusively bottle fed and had been developing normally until approximately 3 weeks ago when she began to have trouble sucking and swallowing. Her parents deny any fevers or infectious symptoms, sick contacts, new exposures, changes in bowel or bladder function, or trauma. This patient's disease process primarily affects which of the following physiologic body processes?",
     "choices": {
       "A": "Generation of antibodies against the acetylcholine receptor",
       "B": "Presynaptic acetylcholine release",
@@ -2868,7 +2874,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7141,
     "title": "PMCCKAP 2022 Question 141",
-    "scenario": "A 12-year-old boy was admitted yesterday from an outside hospital for escalating self-injurious behaviors, psychosis, and agitation. At the outside hospital, he was intubated and sedated with propofol for safety due to extreme agitation. When he arrived in the pediatric ICU yesterday, he was started on haloperidol. Lumbar puncture was obtained, and vancomycin and ceftriaxone were initiated. His medical history is significant for oppositional defiant disorder, major depressive disorder, and attention deficit hyperactivity disorder. His home medications include fluoxetine, lithium, clonidine, and diphenhydramine. His vital signs are: temperature, 40.2 °C (104.4 °F); heart rate, 142 beats/min; respiratory rate, 28 breaths/min; blood pressure, 158/92 mm He, and oxygen saturation, 99% on room air. He is diaphoretic and confused. His muscles are rigid and tremulous when he tries to move them. Cerebrospinal fluid analysis results are: 1 WBC/uL; 0 RBC/uL; glucose, 80 mg/dL; and protein, 20 mg/dL. Which of his current medications can safely be continued?",
+    "scenario": "A 12-year-old boy was admitted yesterday from an outside hospital for escalating self-injurious behaviors, psychosis, and agitation. At the outside hospital, he was intubated and sedated with propofol for safety due to extreme agitation. When he arrived in the pediatric ICU yesterday, he was started on haloperidol. Lumbar puncture was obtained, and vancomycin and ceftriaxone were initiated. His medical history is significant for oppositional defiant disorder, major depressive disorder, and attention deficit hyperactivity disorder. His home medications include fluoxetine, lithium, clonidine, and diphenhydramine. His vital signs are: temperature, 40.2 °C (104.4 °F); heart rate, 142 beats/min; respiratory rate, 28 breaths/min; blood pressure, 158/92 mm Hg, and oxygen saturation, 99% on room air. He is diaphoretic and confused. His muscles are rigid and tremulous when he tries to move them. Cerebrospinal fluid analysis results are: 1 WBC/µL; 0 RBC/µL; glucose, 80 mg/dL; and protein, 20 mg/dL. Which of his current medications can safely be continued?",
     "choices": {
       "A": "Haloperidol",
       "B": "Lithium",
@@ -2889,7 +2895,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7142,
     "title": "PMCCKAP 2022 Question 142",
-    "scenario": "AS5-year-old boy is admitted to the pediatric ICU with edema and hypertension. There is concern for nephrotic syndrome. He is afebrile. His vital signs are: heart rate, 90 beats/min; blood pressure, 140/90 mm Hg; respiratory rate, 30 breaths/min; and oxygen saturation, 97% on room air. His BUN is 40 mg/dL and his creatinine 1.5 mg/dL. He has a headache. Neurologic examination is otherwise normal and non-focal. The team starts antihypertensive treatment. After initiation of the infusion, his blood pressure has decreased appropriately but he is progressively less responsive and subsequently seizes. Which of the following antihypertensive medications is the most likely cause of his presentation?",
+    "scenario": "A 5-year-old boy is admitted to the pediatric ICU with edema and hypertension. There is concern for nephrotic syndrome. He is afebrile. His vital signs are: heart rate, 90 beats/min; blood pressure, 140/90 mm Hg; respiratory rate, 30 breaths/min; and oxygen saturation, 97% on room air. His BUN is 40 mg/dL and his creatinine is 1.5 mg/dL. He has a headache. Neurologic examination is otherwise normal and non-focal. The team starts antihypertensive treatment. After initiation of the infusion, his blood pressure has decreased appropriately but he is progressively less responsive and subsequently seizes. Which of the following antihypertensive medications is the most likely cause of his presentation?",
     "choices": {
       "A": "Sodium nitroprusside",
       "B": "Nicardipine",
@@ -2933,7 +2939,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7144,
     "title": "PMCCKAP 2022 Question 144",
-    "scenario": "A 15-year-old boy presents in severe status asthmaticus. He requires intubation, sedation, initiation of inhaled and IV 8-2 agonists, IV methylprednisolone, IV aminophylline, and IV ketamine. His ventilator settings are: pressure regulated volume control mode with positive end-expiratory pressure, 6 cm H2O; pressure support, 8 cm H2O; tidal volume, 9 mL/kg; rate, 8 breaths/min; inspiratory time, 1 sec; and FIO2, 40%. His vital signs are: heart rate, 132 beats/min; respiratory rate, 11 breaths/min; blood pressure, 112/53 mm Hg; central venous pressure, 11 cm H2O; oxygen saturation, 100%; and temperature, 37.8 °C (100.0 °F). Arterial blood gas analysis shows: pH, 7.03; PaC0,,123 mm Hg; and Pa0,,109 mm Hg with end-tidal CO, 81 mm Hg. Isoflurane is started. A repeat analysis shows: pH, 7.27; PaCO,, 62 mm Hg; and Pa0,, 159 mm Hg with end-tidal CO, 45 mm Hg. A couple hours later, his vital signs are: heart rate, 167 beats/min; respiratory rate, 15 breaths/min; blood pressure, 141/72 mm Hg; central venous pressure, 5 mm Hg; oxygen saturation, 99%; and temperature, 40.1 °C (104.2 °F). End-tidal CO, is 73 mm Hg, and he appears to be shivering. Which of the following is the most appropriate next step?",
+    "scenario": "A 15-year-old boy presents in severe status asthmaticus. He requires intubation, sedation, initiation of inhaled and IV β2 agonists, IV methylprednisolone, IV aminophylline, and IV ketamine. His ventilator settings are: pressure regulated volume control mode with positive end-expiratory pressure, 6 cm H₂O; pressure support, 8 cm H₂O; tidal volume, 9 mL/kg; rate, 8 breaths/min; inspiratory time, 1 sec; and FiO₂, 40%. His vital signs are: heart rate, 132 beats/min; respiratory rate, 11 breaths/min; blood pressure, 112/53 mm Hg; central venous pressure, 11 cm H₂O; oxygen saturation, 100%; and temperature, 37.8 °C (100.0 °F). Arterial blood gas analysis shows: pH, 7.03; PaCO₂123 mm Hg; and PaO₂109 mm Hg with end-tidal CO₂ 81 mm Hg. Isoflurane is started. A repeat analysis shows: pH, 7.27; PaCO₂ 62 mm Hg; and PaO₂ 159 mm Hg with end-tidal CO₂ 45 mm Hg. A couple hours later, his vital signs are: heart rate, 167 beats/min; respiratory rate, 15 breaths/min; blood pressure, 141/72 mm Hg; central venous pressure, 5 mm Hg; oxygen saturation, 99%; and temperature, 40.1 °C (104.2 °F). End-tidal CO₂ is 73 mm Hg, and he appears to be shivering. Which of the following is the most appropriate next step?",
     "choices": {
       "A": "Increase ventilator rate to 20 breaths/min.",
       "B": "Discontinue isoflurane.",
@@ -2953,7 +2959,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7145,
     "title": "PMCCKAP 2022 Question 145",
-    "scenario": "A 6-year-old child with suspected viral myocarditis is intubated and sedated. Echocardiography reveals biventricular dilation with ejection fraction 14%. The patient's hemodynamic status begins to deteriorate, with blood pressure 65/28 mm Hg and heart rate 180 beats/min. Serum lactate is elevated at 5 mmol/L, urine output has decreased to less than 0.5 mL /kg/hr in the past 4 hours, and serum creatinine is elevated at 2 mg/dL. An infusion of which of the following medications is most likely to improve this patient's hemodynamics?",
+    "scenario": "A 6-year-old child with suspected viral myocarditis is intubated and sedated. Echocardiography reveals biventricular dilation with ejection fraction 14%. The patient's hemodynamic status begins to deteriorate, with blood pressure 65/28 mm Hg and heart rate 180 beats/min. Serum lactate is elevated at 5 mmol/L, urine output has decreased to less than 0.5 mL/kg/hr in the past 4 hours, and serum creatinine is elevated at 2 mg/dL. An infusion of which of the following medications is most likely to improve this patient's hemodynamics?",
     "choices": {
       "A": "Epinephrine",
       "B": "Vasopressin",
@@ -3024,10 +3030,10 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7149,
     "title": "PMCCKAP 2022 Question 149",
-    "scenario": "An 11-year old girl is in the pediatric ICU for septic shock due to Staphylococcus aureus. She is mechanically ventilated, with an epinephrine infusion and stress-dose hydrocortisone to maintain normotension. Morning laboratory tests include a thyroid panel because there is concern for euthyroid sick syndrome (nonthyroidal illness syndrome). Which of the following thyroid panel findings are most likely?",
+    "scenario": "An 11-year-old girl is in the pediatric ICU for septic shock due to Staphylococcus aureus. She is mechanically ventilated, with an epinephrine infusion and stress-dose hydrocortisone to maintain normotension. Morning laboratory tests include a thyroid panel because there is concern for euthyroid sick syndrome (nonthyroidal illness syndrome). Which of the following thyroid panel findings are most likely?",
     "choices": {
       "A": "High triiodothyronine (T3), high thyroxine (T4), and high thyroid-stimulating hormone (TSH)",
-      "B": "LowTshighT4,and high TSH",
+      "B": "Low T3, high T4, and high TSH",
       "C": "Low T3, high reverse T3, and normal TSH",
       "D": "Low T3, low reverse T3, and high TSH"
     },
@@ -3043,7 +3049,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7151,
     "title": "PMCCKAP 2022 Question 151",
-    "scenario": "A2-week-old boy with hypoplastic left heart syndrome who underwent a Norwood procedure and placement of a left Blalock-Taussig shunt a week ago is extubated from mechanical ventilation and placed on high-flow nasal cannula delivered at 6 L/min, with FIO2 of 0.40. Approximately 2 hours after extubation, he is noted to be tachypneic with increased work of breathing. His vital signs are: temperature, 36.5 °C (97.7 °F); heart rate, 160 beats/min; blood pressure, 65/44 mm Hg; respiratory rate, 72 breaths/min; and oxygen saturation as measured by pulse oximetry, 68%. On physical examination, he is cool to the touch with weak peripheral pulses. Capillary refill time is approximately 5 seconds. The ECG tracing and its corresponding central venous pressure tracing on the bedside monitor are shown below. Which of the following is most likely reason for his increased work of breathing based on these tracings?",
+    "scenario": "A 2-week-old boy with hypoplastic left heart syndrome who underwent a Norwood procedure and placement of a left Blalock-Taussig shunt a week ago is extubated from mechanical ventilation and placed on high-flow nasal cannula delivered at 6 L/min, with FiO₂ of 0.40. Approximately 2 hours after extubation, he is noted to be tachypneic with increased work of breathing. His vital signs are: temperature, 36.5 °C (97.7 °F); heart rate, 160 beats/min; blood pressure, 65/44 mm Hg; respiratory rate, 72 breaths/min; and oxygen saturation as measured by pulse oximetry, 68%. On physical examination, he is cool to the touch with weak peripheral pulses. Capillary refill time is approximately 5 seconds. The ECG tracing and its corresponding central venous pressure tracing on the bedside monitor are shown below. Which of the following is the most likely reason for his increased work of breathing based on these tracings?",
     "choices": {
       "A": "Acute shunt thrombosis",
       "B": "Atrioventricular valve regurgitation",
@@ -3093,16 +3099,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7153,
     "title": "PMCCKAP 2022 Question 153",
-    "scenario": "A3-week-old infant is being supported on venoarterial extracorporeal membrane oxygenation (ECMO) for acute hypoxemic respiratory failure and septic shock. The patient's unfractionated anti-Xa level remains subtherapeutic (less than 0.1 U/mL) despite multiple uptitrations of the heparin infusion and replacement of antithrombin Ill. The decision is made to initiate a bivalirudin infusion to optimize systemic anticoagulation. Which of the following pharmacologic properties of bivalirudin is key to its advantage over heparin?",
+    "scenario": "A 3-week-old infant is being supported on venoarterial extracorporeal membrane oxygenation (ECMO) for acute hypoxemic respiratory failure and septic shock. The patient's unfractionated anti-Xa level remains subtherapeutic (less than 0.1 U/mL) despite multiple uptitrations of the heparin infusion and replacement of antithrombin III. The decision is made to initiate a bivalirudin infusion to optimize systemic anticoagulation. Which of the following pharmacologic properties of bivalirudin is key to its advantage over heparin?",
     "choices": {
       "A": "Easier to monitor for effectiveness",
       "B": "More effective at a lower ECMO flow rate",
-      "C": "Inhibits both free and clot- bound thrombin",
+      "C": "Inhibits both free and clot-bound thrombin",
       "D": "Requires less frequent titration because of its slightly longer half-life",
       "E": "Requires a lower level of antithrombin III to be effective"
     },
     "correctAnswer": "C",
-    "correctAnswerText": "Inhibits both free and clot- bound thrombin",
+    "correctAnswerText": "Inhibits both free and clot-bound thrombin",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -3177,7 +3183,7 @@ export const mcckap2022Questions: Question[] = [
     "scenario": "Which of the following pairs of parameters determines the loading dose of a medication?",
     "choices": {
       "A": "Absorption and glomerular filtration rate (GFR)",
-      "B": "GFRandvolume of distribution",
+      "B": "GFR and volume of distribution",
       "C": "Volume of distribution and target plasma concentration",
       "D": "Absorption and target plasma concentration"
     },
@@ -3195,10 +3201,10 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7158,
     "title": "PMCCKAP 2022 Question 158",
-    "scenario": "An 8-month-old, 8-kg (17.6-Ib.) girl admitted to the pediatric ICU is undergoing treatment for bronchiolitis. The mechanical ventilator is set on synchronized intermittent mechanical ventilation pressure control mode with a respiratory rate of 22 breaths/min, inspiratory time (iTime) of 0.8 sec, pressure support of 15 cm H2O, and FIO2 of 0.7. An arterial blood gas analysis reveals rising hypercarbia overnight. Intermittent mandatory ventilation was increased from 22 to 25 breaths/min with minimal improvement. The latest arterial blood gas analysis reveals: pH, 7.2; PO,, 90 mm Hg; PCO, 70 mm Hg; bicarbonate, 20 mEq/L; and base deficit, 4 mEq/L. The tidal volume is 65 mL. Lung compliance remains unchanged at 0.2 L/cm H2O, but airway resistance has increased from 2 t0.4 cm H2O/mL/sec. A chest radiograph reveals hyperinflated lungs. Which of the following management strategies is most appropriate for this patient?",
+    "scenario": "An 8-month-old, 8-kg (17.6 lb.) girl admitted to the pediatric ICU is undergoing treatment for bronchiolitis. The mechanical ventilator is set on synchronized intermittent mechanical ventilation pressure control mode with a respiratory rate of 22 breaths/min, inspiratory time (iTime) of 0.8 sec, pressure support of 15 cm H₂O, and FiO₂ of 0.7. An arterial blood gas analysis reveals rising hypercarbia overnight. Intermittent mandatory ventilation was increased from 22 to 25 breaths/min with minimal improvement. The latest arterial blood gas analysis reveals: pH, 7.2; PO₂ 90 mm Hg; PCO₂ 70 mm Hg; bicarbonate, 20 mEq/L; and base deficit, 4 mEq/L. The tidal volume is 65 mL. Lung compliance remains unchanged at 0.2 L/cm H₂O, but airway resistance has increased from 2 to 4 cm H₂O/mL/sec. A chest radiograph reveals hyperinflated lungs. Which of the following management strategies is most appropriate for this patient?",
     "choices": {
       "A": "Increase peak inspiratory pressure.",
-      "B": "Prolong Time.",
+      "B": "Prolong iTime.",
       "C": "Prolong expiratory time.",
       "D": "Increase pressure support.",
       "E": "Increase respiratory rate."
@@ -3264,7 +3270,7 @@ export const mcckap2022Questions: Question[] = [
     "choices": {
       "A": "Increases platelet consumption",
       "B": "Increases fibrinolysis",
-      "C": "Prolongs the half-life of factor Vil",
+      "C": "Prolongs the half-life of factor VII",
       "D": "Decreases the conversion of fibrinogen to fibrin",
       "E": "Impairs platelet function"
     },
@@ -3281,7 +3287,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7162,
     "title": "PMCCKAP 2022 Question 162",
-    "scenario": "A 12-year-old boy with Duchenne muscular dystrophy is undergoing elective open gastrostomy tube placement under general anesthesia. Which of the following drugs should the anesthesiologist",
+    "scenario": "A 12-year-old boy with Duchenne muscular dystrophy is undergoing elective open gastrostomy tube placement under general anesthesia. Which of the following drugs should the anesthesiologist avoid?",
     "choices": {
       "A": "Nitrous oxide",
       "B": "Rocuronium",
@@ -3301,7 +3307,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7163,
     "title": "PMCCKAP 2022 Question 163",
-    "scenario": "A3-and-a-half-year-old boy is brought to the emergency department by emergency medical services. He was found unresponsive at home in the basement by his father and intubated in the field by critical care paramedics. His initial vital signs are: heart rate, 103 beats/min; blood pressure, 120/80 mm Hg; and respiratory rate, 40 breaths/minute. Physical examination shows an unresponsive child with no obvious signs of trauma. Initial laboratory values are shown in the table below. The emergency department physician suspects accidental poisoning. Which of the following is the most probable cause of the poisoning?",
+    "scenario": "A 3-and-a-half-year-old boy is brought to the emergency department by emergency medical services. He was found unresponsive at home in the basement by his father and intubated in the field by critical care paramedics. His initial vital signs are: heart rate, 103 beats/min; blood pressure, 120/80 mm Hg; and respiratory rate, 40 breaths/minute. Physical examination shows an unresponsive child with no obvious signs of trauma. Initial laboratory values are shown in the table below. The emergency department physician suspects accidental poisoning. Which of the following is the most probable cause of the poisoning?",
     "choices": {
       "A": "Phenobarbital overdose",
       "B": "Ethylene glycol ingestion",
@@ -3330,7 +3336,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7164,
     "title": "PMCCKAP 2022 Question 164",
-    "scenario": "A60-kg (132-1b.), 16-year-old girl with a history of focal segmental glomerulosclerosis and chronic kidney disease is admitted to the pediatric ICU after a living related donor kidney transplant. She has baseline hypertension and is hypertensive after the transplant, with blood pressure 170/95 mm Hg measured via radial artery catheter. On the day after the transplant, she is started on a 2-mg/hr nicardipine infusion for hypertension. Several hours later, she begins to have a severe headache. Her blood pressure at this time is 130/70 mm Hg. Which of the following laboratory values is most important to obtain?",
+    "scenario": "A 60-kg (132 lb.), 16-year-old girl with a history of focal segmental glomerulosclerosis and chronic kidney disease is admitted to the pediatric ICU after a living related donor kidney transplant. She has baseline hypertension and is hypertensive after the transplant, with blood pressure 170/95 mm Hg measured via radial artery catheter. On the day after the transplant, she is started on a 2-mg/hr nicardipine infusion for hypertension. Several hours later, she begins to have a severe headache. Her blood pressure at this time is 130/70 mm Hg. Which of the following laboratory values is most important to obtain?",
     "choices": {
       "A": "Serum creatinine level",
       "B": "INR",
@@ -3352,7 +3358,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7166,
     "title": "PMCCKAP 2022 Question 166",
-    "scenario": "A 15-year-old girl is admitted to the pediatric ICU after she was accidently shot by her 16-year-old brother. In counseling families, which of the following strategies is most highly recommended by current guidelines to decrease rates of accidental shootings among children and adolescents?",
+    "scenario": "A 15-year-old girl is admitted to the pediatric ICU after she was accidentally shot by her 16-year-old brother. In counseling families, which of the following strategies is most highly recommended by current guidelines to decrease rates of accidental shootings among children and adolescents?",
     "choices": {
       "A": "Storing guns locked",
       "B": "Storing guns unloaded",
@@ -3373,16 +3379,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7167,
     "title": "PMCCKAP 2022 Question 167",
-    "scenario": "A10-day-old girl with hypoplastic left heart syndrome is admitted to the pediatric ICU following stage | Norwood palliation with a 3.5 mim Blalock Taussig Shunt (BTS). 6 hours after the procedure, sheis noted to have oliguria, prolonged capillary refill, and poor peripheral pulses. Echocardiography shows good right ventricular systolic function, patent BTS, and no pericardial effusion on a milrinone infusion at 0.50 g/kg/min. Her oxygen saturation is 90%. She is sedated and paralyzed on synchronized intermittent mechanical ventilation with the following settings: volume control pressure support mode; tidal volume, 8 mL/kg; rate, 25 breaths/min; positive end-expiratory pressure, 5 mm Hg; and FIO2 0.40. Her vital signs are: heart rate, 170 beats/min; blood pressure, 65/32 mm Hg; and common atrial pressure, 11 mm Hg. Arterial blood gas analysis shows: pH, 7.28; PaC0,, 34 mm Hg; and PaO, 50 mm Hg. Her hemoglobin level is 15 g/dL. Which of the following treatments is most likely to improve her metabolic acidosis and cardiac output?",
+    "scenario": "A 10-day-old girl with hypoplastic left heart syndrome is admitted to the pediatric ICU following a stage I Norwood palliation with a 3.5 mm Blalock-Taussig shunt (BTS). 6 hours after the procedure, she is noted to have oliguria, prolonged capillary refill, and poor peripheral pulses. Echocardiography shows good right ventricular systolic function, patent BTS, and no pericardial effusion on a milrinone infusion at 0.50 µg/kg/min. Her oxygen saturation is 90%. She is sedated and paralyzed on synchronized intermittent mechanical ventilation with the following settings: volume control pressure support mode; tidal volume, 8 mL/kg; rate, 25 breaths/min; positive end-expiratory pressure, 5 mm Hg; and FiO₂ 0.40. Her vital signs are: heart rate, 170 beats/min; blood pressure, 65/32 mm Hg; and common atrial pressure, 11 mm Hg. Arterial blood gas analysis shows: pH, 7.28; PaCO₂ 34 mm Hg; and PaO₂ 50 mm Hg. Her hemoglobin level is 15 g/dL. Which of the following treatments is most likely to improve her metabolic acidosis and cardiac output?",
     "choices": {
-      "A": "Increasemilrinone infusion to 0.75 ug/kg/min.",
-      "B": "Start epinephrine, 0.05 pg/kg/min.",
-      "C": "Reduce FIO2 to 0.21.",
+      "A": "Increase milrinone infusion to 0.75 µg/kg/min.",
+      "B": "Start epinephrine, 0.05 µg/kg/min.",
+      "C": "Reduce FiO₂ to 0.21.",
       "D": "Increase ventilatory rate to 30 breaths/min.",
-      "E": "Administerablood transfusion."
+      "E": "Administer a blood transfusion."
     },
     "correctAnswer": "C",
-    "correctAnswerText": "Reduce FIO2 to 0.21.",
+    "correctAnswerText": "Reduce FiO₂ to 0.21.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -3393,7 +3399,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7168,
     "title": "PMCCKAP 2022 Question 168",
-    "scenario": "A95-kg (209-1b.), 16-year-old boy with moderate obesity presents to the pediatric ICU with acute onset of shortness of breath and chest pain. He was diagnosed with COVID-19 2 weeks ago. His vital signs are: heart rate, 140 beats/min; respiratory rate, 35 breaths/min; blood pressure, 105/55 mm Hg; and oxygen saturation, 88% on high-flow nasal cannula with flow rate of 40 L/min and FIO2 100%. D-dimer is elevated at 3.65 g/mL, fibrinogen is elevated at 550 mg/dL, platelet count is low at 95,000/uL, B-type natriuretic peptide is elevated at 400 pg/dL, and coagulation profile is normal. Achest radiograph is shown below. Which of the following clinical features is most helpful in determining the risk stratification of his pulmonary embolism?",
+    "scenario": "A 95-kg (209 lb.), 16-year-old boy with moderate obesity presents to the pediatric ICU with acute onset of shortness of breath and chest pain. He was diagnosed with COVID-19 2 weeks ago. His vital signs are: heart rate, 140 beats/min; respiratory rate, 35 breaths/min; blood pressure, 105/55 mm Hg; and oxygen saturation, 88% on high-flow nasal cannula with flow rate of 40 L/min and FiO₂ 100%. D-dimer is elevated at 3.65 g/mL, fibrinogen is elevated at 550 mg/dL, platelet count is low at 95,000/µL, B-type natriuretic peptide is elevated at 400 pg/dL, and coagulation profile is normal. A chest radiograph is shown below. Which of the following clinical features is most helpful in determining the risk stratification of his pulmonary embolism?",
     "choices": {
       "A": "Elevated D-dimer",
       "B": "Elevated B-type natriuretic peptide",
@@ -3405,6 +3411,9 @@ export const mcckap2022Questions: Question[] = [
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
+    "sourceNotes": [
+      "The scan lists D-dimer in g/mL and B-type natriuretic peptide in pg/dL. These units are retained as printed."
+    ],
     "visuals": {
       "question": [
         {
@@ -3418,7 +3427,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7169,
     "title": "PMCCKAP 2022 Question 169",
-    "scenario": "A 2-year-old boy is admitted to the pediatric ICU after a drowning event. His current vital signs are: heart rate, 144 beats/min; respiratory rate, 26 breaths/min; blood pressure, 72/43 mm Hg; arterial oxygen saturation, 96%; and end-tidal CO,, 23 mm Hg. His ventilator settings are: rate, 22 breaths/min; FIO2 0.75; positive end-expiratory pressure, 8 cm H2O; and tidal volume, 6 mL/kg. His most recent arterial blood gas results reveal: pH, 7.32; PaC0;, 52 mm Hg; bicarbonate, 22 mEq/L; and PaO, 123 mm Hg. What is the ratio of dead space ventilation to tidal ventilation in this patient?",
+    "scenario": "A 2-year-old boy is admitted to the pediatric ICU after a drowning event. His current vital signs are: heart rate, 144 beats/min; respiratory rate, 26 breaths/min; blood pressure, 72/43 mm Hg; arterial oxygen saturation, 96%; and end-tidal CO₂ 23 mm Hg. His ventilator settings are: rate, 22 breaths/min; FiO₂ 0.75; positive end-expiratory pressure, 8 cm H₂O; and tidal volume, 6 mL/kg. His most recent arterial blood gas results reveal: pH, 7.32; PaCO₂, 52 mm Hg; bicarbonate, 22 mEq/L; and PaO₂ 123 mm Hg. What is the ratio of dead space ventilation to tidal ventilation in this patient?",
     "choices": {
       "A": "0.26",
       "B": "0.31",
@@ -3439,7 +3448,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7170,
     "title": "PMCCKAP 2022 Question 170",
-    "scenario": "Afull-term, 1-hour-old newborn with a prenatal diagnosis of dextro-transposition of the great arteries with intact ventricular septum was started on prostaglandin-1 in the delivery room. On arrival to the ICU, oxygen saturation as measured by pulse oximetry is 50%. Which of the following is the most likely explanation for the low oxygen saturation?",
+    "scenario": "A full-term, 1-hour-old newborn with a prenatal diagnosis of dextro-transposition of the great arteries with intact ventricular septum was started on prostaglandin-1 in the delivery room. On arrival to the ICU, oxygen saturation as measured by pulse oximetry is 50%. Which of the following is the most likely explanation for the low oxygen saturation?",
     "choices": {
       "A": "There is no ductus arteriosus.",
       "B": "There is severe pulmonary valve stenosis.",
@@ -3462,7 +3471,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7171,
     "title": "PMCCKAP 2022 Question 171",
-    "scenario": "AS-year-old, 18-kg (39.7-Ib.) boy undergoes cadaveric renal transplantation secondary to posterior urethral valves leading to renal failure that has been managed with dialysis. He is brought to the pediatric ICU immediately postoperatively. Which of the following percentiles should the clinician aim for an age-appropriate systolic blood pressure in the first 24 hours?",
+    "scenario": "A 5-year-old, 18-kg (39.7 lb.) boy undergoes cadaveric renal transplantation secondary to posterior urethral valves leading to renal failure that has been managed with dialysis. He is brought to the pediatric ICU immediately postoperatively. Which of the following percentiles should the clinician aim for an age-appropriate systolic blood pressure in the first 24 hours?",
     "choices": {
       "A": "50th percentile",
       "B": "60th percentile",
@@ -3547,7 +3556,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7175,
     "title": "PMCCKAP 2022 Question 175",
-    "scenario": "A45-kg (99.2-1b.), 15-year-old girl is on mechanical ventilatory support after sustaining a traumatic brain injury and lung contusions in a motor vehicle collision. Her blood pressure is 140/92 mm Hg, her heart rate is 119 beats/min, and her SpO2 is 89%. Her ventilator settings are: pressure regulated volume control-synchronized intermittent mandatory ventilation; tidal volume, 300 mL; rate, 18 breaths/min; peak end-expiratory pressure, 8 cm H2O; inspiratory time, 0.75 sec; and pressure support, 12 cm H2O. There is patient-ventilator asynchrony. An air flow graph is shown below. Which of the following best describes the cause of this asynchrony?",
+    "scenario": "A 45-kg (99.2 lb.), 15-year-old girl is on mechanical ventilatory support after sustaining a traumatic brain injury and lung contusions in a motor vehicle collision. Her blood pressure is 140/92 mm Hg, her heart rate is 119 beats/min, and her SpO₂ is 89%. Her ventilator settings are: pressure regulated volume control-synchronized intermittent mandatory ventilation; tidal volume, 300 mL; rate, 18 breaths/min; peak end-expiratory pressure, 8 cm H₂O; inspiratory time, 0.75 sec; and pressure support, 12 cm H₂O. There is patient-ventilator asynchrony. An air flow graph is shown below. Which of the following best describes the cause of this asynchrony?",
     "choices": {
       "A": "Flow asynchrony occurs when there is miscommunication between the patient's muscular effort and the ventilator's response at breath onset.",
       "B": "Triggering asynchrony results when the gas delivery from the ventilator does not match the patient's neural demand.",
@@ -3592,13 +3601,13 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7177,
     "title": "PMCCKAP 2022 Question 177",
-    "scenario": "A6-month-old boy is evaluated in the pediatric ICU after undergoing an orthotopic heart transplant for left ventricular dysfunction. 18 hours after arrival, his clinical examination changes, with vital signs as follows: heart rate, 130 beats/min; blood pressure 55/29, mm Hg; mechanical ventilation with oxygen saturation, 94% on FIO2 0.60; and temperature, 36.5 °C (97.7 °F). His lactate increased from 2.4t0 4.5 mmol/L. His hemoglobin has decreased from 11.2 to 10.0 g/dL in 8 hours. He is sedated with fentanyl and dexmedetomidine infusions. Inotropic support includes epinephrine, milrinone, and dopamine; their doses have been escalated in the past 2 hours. His urinary output has decreased, and his central venous pressure has increased. A bedside heart ultrasound rules out tamponade and shows a eft ejection fraction of 35% decreased from 50% immediately after the transplant. Which of the following is the most likely reason for this constellation of symptoms?",
+    "scenario": "A 6-month-old boy is evaluated in the pediatric ICU after undergoing an orthotopic heart transplant for left ventricular dysfunction. 18 hours after arrival, his clinical examination changes, with vital signs as follows: heart rate, 130 beats/min; blood pressure 55/29, mm Hg; mechanical ventilation with oxygen saturation, 94% on FiO₂ 0.60; and temperature, 36.5 °C (97.7 °F). His lactate increased from 2.4 to 4.5 mmol/L. His hemoglobin has decreased from 11.2 to 10.0 g/dL in 8 hours. He is sedated with fentanyl and dexmedetomidine infusions. Inotropic support includes epinephrine, milrinone, and dopamine; their doses have been escalated in the past 2 hours. His urinary output has decreased, and his central venous pressure has increased. A bedside heart ultrasound rules out tamponade and shows a left ejection fraction of 35% decreased from 50% immediately after the transplant. Which of the following is the most likely reason for this constellation of symptoms?",
     "choices": {
       "A": "Acute rejection",
       "B": "Pulmonary hypertension",
       "C": "Hemorrhagic shock associated with bleeding",
       "D": "Primary acute graft dysfunction",
-      "E": "Cardiacallograftvasculopathy"
+      "E": "Cardiac allograft vasculopathy"
     },
     "correctAnswer": "D",
     "correctAnswerText": "Primary acute graft dysfunction",
@@ -3613,16 +3622,16 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7179,
     "title": "PMCCKAP 2022 Question 179",
-    "scenario": "A 12-year-old girlis preparing to undergo a pectus excavatum surgical repair and is administered general anesthesia and intubated. After some difficulty, a thoracic epidural catheter is placed, a bolus dose of bupivacaine/fentanyl is administered, and a continuous infusion is started. She subsequently has a generalized tonic-clonic seizure. As lorazepam is being administered, she develops aventricular tachyarrhythmia with loss of pulses. Standard CPR measures are instituted. Which of the following is the most appropriate additional therapeutic intervention for this patient?",
+    "scenario": "A 12-year-old girl is preparing to undergo a pectus excavatum surgical repair and is administered general anesthesia and intubated. After some difficulty, a thoracic epidural catheter is placed, a bolus dose of bupivacaine/fentanyl is administered, and a continuous infusion is started. She subsequently has a generalized tonic-clonic seizure. As lorazepam is being administered, she develops a ventricular tachyarrhythmia with loss of pulses. Standard CPR measures are instituted. Which of the following is the most appropriate additional therapeutic intervention for this patient?",
     "choices": {
       "A": "Methylprednisone",
       "B": "Flumazenil",
       "C": "Naloxone",
-      "D": "20%lipid emulsion",
+      "D": "20% lipid emulsion",
       "E": "Lidocaine"
     },
     "correctAnswer": "D",
-    "correctAnswerText": "20%lipid emulsion",
+    "correctAnswerText": "20% lipid emulsion",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -3638,10 +3647,10 @@ export const mcckap2022Questions: Question[] = [
       "A": "Hydrocortisone therapy should not be based on random cortisol levels.",
       "B": "Hydrocortisone should not be used in septic shock due to increased mortality risk.",
       "C": "The cosyntropin stimulation test should not be used in the context of septic shock.",
-      "D": "tycrocortisone should be administered ifthe patient has received etomidate."
+      "D": "Hydrocortisone should be administered if the patient has received etomidate."
     },
     "correctAnswer": "D",
-    "correctAnswerText": "tycrocortisone should be administered ifthe patient has received etomidate.",
+    "correctAnswerText": "Hydrocortisone should be administered if the patient has received etomidate.",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022",
@@ -3653,7 +3662,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7181,
     "title": "PMCCKAP 2022 Question 181",
-    "scenario": "A previously healthy 15-year-old girl went into cardiac arrest after a cold-water submersion injury. She has return of spontaneous circulation, and a rapid sequence intubation is performed with ketamine and rocuronium. On arrival in the pediatric ICU, her vital signs are: temperature, 34 °C (93.2 °F); heart rate, 65 beats/min in sinus rhythm; blood pressure, 95/43 mm Hg; and oxygen saturation as measured by pulse oximetry, 97%. Her pupils are equal and reactive, but she has no response to painful stimulus. Approximately 1.5 hours have elapsed since her arrival in the emergency department. She has 0/4 twitches on train-of-four monitoring on her forearm. Serum sodium and potassium are 136 mEq/dL and 4.2 mEq/dL, respectively. Serum magnesium is 1.9 mg/dL, and ionized calcium is 1.25 mmol/L. An arterial blood gas analysis shows: pH, 7.43; PCO,, 32 mm Hg; PO, 100 mm Hg; and bicarbonate, 26 mmol/L. Which factor is most likely causing her prolonged neuromuscular weakness?",
+    "scenario": "A previously healthy 15-year-old girl went into cardiac arrest after a cold-water submersion injury. She has return of spontaneous circulation, and a rapid sequence intubation is performed with ketamine and rocuronium. On arrival in the pediatric ICU, her vital signs are: temperature, 34 °C (93.2 °F); heart rate, 65 beats/min in sinus rhythm; blood pressure, 95/43 mm Hg; and oxygen saturation as measured by pulse oximetry, 97%. Her pupils are equal and reactive, but she has no response to painful stimulus. Approximately 1.5 hours have elapsed since her arrival in the emergency department. She has 0/4 twitches on train-of-four monitoring on her forearm. Serum sodium and potassium are 136 mEq/dL and 4.2 mEq/dL, respectively. Serum magnesium is 1.9 mg/dL, and ionized calcium is 1.25 mmol/L. An arterial blood gas analysis shows: pH, 7.43; PCO₂ 32 mm Hg; PO₂ 100 mm Hg; and bicarbonate, 26 mmol/L. Which factor is most likely causing her prolonged neuromuscular weakness?",
     "choices": {
       "A": "Magnesium administration",
       "B": "Calcium administration",
@@ -3668,12 +3677,15 @@ export const mcckap2022Questions: Question[] = [
     "references": [
       "Heer T, Caldwell JE. Impact of hypothermia on the response to neuromuscular blocking drugs. Anesthesiology. 2006 May;104(5):1070-1080.",
       "Yaster M, Easley RB, Brady KM. Pain and Sedation Management in the Critically Ill Child. In: Nichols DG, ed. Rogers Textbook of Pediatric Intensive Care. 4th ed. Philadelphia, PA: Lippincott Williams & Wilkins; 2008:157-160."
+    ],
+    "sourceNotes": [
+      "The scan reports sodium and potassium in mEq/dL. The printed values and units are retained."
     ]
   },
   {
     "id": 7182,
     "title": "PMCCKAP 2022 Question 182",
-    "scenario": "A3-month-old girl is brought to the hospital with 3 days of viral symptoms and progressive cough with increased work of breathing. She is endotracheally intubated in the emergency department for acute respiratory failure and admitted to the pediatric ICU for further management of presumed viral bronchiolitis. On admission, she is oxygenating and ventilating well with coarse but equal breath sounds and fair-poor air exchange. Her ventilator settings are as follows: volume control; respiratory rate, 34 breaths/min; positive end-expiratory pressure, 8 cm H2O; pressure support, 10; tidal volume, 8 mL/kg; FIO2, 0.5 with peak inspiratory pressures measured as 42 cm H2O. Several hours after admission, the patient acutely desaturates to 65% and becomes tachycardic and hypotensive. Lung examination reveals absent breath sounds on the left side. Which of the following reflects the expected hemodynamic changes associated with this patient's clinical situation? See image below for answer options.",
+    "scenario": "A 3-month-old girl is brought to the hospital with 3 days of viral symptoms and progressive cough with increased work of breathing. She is endotracheally intubated in the emergency department for acute respiratory failure and admitted to the pediatric ICU for further management of presumed viral bronchiolitis. On admission, she is oxygenating and ventilating well with coarse but equal breath sounds and fair-poor air exchange. Her ventilator settings are as follows: volume control; respiratory rate, 34 breaths/min; positive end-expiratory pressure, 8 cm H₂O; pressure support, 10; tidal volume, 8 mL/kg; FiO₂, 0.5 with peak inspiratory pressures measured as 42 cm H₂O. Several hours after admission, the patient acutely desaturates to 65% and becomes tachycardic and hypotensive. Lung examination reveals absent breath sounds on the left side. Which of the following reflects the expected hemodynamic changes associated with this patient's clinical situation? See image below for answer options.",
     "choices": {
       "A": "A",
       "B": "B",
@@ -3702,11 +3714,11 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7183,
     "title": "PMCCKAP 2022 Question 183",
-    "scenario": "A6-month-old child is admitted to the pediatric ICU with respiratory distress and tests positive for respiratory syncytial virus. The decision is made to intubate for worsening respiratory distress and hypoxia. During induction of anesthesia, the patient begins to desaturate, then becomes bradycardic with eventual asystole and loss of pulses. CPR is initiated, and an advanced airway is secured. The correct protocol for delivered breaths according to pediatric advanced life support guidelines for ongoing CPR at this point is that the patient should be bagged",
+    "scenario": "A 6-month-old child is admitted to the pediatric ICU with respiratory distress and tests positive for respiratory syncytial virus. The decision is made to intubate for worsening respiratory distress and hypoxia. During induction of anesthesia, the patient begins to desaturate, then becomes bradycardic with eventual asystole and loss of pulses. CPR is initiated, and an advanced airway is secured. The correct protocol for delivered breaths according to pediatric advanced life support guidelines for ongoing CPR at this point is that the patient should be bagged",
     "choices": {
-      "A": "continuouslyat 1 breath every 6 seconds.",
+      "A": "continuously at 1 breath every 6 seconds.",
       "B": "with a ratio of 2 breaths alternating with 15 compressions.",
-      "C": "witharatio of 2 breaths alternating with 30 compressions.",
+      "C": "with a ratio of 2 breaths alternating with 30 compressions.",
       "D": "continuously at 1 breath every 2 to 3 seconds.",
       "E": "continuously at 1 breath every 10 seconds."
     },
@@ -3725,7 +3737,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7184,
     "title": "PMCCKAP 2022 Question 184",
-    "scenario": "Aresident on the hematology/oncology service has a patient with newly diagnosed acute lymphoblastic leukemia who has been started on chemotherapy. The attending physician requests that the resident follow up on the tumor lysis laboratory results. During the course of the evening the patient's potassium begins increasing; the last laboratory result shows a potassium level of 8.4 mmol/L with elevated uric acid and phosphorus levels. The nurse informs the resident that the laboratory results were obtained from a central line. Which of the following is the next step in management?",
+    "scenario": "A resident on the hematology/oncology service has a patient with newly diagnosed acute lymphoblastic leukemia who has been started on chemotherapy. The attending physician requests that the resident follow up on the tumor lysis laboratory results. During the course of the evening the patient's potassium begins increasing; the last laboratory result shows a potassium level of 8.4 mmol/L with elevated uric acid and phosphorus levels. The nurse informs the resident that the laboratory results were obtained from a central line. Which of the following is the next step in management?",
     "choices": {
       "A": "Repeat the laboratory test to confirm the hyperkalemia.",
       "B": "Start an inhaled beta-2-adrenergic agonist.",
@@ -3746,9 +3758,9 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7185,
     "title": "PMCCKAP 2022 Question 185",
-    "scenario": "Al4.year-old boy who sustained intra-abdominal injuries in a motor vehicle collision is transferred to the operating room from the emergency department for an urgent exploratory laparotomy. He received the following before and during surgery: 0.9% sodium chloride, 6 L; packed RBCs, 6 U; and fresh frozen plasma, 2 U. Postoperatively, he is admitted to the pediatric ICU for mechanical ventilation with sedation and neuromuscular blockade. In the PICU, he develops hypotensive shock with oliguria, increased PaCOy, and peak airway pressure. He has bilateral, equal breath sounds. Which of the following is the most appropriate next step to diagnose the underlying cause of his clinical deterioration?",
+    "scenario": "A 14-year-old boy who sustained intra-abdominal injuries in a motor vehicle collision is transferred to the operating room from the emergency department for an urgent exploratory laparotomy. He received the following before and during surgery: 0.9% sodium chloride, 6 L; packed RBCs, 6 U; and fresh frozen plasma, 2 U. Postoperatively, he is admitted to the pediatric ICU for mechanical ventilation with sedation and neuromuscular blockade. In the PICU, he develops hypotensive shock with oliguria, increased PaCO₂, and peak airway pressure. He has bilateral, equal breath sounds. Which of the following is the most appropriate next step to diagnose the underlying cause of his clinical deterioration?",
     "choices": {
-      "A": "Bloodtests",
+      "A": "Blood tests",
       "B": "Chest radiograph",
       "C": "Bladder pressure measurement",
       "D": "Arterial blood gas analysis",
@@ -3788,7 +3800,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7187,
     "title": "PMCCKAP 2022 Question 187",
-    "scenario": "A5-month-old-boy is in the pediatric ICU for acute-onset stridor and generalized hypertonia. He was a full-term normal newborn with no history of significant medical issues. He has been exclusively fed breast milk and is meeting developmental milestones. On examination, he has significant inspiratory stridor with subcostal, intercostal, and suprasternal retractions. He has generalized hypertonia, and the nurse notices a tendency toward flexor-spasm of the fingers during manual blood pressure check on the same side. Which of the following laboratory blood abnormalities is most likely in this patient?",
+    "scenario": "A 5-month-old boy is in the pediatric ICU for acute-onset stridor and generalized hypertonia. He was a full-term normal newborn with no history of significant medical issues. He has been exclusively fed breast milk and is meeting developmental milestones. On examination, he has significant inspiratory stridor with subcostal, intercostal, and suprasternal retractions. He has generalized hypertonia, and the nurse notices a tendency toward flexor-spasm of the fingers during manual blood pressure check on the same side. Which of the following laboratory blood abnormalities is most likely in this patient?",
     "choices": {
       "A": "Glucose level of 56 g/dL",
       "B": "Ionized calcium level of 0.7 mmol/L",
@@ -3803,6 +3815,9 @@ export const mcckap2022Questions: Question[] = [
     "category": "PMCCKAP 2022",
     "references": [
       "Gertner JM. Disorders of calcium and phosphorus homeostasis. Pediatr Clin North Am. 1990 Dec;37(6):1441-1465."
+    ],
+    "sourceNotes": [
+      "Choice A gives the glucose unit as g/dL in the source. The value and unit are retained as printed."
     ]
   },
   {
@@ -3868,7 +3883,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7192,
     "title": "PMCCKAP 2022 Question 192",
-    "scenario": "A 10-year-old boy is admitted to the pediatric ICU for ongoing evaluation and management of newly diagnosed acute lymphoblastic leukemia (ALL). His initial WBC count is 250,000 cells/mm^3 his hemoglobin level is 5.8 g/dL, his hematocrit level is 17.6 g/dL, and his platelet count is 15,000 cells/mm^3. Other significant laboratory abnormalities include: serum potassium, 5.0 mEq/L; phosphate, 5.5 mg/dL; uric acid, 15.5 mg/dL; BUN, 27 mg/dL; and creatinine, 1.5 mg/dL. A bedside discussion is held with the treating oncologist regarding empiric therapy to prevent potential complications associated with new-onset ALL. Which of the following therapeutic options is the most appropriate next step?",
+    "scenario": "A 10-year-old boy is admitted to the pediatric ICU for ongoing evaluation and management of newly diagnosed acute lymphoblastic leukemia (ALL). His initial WBC count is 250,000 cells/mm³, his hemoglobin level is 5.8 g/dL, his hematocrit level is 17.6 g/dL, and his platelet count is 15,000 cells/mm³. Other significant laboratory abnormalities include: serum potassium, 5.0 mEq/L; phosphate, 5.5 mg/dL; uric acid, 15.5 mg/dL; BUN, 27 mg/dL; and creatinine, 1.5 mg/dL. A bedside discussion is held with the treating oncologist regarding empiric therapy to prevent potential complications associated with new-onset ALL. Which of the following therapeutic options is the most appropriate next step?",
     "choices": {
       "A": "Alkalinization",
       "B": "Allopurinol",
@@ -3886,6 +3901,9 @@ export const mcckap2022Questions: Question[] = [
       "Fleming GM, Walters S, Goldstein SL, et al; Prospective Pediatric Continuous Renal Replacement Therapy Registry Group. Nonrenal indications for continuous renal replacement therapy: a report from the Prospective Pediatric Continuous Renal Replacement Therapy Registry Group. Pediatr Crit Care Med. 2012 Sep;13(5):¢299-e304.",
       "Cheuk DK, Chiang AK, Chan GC, Ha SY. Urate oxidase for the prevention and treatment of tumour lysis syndrome in children with cancer. Cochrane Database Syst Rev. 2017 Mar 8;3:CD006945.",
       "Cairo MS, Coiffier B, Reiter A, Younes A; TLS Expert Panel. Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome (TLS) in adults and children with malignant diseases: an expert TLS panel consensus. Br J Haematol. 2010 May; 149(4):578-586."
+    ],
+    "sourceNotes": [
+      "The scan reports the hematocrit as 17.6 g/dL. The value and unit are retained as printed."
     ]
   },
   {
@@ -3916,7 +3934,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7194,
     "title": "PMCCKAP 2022 Question 194",
-    "scenario": "Acritically ill 15-year-old girl has a novel influenza viral infection. In addition to isolation, her management includes antiviral therapy, noninvasive positive pressure ventilation, chest physiotherapy, and inhaled bronchodilators. Slowly, her condition has improved. On day 6 of her illness, she has a recurrence of fever with increased dyspnea and worsening hypoxia. She is intubated and mechanically ventilated. Gram stain of an endotracheal aspirate obtained after intubation would most likely show which of the following?",
+    "scenario": "A critically ill 15-year-old girl has a novel influenza viral infection. In addition to isolation, her management includes antiviral therapy, noninvasive positive pressure ventilation, chest physiotherapy, and inhaled bronchodilators. Slowly, her condition has improved. On day 6 of her illness, she has a recurrence of fever with increased dyspnea and worsening hypoxia. She is intubated and mechanically ventilated. Gram stain of an endotracheal aspirate obtained after intubation would most likely show which of the following?",
     "choices": {
       "A": "Viral inclusion bodies with few lymphocytes",
       "B": "Budding yeast with rare eosinophils",
@@ -3936,7 +3954,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7195,
     "title": "PMCCKAP 2022 Question 195",
-    "scenario": "A 17-year-old boy is admitted to the pediatric ICU with fatigue, dyspnea, and rales. Pertinent history includes Hodgkin lymphoma in remission for 3 years. He has previously received radiation to the mantle field and chemotherapy consisting of doxorubicin, bleomycin, vinblastine, and dacarbazine. His vital signs include: heart rate, 140 beats/min; blood pressure, 130/60 mm Hg; respiratory rate, 40 breaths/min; and oxygen saturation, 86% on room air. CBC and comprehensive metabolic profile are within normal range or unremarkable. His B-type natriuretic peptide level is 500 pg/mL. A chest radiograph shows evidence of pulmonary edema without cardiomegaly. His central venous pressure is 14 mm Hg. An ECG confirms sinus tachycardia and left ventricular hypertrophy. Echocardiography shows an ejection fraction of 5% with increased wall thickness and concentric remodeling. Cardiac catheterization reveals: pulmonary capillary wedge pressure, 22 mm Hg; left ventricular end-diastolic pressure, 35 mm Hg; and end-diastolic volume, 60 mL/m^2 His left ventricular pressure-volume curve is shown below. Which of the following conditions most likely accounts for this patient's clinical presentation?",
+    "scenario": "A 17-year-old boy is admitted to the pediatric ICU with fatigue, dyspnea, and rales. Pertinent history includes Hodgkin lymphoma in remission for 3 years. He has previously received radiation to the mantle field and chemotherapy consisting of doxorubicin, bleomycin, vinblastine, and dacarbazine. His vital signs include: heart rate, 140 beats/min; blood pressure, 130/60 mm Hg; respiratory rate, 40 breaths/min; and oxygen saturation, 86% on room air. CBC and comprehensive metabolic profile are within normal range or unremarkable. His B-type natriuretic peptide level is 500 pg/mL. A chest radiograph shows evidence of pulmonary edema without cardiomegaly. His central venous pressure is 14 mm Hg. An ECG confirms sinus tachycardia and left ventricular hypertrophy. Echocardiography shows an ejection fraction of 55% with increased wall thickness and concentric remodeling. Cardiac catheterization reveals: pulmonary capillary wedge pressure, 22 mm Hg; left ventricular end-diastolic pressure, 35 mm Hg; and end-diastolic volume, 60 mL/m². His left ventricular pressure-volume curve is shown below. Which of the following conditions most likely accounts for this patient's clinical presentation?",
     "choices": {
       "A": "Cardiac tamponade",
       "B": "Diastolic dysfunction",
@@ -3962,7 +3980,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7196,
     "title": "PMCCKAP 2022 Question 196",
-    "scenario": "A3-month-old infant girl is evaluated in the emergency department with tachypnea. Her parents say that she has been tiring with feeding, which has been progressively worsening during the past month. A chest radiograph shows marked cardiomegaly. On examination, a 2/6 holosystolic murmur at the apex and axilla can be heard. ECG shows prominent Q waves and ST elevation in the lateral leads. Which of the following is the most likely diagnosis?",
+    "scenario": "A 3-month-old infant girl is evaluated in the emergency department with tachypnea. Her parents say that she has been tiring with feeding, which has been progressively worsening during the past month. A chest radiograph shows marked cardiomegaly. On examination, a 2/6 holosystolic murmur at the apex and axilla can be heard. ECG shows prominent Q waves and ST elevation in the lateral leads. Which of the following is the most likely diagnosis?",
     "choices": {
       "A": "Anomalous left coronary artery from the pulmonary artery",
       "B": "Ventricular septal defect",
@@ -4024,7 +4042,7 @@ export const mcckap2022Questions: Question[] = [
   {
     "id": 7199,
     "title": "PMCCKAP 2022 Question 199",
-    "scenario": "A 15-year-old girl presents to the emergency department with fever and neutropenia after an allogeneic bone marrow transplant. Her heart rate is 150 beats/min and her blood pressure 75/40 mm Hg, Blood and urine cultures are collected. She is administered broad-spectrum antibiotics and a 20-mL/kg fluid bolus of lactated Ringer solution. She is transferred to the pediatric ICU, where her heart rate remains elevated and her blood pressure remains low. She is administered 2 more boluses of 20-mL/kg lactated Ringer's solution but remains tachycardic and hypotensive. Which of the following medications is indicated next?",
+    "scenario": "A 15-year-old girl presents to the emergency department with fever and neutropenia after an allogeneic bone marrow transplant. Her heart rate is 150 beats/min and her blood pressure is 75/40 mm Hg. Blood and urine cultures are collected. She is administered broad-spectrum antibiotics and a 20-mL/kg fluid bolus of lactated Ringer solution. She is transferred to the pediatric ICU, where her heart rate remains elevated and her blood pressure remains low. She is administered 2 more boluses of 20-mL/kg lactated Ringer's solution but remains tachycardic and hypotensive. Which of the following medications is indicated next?",
     "choices": {
       "A": "Isoproterenol",
       "B": "Norepinephrine",
@@ -4047,10 +4065,10 @@ export const mcckap2022Questions: Question[] = [
       "A": "Continuous renal replacement therapy",
       "B": "Slow continuous ultrafiltration",
       "C": "Peritoneal dialysis",
-      "D": "mtemittenthemodialysis"
+      "D": "Intermittent hemodialysis"
     },
     "correctAnswer": "D",
-    "correctAnswerText": "mtemittenthemodialysis",
+    "correctAnswerText": "Intermittent hemodialysis",
     "explanation": null,
     "source": "Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022",
     "category": "PMCCKAP 2022"

@@ -24,6 +24,7 @@
   "withReferences": 165,
   "withExplanations": 0,
   "questionVisuals": 25,
+  "textCorrectedQuestions": 132,
   "notes": "The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. The PDF has 189 question pages and one blank page. The listed missing question numbers have no corresponding pages. Five items have choices recovered from reviewed matching bank questions.",
   "items": [
     {
@@ -54,6 +55,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -94,6 +101,10 @@
           "green": 77097
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -172,6 +183,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -211,6 +226,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -289,6 +308,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "E"
+        ]
+      },
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -327,6 +352,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "E"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -368,6 +399,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C",
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -407,6 +445,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -450,6 +494,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -493,6 +544,10 @@
           "green": 77761
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -531,6 +586,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -572,6 +631,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -610,6 +673,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -648,6 +715,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -723,6 +794,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -915,6 +992,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": true,
@@ -973,6 +1056,16 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -1010,6 +1103,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1050,6 +1150,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B",
+          "D"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1091,6 +1198,15 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1168,6 +1284,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1208,6 +1330,10 @@
           "green": 77065
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -1248,6 +1374,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1357,6 +1489,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -1401,6 +1537,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -1439,6 +1579,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "A"
+        ]
+      },
+      "sourceIssue": "The scan lists the temperature as 38 °C (104 °F). The two readings do not agree, so both are retained as printed.",
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -1546,6 +1693,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -1703,6 +1856,10 @@
           "green": 77025
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -1745,6 +1902,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C",
+          "E"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1784,6 +1948,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -1823,6 +1991,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1866,6 +2040,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -1906,6 +2086,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -1939,6 +2123,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -2014,6 +2202,7 @@
           "green": 0
         }
       ],
+      "sourceIssue": "The scan gives the hemoglobin unit as mg/dL. The value and unit are retained as printed.",
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -2055,6 +2244,14 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "B",
+          "C",
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2094,6 +2291,10 @@
           "green": 77112
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -2132,6 +2333,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2169,6 +2376,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2207,6 +2418,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -2244,6 +2461,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2282,6 +2503,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2323,6 +2550,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -2443,6 +2676,16 @@
           "green": 76809
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -2531,6 +2774,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2565,6 +2812,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -2605,6 +2856,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2641,6 +2896,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -2677,6 +2936,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "D"
+        ]
+      },
       "recoveredChoices": {
         "source": "PCCKMP 2019",
         "questionId": 16112,
@@ -2736,6 +3001,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -2771,6 +3040,15 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ]
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -2814,6 +3092,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "D"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -2892,6 +3177,14 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "A",
+          "B",
+          "E"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -2926,6 +3219,14 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "B",
+          "D"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -2968,6 +3269,15 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "B",
+          "D",
+          "E"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -3010,6 +3320,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3052,6 +3368,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B",
+          "E"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -3089,6 +3412,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3126,6 +3453,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3247,6 +3580,10 @@
           "green": 77082
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -3286,6 +3623,10 @@
           "green": 77058
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3361,6 +3702,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3426,6 +3771,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3465,6 +3816,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -3546,6 +3903,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3583,6 +3946,10 @@
           "green": 77059
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3625,6 +3992,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -3665,6 +4036,13 @@
           "green": 78286
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "E"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3739,6 +4117,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3849,6 +4231,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -3885,6 +4271,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -3958,6 +4348,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -3990,6 +4384,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -4040,6 +4438,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -4075,6 +4480,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -4115,6 +4526,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -4158,6 +4575,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -4200,6 +4623,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4273,6 +4700,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4313,6 +4744,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -4347,6 +4782,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4386,6 +4825,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4423,6 +4868,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4458,6 +4907,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "A",
+          "B"
+        ]
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -4497,6 +4953,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -4540,6 +5002,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4574,6 +5042,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -4610,6 +5084,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "E"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4651,6 +5132,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "D"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -4691,6 +5179,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -4730,6 +5222,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4770,6 +5268,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -4808,6 +5310,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -4970,6 +5476,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5007,6 +5517,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -5083,6 +5597,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -5156,6 +5674,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C",
+          "E"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -5193,6 +5718,10 @@
           "green": 76925
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5279,6 +5808,10 @@
           "green": 77135
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -5322,6 +5855,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5392,6 +5929,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -5430,6 +5971,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5552,6 +6097,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -5582,6 +6133,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "recoveredChoices": {
         "source": "PCCKMP 2019",
         "questionId": 16378,
@@ -5672,6 +6227,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5807,6 +6368,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5847,6 +6414,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "B"
+        ]
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -5957,6 +6530,12 @@
           "green": 78278
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "C"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -5995,6 +6574,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -6025,6 +6608,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "recoveredChoices": {
         "source": "PCCKMP 2020",
         "questionId": 15136,
@@ -6079,6 +6666,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -6118,6 +6709,10 @@
           "green": 76925
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -6155,6 +6750,15 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "B",
+          "C",
+          "E"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -6192,6 +6796,11 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
+      "sourceIssue": "The scan lists D-dimer in g/mL and B-type natriuretic peptide in pg/dL. These units are retained as printed.",
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -6240,6 +6849,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -6279,6 +6892,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -6317,6 +6934,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -6457,6 +7078,10 @@
           "green": 77806
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -6533,6 +7158,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "E"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -6573,6 +7204,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -6610,6 +7247,12 @@
           "green": 78251
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -6644,6 +7287,11 @@
           "green": 77054
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
+      "sourceIssue": "The scan reports sodium and potassium in mEq/dL. The printed values and units are retained.",
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -6680,6 +7328,10 @@
           "green": 77119
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "recoveredChoices": {
         "source": "Self Assessment 2024",
         "questionId": 14021,
@@ -6728,6 +7380,13 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A",
+          "C"
+        ]
+      },
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -6774,6 +7433,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -6812,6 +7475,12 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": [
+          "A"
+        ]
+      },
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -6885,6 +7554,11 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
+      "sourceIssue": "Choice A gives the glucose unit as g/dL in the source. The value and unit are retained as printed.",
       "references": 1,
       "explanation": false,
       "figure": false,
@@ -7032,6 +7706,11 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
+      "sourceIssue": "The scan reports the hematocrit as 17.6 g/dL. The value and unit are retained as printed.",
       "references": 4,
       "explanation": false,
       "figure": false,
@@ -7114,6 +7793,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 2,
       "explanation": false,
       "figure": false,
@@ -7152,6 +7835,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 0,
       "explanation": false,
       "figure": true,
@@ -7204,6 +7891,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "references": 3,
       "explanation": false,
       "figure": false,
@@ -7310,6 +8001,10 @@
           "green": 0
         }
       ],
+      "textReview": {
+        "scenario": true,
+        "choices": []
+      },
       "choiceNote": "The scan ends after choice C. Additional choices could not be verified.",
       "references": 0,
       "explanation": false,
@@ -7345,6 +8040,12 @@
           "green": 8572
         }
       ],
+      "textReview": {
+        "scenario": false,
+        "choices": [
+          "D"
+        ]
+      },
       "references": 0,
       "explanation": false,
       "figure": false,

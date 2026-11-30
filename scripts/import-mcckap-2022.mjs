@@ -8,6 +8,147 @@ const TMP = path.join(ROOT, 'tmp/pdfs/mcckap-2022');
 const ASSETS = path.join(ROOT, 'public/images/mcckap-2022');
 const SOURCE = 'Pediatric Multidisciplinary Critical Care Knowledge Assessment Program 2022';
 const clean = s => s.replace(/\bH[,;]0\b/g,'H2O').replace(/\bFIO[,;]\b/g,'FIO2').replace(/\bFI0[,;]/g,'FIO2').replace(/\bFIO[,;]/g,'FIO2').replace(/\bSpO[,;]/g,'SpO2').replace(/\bmm\?/g,'mm^3').replace(/\bmL\/m\?/g,'mL/m^2').replace(/\b([A-Z])(?=\d+-year)/g,'$1 ').replace(/^AA (?=\d)/,'A ').replace(/\bAd-year-old/g,'A 4-year-old').replace(/A12:year-old gir\b/g,'A 12-year-old girl').replace(/\bLivertransaminase/g,'Liver transaminase').replace(/\bArterialblood/g,'Arterial blood').replace(/\bfollowing ii the/g,'following is the').replace(/\bleft eg\b/g,'left leg').replace(/\s+/g, ' ').trim();
+// Corrections confirmed against the source image or unambiguous OCR formatting.
+const reviewedWords = {
+  Whatis: 'What is', Plasmafree: 'Plasma free', Waitforan: 'Wait for an',
+  Aneonate: 'A neonate', Addadditional: 'Add additional', thonchi: 'rhonchi',
+  ltreduces: 'It reduces', ltdecreases: 'It decreases', Itis: 'It is',
+  iritability: 'irritability', levetriacetam: 'levetiracetam', Platelettransfusion: 'Platelet transfusion',
+  Itincreases: 'It increases', ltincreases: 'It increases', Normalsaline: 'Normal saline',
+  iIncreaseininsulin: 'Increase in insulin', Calciumchloride: 'Calcium chloride', Arhythmia: 'Arrhythmia',
+  Itisdenser: 'It is denser', Ithasdirect: 'It has direct', Ithas: 'It has',
+  ObtainaheadCTscan: 'Obtain a head CT scan', Checkbladder: 'Check bladder',
+  Afull: 'A full', Propranalol: 'Propranolol', AtoC: 'A to C', CtoD: 'C to D',
+  BtoD: 'B to D', AtoE: 'A to E', Serotoninsyndrome: 'Serotonin syndrome',
+  Thyroidstorm: 'Thyroid storm', Metbolicacidosis: 'Metabolic acidosis',
+  Highoxyhemoglobin: 'High oxyhemoglobin', ATIll: 'ATIII', Pumonaryedema: 'Pulmonary edema',
+  Sicklecelldisease: 'Sickle cell disease', bowelirrigation: 'bowel irrigation',
+  Aresearcher: 'A researcher', Poorfeeding: 'Poor feeding', Aclinician: 'A clinician',
+  Changethefrequencyto6: 'Change the frequency to 6', forimmediate: 'for immediate',
+  subacuteheadaches: 'Subacute headaches', Afemale: 'A female', Apreviously: 'A previously',
+  Typelalveolar: 'Type I alveolar', Pumonaryareriovenous: 'Pulmonary arteriovenous',
+  Startinsulin: 'Start insulin', IVimmunoglobulin: 'IV immunoglobulin', Nitricoxide: 'Nitric oxide',
+  Achild: 'A child', Startanorepinephrine: 'Start a norepinephrine',
+  Makenochangeinintervention: 'Make no change in intervention', GFRandvolume: 'GFR and volume',
+  sheis: 'she is', Increasemilrinone: 'Increase milrinone', Administerablood: 'Administer a blood',
+  Achest: 'A chest', Cardiacallograftvasculopathy: 'Cardiac allograft vasculopathy',
+  girlis: 'girl is', aventricular: 'a ventricular', tycrocortisone: 'Hydrocortisone',
+  ifthe: 'if the', continuouslyat: 'continuously at', witharatio: 'with a ratio',
+  Aresident: 'A resident', Bloodtests: 'Blood tests', Acritically: 'A critically',
+  mtemittenthemodialysis: 'Intermittent hemodialysis', accidently: 'accidentally',
+};
+
+const reviewedWordPattern = new RegExp(`\\b(?:${Object.keys(reviewedWords).join('|')})\\b`, 'g');
+function reviewScanText(value) {
+ return value
+  .replace(reviewedWordPattern, word => reviewedWords[word])
+  .replace(/^AS5?(?=-year-old)/, 'A 5')
+  .replace(/^AT7?(?=-year-old)/, 'A 7')
+  .replace(/^Al4[.-]year-old/, 'A 14-year-old')
+  .replace(/^Ad4-year-old/, 'A 4-year-old')
+  .replace(/^Al(?=-(?:year|week)-old)/, 'A 1')
+  .replace(/^AA(?=\d)/, 'A ')
+  .replace(/^A(?=\d)/, 'A ')
+  .replace(/\b(\d+)year-old\b/g, '$1-year-old')
+  .replace(/\b(\d+)-year old\b/g, '$1-year-old')
+  .replace(/\b(month-old)-boy\b/g, '$1 boy')
+  .replace(/\b(mm) He\b/g, '$1 Hg')
+  .replace(/\bPa[Cc][O0o](?:[j;y]|,,?)(?=\s|,|\d|$)/g, 'PaCO₂')
+  .replace(/\bPa[O0](?:[j;]|,,?)(?=\s|,|\d|$)/g, 'PaO₂')
+  .replace(/\bPaCO2\b/g, 'PaCO₂')
+  .replace(/\bPaO2\b/g, 'PaO₂')
+  .replace(/\bPCO(?:[j;]|,,?)(?=\s|,|$)/g, 'PCO₂')
+  .replace(/\bPO(?:[j;]|,,?)(?=\s|,|$)/g, 'PO₂')
+  .replace(/\bCO(?:[;]|,,?)(?=\s|,|$)/g, 'CO₂')
+  .replace(/\b(PaCO₂|PaO₂|PCO₂|PO₂|CO₂),(?=\d)/g, '$1, ')
+  .replace(/\bFIO2\b/g, 'FiO₂')
+  .replace(/\bH[2₂]O\b/g, 'H₂O')
+  .replace(/\bSpO2\b/g, 'SpO₂')
+  .replace(/\bu[gL](?=\/|\b)/g, unit => 'µ' + unit[1])
+  .replace(/(\d)(mm Hg|mmol\b)/g, '$1 $2')
+  .replace(/\b20%lipid\b/g, '20% lipid')
+  .replace(/\bmL\s+\/kg\b/g, 'mL/kg')
+  .replace(/(\d)[- ](?:1b|Ib)\./g, '$1 lb.')
+  .replace(/\bfactor Vil\b/g, 'factor VII')
+  .replace(/\b(positive end|clot)-\s+(?=expiratory|bound)/g, '$1-');
+}
+
+// Page-image review for changes that depend on the individual case or choice.
+const reviewedItems = new Map([
+ [2,{stem:[['hematopoetic','hematopoietic']]}],
+ [5,{stem:[['PAO;','PAO₂'],['Pac,','PaCO₂,'],['0.87','0.8?']]}],
+ [10,{stem:[['(INO)','(iNO)'],['Pads,','PaO₂,']]}],
+ [11,{stem:[['why helio is most likely improve','why heliox is most likely to improve']]}],
+ [23,{stem:[['Physical examination i significant for light','Physical examination is significant for slight']],choices:{A:'Levetiracetam'}}],
+ [25,{stem:[['an $3 gallop','an S3 gallop'],['b-type natriuretic peptide','B-type natriuretic peptide']]}],
+ [27,{stem:[['Ala-year-old','A 14-year-old'],['a iver biopsy','a liver biopsy'],['results are sill pending','results are still pending'],['WBC, count','WBC count']]}],
+ [30,{choices:{D:'Day-of-procedure screening is not required if a screening was performed 48 hours before sedation.'}}],
+ [32,{stem:[['37,000/ WL','37,000/µL']]}],
+ [35,{stem:[['83/46 mm Hg, She','83/46 mm Hg. She'],['0.05 g/kg/min','0.05 µg/kg/min'],['0.25 pg/kg/min','0.25 µg/kg/min']]}],
+ [36,{stem:[['155 mm Hg, Which','155 mm Hg. Which']]}],
+ [37,{choices:{A:'Increased chronotropic effects of β1 agonism'},note:'The scan lists the temperature as 38 °C (104 °F). The two readings do not agree, so both are retained as printed.'}],
+ [50,{stem:[['boy presents with','boy with']]}],
+ [52,{note:'The scan gives the hemoglobin unit as mg/dL. The value and unit are retained as printed.'}],
+ [54,{stem:[['190/120 mm Hg, Her','190/120 mm Hg. Her'],['history i significant','history is significant']]}],
+ [57,{stem:[['respiratory failure, Which','respiratory failure. Which']]}],
+ [60,{stem:[['immunodeficiencies s likely','immunodeficiencies is likely']],choices:{B:'Absence of circulating B cells in peripheral blood'}}],
+ [64,{stem:[['PaC0;','PaCO₂']],choices:{
+  A:'Hyperventilation to PaCO₂ less than 35 mm Hg should be used only for treatment of acute herniation.',
+  B:'The goal range for severe TBI is PaCO₂ 30 to 40 mm Hg.',
+  C:'Decreasing PaCO₂ leads to vasodilatation and improved cerebral blood flow.',
+  E:'Prolonged duration of PaCO₂ less than 35 mm Hg requires advanced neuromonitoring.',
+ }}],
+ [70,{stem:[['base excess, 4 mEq/L','base excess, −4 mEq/L']]}],
+ [74,{stem:[['beats/mi;','beats/min;']]}],
+ [77,{stem:[['A-year-old girl was sustained','A 6-year-old girl sustained'],['5256.','52%.']]}],
+ [78,{choiceText:[['Type | pneumocytes','Type I pneumocytes'],['Type Il pneumocytes','Type II pneumocytes']]}],
+ [80,{stem:[["A 13-year-old boy's breathing room air","A 13-year-old boy breathing room air"]]}],
+ [91,{stem:[['354,000/L','354,000/µL']]}],
+ [93,{choices:{A:'They are seeking non-emergency treatment for their own asthma.'}}],
+ [94,{stem:[['nitroprusside infusions titrated','nitroprusside infusion is titrated'],['noxious stimuli, Laboratory','noxious stimuli. Laboratory']]}],
+ [95,{stem:[['Several hours after the transition, Settings are:','Several hours after the transition, the settings are:']]}],
+ [96,{stem:[['pH, of 7.48','pH, 7.48']]}],
+ [105,{stem:[['mechanism of action of the coordination of the active form','mechanism of action of the active form']]}],
+ [107,{stem:[['on 21/min nasal cannula','on 2 L/min by nasal cannula']]}],
+ [109,{stem:[['(L/min) ;','(L/min);']],choices:{C:'C'}}],
+ [110,{stem:[['AG-year-old','A 6-year-old']],choices:{A:'Pentobarbital'}}],
+ [113,{stem:[['8,000/L','8,000/µL'],['80,000/jL','80,000/µL']]}],
+ [115,{stem:[['2 pg/kg/hr','2 µg/kg/hr'],['1 pg/kg/hr','1 µg/kg/hr']]}],
+ [117,{stem:[['consideration for this','consideration for this patient?']]}],
+ [118,{choices:{B:'Type II alveolar epithelial cells'}}],
+ [119,{choices:{B:'IV propofol'}}],
+ [121,{choices:{B:'Polyethylene glycol'}}],
+ [122,{stem:[['10 g/kg/min','10 µg/kg/min']]}],
+ [123,{stem:[['17.4 x 10/L','17.4 × 10⁹/L']]}],
+ [124,{stem:[['capillary refill ime','capillary refill time']]}],
+ [126,{stem:[['A-month-old','A 6-month-old']]}],
+ [137,{stem:[['capillary refill His','capillary refill. His'],['Scv0,','ScvO₂'],['10 mm Hg, Which','10 mm Hg. Which']]}],
+ [142,{stem:[['his creatinine 1.5','his creatinine is 1.5']]}],
+ [144,{stem:[['IV 8-2 agonists','IV β2 agonists']]}],
+ [149,{choices:{B:'Low T3, high T4, and high TSH'}}],
+ [151,{stem:[['is most likely reason','is the most likely reason']]}],
+ [153,{stem:[['antithrombin Ill','antithrombin III']],choiceText:[['clot- bound','clot-bound']]}],
+ [158,{stem:[['t0.4','to 4']],choices:{B:'Prolong iTime.'}}],
+ [162,{stem:[['should the anesthesiologist','should the anesthesiologist avoid?']]}],
+ [167,{stem:[['following stage | Norwood palliation','following a stage I Norwood palliation'],['3.5 mim Blalock Taussig Shunt','3.5 mm Blalock-Taussig shunt'],['0.50 g/kg/min','0.50 µg/kg/min']],
+  choices:{B:'Start epinephrine, 0.05 µg/kg/min.'}}],
+ [168,{note:'The scan lists D-dimer in g/mL and B-type natriuretic peptide in pg/dL. These units are retained as printed.'}],
+ [177,{stem:[['2.4t0','2.4 to'],['a eft ejection','a left ejection']]}],
+ [181,{note:'The scan reports sodium and potassium in mEq/dL. The printed values and units are retained.'}],
+ [187,{note:'Choice A gives the glucose unit as g/dL in the source. The value and unit are retained as printed.'}],
+ [192,{stem:[['250,000 cells/mm^3 his','250,000 cells/mm³, his'],['cells/mm^3.','cells/mm³.']],
+  note:'The scan reports the hematocrit as 17.6 g/dL. The value and unit are retained as printed.'}],
+ [195,{stem:[['ejection fraction of 5%','ejection fraction of 55%'],['60 mL/m^2 His','60 mL/m². His']]}],
+ [199,{stem:[['75/40 mm Hg, Blood','75/40 mm Hg. Blood'],['and her blood pressure 75/40','and her blood pressure is 75/40']]}],
+]);
+
+function applyTextEdits(value, edits) {
+ for (const [original, replacement] of edits ?? []) {
+  value = value.replace(original, replacement);
+ }
+ return value;
+}
+
 const figurePages = new Set([21,23,29,43,50,69,71,82,85,103,105,106,109,115,116,125,135,141,144,156,160,167,173,183,185]);
 // Reviewed bounds as fractions of the full PDF page height.
 const figureBounds = new Map([[23,[.15,.675]],[43,[.402,.568]],[103,[.402,.584]],[125,[.12,.42]],[135,[.355,.537]],[185,[.215,.375]]]);
@@ -243,7 +384,18 @@ for (const page of pages) {
   Object.assign(choices, recovery.choices);
  }
 
- const question={id:7000+n,title:`PMCCKAP 2022 Question ${n}`,scenario:fix.scenario??scenario,choices:fix.choices??choices,correctAnswer,correctAnswerText:correctAnswer?(fix.choices??choices)[correctAnswer]:null,explanation:null,source:SOURCE,category:'PMCCKAP 2022'};
+ const reviewed = reviewedItems.get(n);
+ const oldScenario = fix.scenario ?? scenario;
+ for (const [original] of reviewed?.stem ?? []) {
+  if (!oldScenario.includes(original)) throw new Error(`Question ${n}: missing reviewed text ${original}`);
+ }
+ const reviewedScenario = reviewScanText(applyTextEdits(oldScenario, reviewed?.stem));
+ const previousChoices = fix.choices ?? choices;
+ const reviewedChoices = Object.fromEntries(Object.entries(previousChoices).map(
+  ([key, value]) => [key, reviewScanText(reviewed?.choices?.[key] ?? applyTextEdits(value, reviewed?.choiceText))],
+ ));
+ const revisedOptions = Object.keys(reviewedChoices).filter(key => reviewedChoices[key] !== previousChoices[key]);
+ const question={id:7000+n,title:`PMCCKAP 2022 Question ${n}`,scenario:reviewedScenario,choices:reviewedChoices,correctAnswer,correctAnswerText:correctAnswer?reviewedChoices[correctAnswer]:null,explanation:null,source:SOURCE,category:'PMCCKAP 2022'};
  if(refs.length)question.references=refs.map(clean);
  if (recovery) {
   const labels = Object.keys(recovery.choices);
@@ -252,6 +404,7 @@ for (const page of pages) {
   ];
  }
  if (choiceNotes.has(n)) question.sourceNotes = [choiceNotes.get(n)];
+ if (reviewed?.note) question.sourceNotes = [...(question.sourceNotes ?? []), reviewed.note];
 
  if(figurePages.has(pdfPage)){
   const top=Math.max(...stemLines.filter(l=>l.top<optionLabels[0].top).map(l=>l.bottom))+.008;
@@ -268,11 +421,11 @@ for (const page of pages) {
   question.visuals={question:[{src:`/PICUMCQBANK/images/mcckap-2022/${filename}`,label:`Question ${n} source figure or table`,caption:`Figure or table supplied with PMCCKAP 2022 question ${n}.`}]};
  }
  questions.push(question);
- audit.push({pdfPage,questionNumber:n,status:correctAnswer?'ready':'missing-answer',choices:Object.keys(question.choices).length,answer:correctAnswer,answerScores,...(recovery ? {recoveredChoices:recovery} : {}),...(choiceNotes.has(n) ? {choiceNote:choiceNotes.get(n)} : {}),references:refs.length,explanation:false,figure:figurePages.has(pdfPage),lowConfidence:lines.filter(l=>l.confidence<.7).map(l=>l.text)});
+ audit.push({pdfPage,questionNumber:n,status:correctAnswer?'ready':'missing-answer',choices:Object.keys(question.choices).length,answer:correctAnswer,answerScores,...(reviewedScenario !== oldScenario || revisedOptions.length ? {textReview:{scenario: reviewedScenario !== oldScenario, choices: revisedOptions}} : {}),...(reviewed?.note ? {sourceIssue:reviewed.note} : {}),...(recovery ? {recoveredChoices:recovery} : {}),...(choiceNotes.has(n) ? {choiceNote:choiceNotes.get(n)} : {}),references:refs.length,explanation:false,figure:figurePages.has(pdfPage),lowConfidence:lines.filter(l=>l.confidence<.7).map(l=>l.text)});
 }
 const present=new Set(audit.map(a=>a.questionNumber));
 if(questions.length!==189 || questions.some(q=>!q.scenario || !q.correctAnswer || Object.values(q.choices).some(c=>!c)))throw new Error('Incomplete import: review the source before publishing.');
-const summary={sourceSha256:'073e55c204e3fda1f0449099ea6a86f5f24815349079f2a9bd6a6f08dd68db2c',sourceFile:'PMCCKAP 2022.pdf',source:SOURCE,pdfPages:pages.length,questions:questions.length,missingQuestionNumbers:Array.from({length:200},(_,i)=>i+1).filter(n=>!present.has(n)),blankPages:audit.filter(a=>a.status==='blank-page').map(a=>a.pdfPage),missingAnswers:questions.filter(q=>!q.correctAnswer).map(q=>q.id-7000),withReferences:questions.filter(q=>q.references?.length).length,withExplanations:0,questionVisuals:questions.filter(q=>q.visuals).length,notes:'The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. The PDF has 189 question pages and one blank page. The listed missing question numbers have no corresponding pages. Five items have choices recovered from reviewed matching bank questions.',items:audit};
+const summary={sourceSha256:'073e55c204e3fda1f0449099ea6a86f5f24815349079f2a9bd6a6f08dd68db2c',sourceFile:'PMCCKAP 2022.pdf',source:SOURCE,pdfPages:pages.length,questions:questions.length,missingQuestionNumbers:Array.from({length:200},(_,i)=>i+1).filter(n=>!present.has(n)),blankPages:audit.filter(a=>a.status==='blank-page').map(a=>a.pdfPage),missingAnswers:questions.filter(q=>!q.correctAnswer).map(q=>q.id-7000),withReferences:questions.filter(q=>q.references?.length).length,withExplanations:0,questionVisuals:questions.filter(q=>q.visuals).length,textCorrectedQuestions:audit.filter(a=>a.textReview).length,notes:'The supplied scan contains keyed answers and reference lists, but no explanatory commentaries. The PDF has 189 question pages and one blank page. The listed missing question numbers have no corresponding pages. Five items have choices recovered from reviewed matching bank questions.',items:audit};
 await fs.writeFile(path.join(ROOT,'data/mcckap-2022-questions.ts'),`// Generated by scripts/import-mcckap-2022.mjs from the supplied PMCCKAP 2022 scan.\nimport type { Question } from '@/types/question';\n\nexport const mcckap2022Questions: Question[] = ${JSON.stringify(questions,null,2)};\n`);
 await fs.writeFile(path.join(ROOT,'data/mcckap-2022-audit.json'),JSON.stringify(summary,null,2)+'\n');
 console.log(JSON.stringify({...summary,items:undefined},null,2));
