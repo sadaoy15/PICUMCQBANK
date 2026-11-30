@@ -74,7 +74,7 @@ const prepExamGroups: ExamGroup[] = [
   { id: "prep-icu-2023", label: "PREP ICU 2023", description: "Monthly cases Jan–Dec 2023", accent: "emerald", match: (q) => q.category.startsWith("PREP ICU 2023"), subCategoryPrefix: "PREP ICU 2023" },
   { id: "prep-icu-2024", label: "PREP ICU 2024", description: "Monthly cases Jan–Dec 2024", accent: "emerald", match: (q) => q.category.startsWith("PREP ICU 2024"), subCategoryPrefix: "PREP ICU 2024" },
   { id: "prep-2025", label: "PREP 2025", description: "Monthly cases Jan–Dec 2025", accent: "emerald", match: (q) => q.category === "PREP 2025" },
-  { id: "prep-2026", label: "PREP 2026", description: "40 questions in Blocks 1 and 2, with PREP pearls, critiques, figures and tables", accent: "emerald", match: (q) => q.category.startsWith("PREP 2026"), subCategoryPrefix: "PREP 2026" },
+  { id: "prep-2026", label: "PREP 2026", description: "Blocks 1–3 with PREP pearls, critiques, figures and tables", accent: "emerald", match: (q) => q.category.startsWith("PREP 2026"), subCategoryPrefix: "PREP 2026" },
 ];
 
 const sccmExamGroups: ExamGroup[] = [
