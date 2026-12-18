@@ -761,9 +761,6 @@ export default function QuizPage() {
                 </>
               )}
             </div>
-            <p className="db-hero-feedback">
-              Suggestions or notes? <a href="mailto:sajjad.alkadhem@gmail.com">sajjad.alkadhem@gmail.com</a>
-            </p>
           </div>
 
           <aside className="db-progress-card" aria-label="Question bank overview">
